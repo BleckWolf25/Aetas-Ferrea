@@ -15,9 +15,14 @@
 /blueprints
 /.mixing.out
 /screenshots
+rhino.local.properties
+/modernfix
+/mod_data
+/moddata
 
 # Mod Binaries
 /mods/
+caxton_impl.dll
 
 # Third-Party Shader & Resource Packs
 /shaderpacks/*
@@ -29,6 +34,7 @@
 # Mod-Specific Caching Noise
 /config/fancymenu/cache/
 /config/ftbquests/players/
+fancymenu_data\last_world.fmdata
 
 # OS and IDE Junk
 .DS_Store
