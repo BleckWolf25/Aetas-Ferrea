@@ -1,7 +1,7 @@
 /*
  * @file starter_items.js
  *
- * @version 1.0.0
+ * @version 1.1.0
  * @author Bleckwolf25
  * @license MIT
  *
@@ -21,7 +21,7 @@ PlayerEvents.loggedIn((event) => {
 
   // Give the FTB Quests book once per player lifetime
   if (!player.persistentData.contains("receivedStarterBook")) {
-    player.give("ftbquests:book");
+    player.give(Item.of("ftbquests:book"));
     player.persistentData.putBoolean("receivedStarterBook", true);
   }
 });
