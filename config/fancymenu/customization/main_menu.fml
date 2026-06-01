@@ -1,0 +1,82 @@
+
+type = menu
+menu = mainmenu
+
+[root]
+  background = %fancymenu:assets/backgrounds/main_bg.png%
+  background_mode = fill
+
+[logo]
+  type = image
+  texture = %fancymenu:assets/logo.png%
+  x = 0
+  y = 20
+  width = 150
+  height = 150
+  alignment = top_center
+
+[title]
+  type = text
+  text = §lAETAS FERREA
+  x = 0
+  y = 175
+  alignment = top_center
+  scale = 2.0
+  color = #FFFFFF
+
+[subtitle]
+  type = text
+  text = §o"Sanguis et Ferrum"
+  x = 0
+  y = 210
+  alignment = top_center
+  scale = 1.0
+  color = #AAAAAA
+
+[button_singleplayer]
+  type = vanilla_button
+  button_id = 1
+  x = -100
+  y = -45
+  width = 200
+  height = 20
+  alignment = center
+  label = §fSingleplayer
+
+[button_multiplayer]
+  type = vanilla_button
+  button_id = 2
+  x = -100
+  y = -20
+  width = 200
+  height = 20
+  alignment = center
+  label = §fMultiplayer
+
+[button_options]
+  type = vanilla_button
+  button_id = 4
+  x = -100
+  y = 5
+  width = 98
+  height = 20
+  alignment = center
+  label = §fOptions
+
+[button_quit]
+  type = vanilla_button
+  button_id = 6
+  x = 2
+  y = 5
+  width = 98
+  height = 20
+  alignment = center
+  label = §fQuit Game
+
+[version_info]
+  type = text
+  text = §7Aetas Ferrea v1.0.0
+  x = 5
+  y = -15
+  alignment = bottom_left
+  scale = 0.8

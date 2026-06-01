@@ -1,0 +1,1 @@
+Place your custom Spartan Weaponry realistic item textures in this folder.

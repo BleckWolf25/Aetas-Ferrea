@@ -1,0 +1,14 @@
+[
+  {
+    "block": "#forge:ores/quartz",
+    "entity": "minecraft:zombified_piglin",
+    "range": 32.0,
+    "requires_line_of_sight": true
+  },
+  {
+    "block": "#minecraft:cobweb",
+    "entity": "minecraft:spider",
+    "range": 16.0,
+    "requires_line_of_sight": false
+  }
+]

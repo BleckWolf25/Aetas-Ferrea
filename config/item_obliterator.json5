@@ -1,0 +1,201 @@
+{
+  // -----------------------------------------------------------
+  //              Item Obliterator by ElocinDev
+  // -----------------------------------------------------------
+  //
+  // How to add items?
+  //   - They are json strings, so you need to separate each
+  //     entry with a comma, except the last
+  //   - If you start an entry with !, it will be treated as a regular expression
+  //     Example: "!minecraft:.*_sword" to disable all swords
+  //
+  // -----------------------------------------------------------
+  // Do not touch this
+  "configVersion": 2,
+  // -----------------------------------------------------------
+  // Items here will be unusable completely
+  "blacklisted_items": [
+    // --- GLOBAL PURGE ---
+    "!.*:netherite_.*",
+    "!.*:ancient_debris.*",
+    "!.*:.*shulker_box.*",
+    "!.*:.*shulker_shell.*",
+    "!.*:.*shulker_block.*",
+    "!.*:tin_.*",
+    "!.*:.*_tin",
+    "!.*:silver_.*",
+    "!.*:.*_silver",
+    "!.*:bronze_.*",
+    "!.*:.*_bronze",
+    "!.*:electrum_.*",
+    "!.*:.*_electrum",
+    "!.*:lead_.*",
+    "!.*:.*_lead",
+    "!.*:nickel_.*",
+    "!.*:.*_nickel",
+    "!.*:invar_.*",
+    "!.*:.*_invar",
+    "!.*:constantan_.*",
+    "!.*:.*_constantan",
+    "!.*:platinum_.*",
+    "!.*:.*_platinum",
+    "!.*:alumin[ui]m_.*",
+    "!.*:.*_alumin[ui]m",
+    "!.*:sapphire_.*",
+    "!.*:task_.*",
+
+    // --- REDSTONE & AUTOMATION (NON-SENSE IN MEDIEVAL) ---
+    "minecraft:redstone_block",
+    "minecraft:redstone_lamp",
+    "minecraft:redstone_torch",
+    "minecraft:repeater",
+    "minecraft:comparator",
+    "minecraft:observer",
+    "minecraft:daylight_detector",
+    "minecraft:piston",
+    "minecraft:sticky_piston",
+    "minecraft:dispenser",
+    "minecraft:dropper",
+    "minecraft:target",
+    "minecraft:note_block",
+    "minecraft:powered_rail",
+    "minecraft:detector_rail",
+    "minecraft:activator_rail",
+    "minecraft:sculk_sensor",
+    "minecraft:calibrated_sculk_sensor",
+    "minecraft:lectern",
+    "minecraft:tnt_minecart",
+    "minecraft:hopper_minecart",
+    "minecraft:command_block",
+    "minecraft:repeating_command_block",
+    "minecraft:chain_command_block",
+    "minecraft:structure_block",
+    "minecraft:jigsaw",
+
+    // --- SPAWN EGGS & HEADS ---
+    "minecraft:creeper_spawn_egg",
+    "minecraft:phantom_spawn_egg",
+    "minecraft:witch_spawn_egg",
+    "minecraft:drowned_spawn_egg",
+    "spartanweaponry:drowned_head",
+    "spartanweaponry:witch_head",
+    "minecraft:creeper_head",
+    "spartanweaponry:stray_skull",
+    "spartanweaponry:illager_head",
+    "spartanweaponry:blaze_head",
+    "spartanweaponry:enderman_head",
+    "spartanweaponry:spider_head",
+    "spartanweaponry:cave_spider_head",
+
+    // --- SURVIVAL BALANCING ---
+    "minecraft:elytra",
+    "minecraft:firework_rocket",
+    "minecraft:barrier",
+    "minecraft:debug_stick",
+    "minecraft:phantom_membrane",
+    "minecraft:spectral_arrow",
+    "minecraft:totem_of_undying",
+    "minecraft:ender_chest",
+    "sereneseasons:season_sensor",
+    "minecraft:trident",
+    "realmrpg_skeletons:trident_skeleton",
+    "legendarysurvivaloverhaul:seasonal_calendar",
+    "legendarysurvivaloverhaul:cooler",
+    "legendarysurvivaloverhaul:heater",
+
+    "endersdelight:endstone_stove",
+    "farmersdelight:stove",
+    "farmersdelight:melon_popsicle",
+    "farmersdelight:skillet",
+    "legendarysurvivaloverhaul:snow_boots",
+    "legendarysurvivaloverhaul:snow_chestplate",
+    "legendarysurvivaloverhaul:snow_helmet",
+    "legendarysurvivaloverhaul:snow_leggings",
+    "legendarysurvivaloverhaul:desert_boots",
+    "legendarysurvivaloverhaul:desert_chestplate",
+    "legendarysurvivaloverhaul:desert_helmet",
+    "legendarysurvivaloverhaul:desert_leggings",
+    "ftbpc:action_pad",
+    "fantasy_armor:thief_helmet",
+    "fantasy_armor:thief_chestplate",
+    "fantasy_armor:thief_leggings",
+    "fantasy_armor:thief_boots",
+    "spartanweaponry:cestus",
+    "spartanweaponry:small_bolt_quiver",
+    "spartanweaponry:medium_bolt_quiver",
+    "spartanweaponry:large_bolt_quiver",
+    "spartanweaponry:quiver_compartment",
+    "spartanweaponry:medium_quiver_brace",
+    "spartanweaponry:large_quiver_brace",
+    "spartanweaponry:huge_quiver_brace",
+    "spartanweaponry:dynamite",
+    "spartanweaponry:explosive_charge",
+    "ftbquests:screen_1",
+    "ftbquests:screen_3",
+    "ftbquests:screen_5",
+    "ftbquests:screen_7",
+    "lootr:trophy",
+
+    // --- REGEX MODDED BLOCKS ---
+    "!spartanweaponry:.*huge.*quiver.*",
+    "!spartanweaponry:.*quiver.*huge.*",
+    "!spartanweaponry:.*_boomerang",
+    "!spartanweaponry:.*_cestus",
+    "!spartanweaponry:.*_club",
+    "!spartanweaponry:.*_longbow",
+    "!spartanweaponry:.*_heavy_crossbow",
+    "!spartanweaponry:.*_throwing_knife",
+    "!spartanweaponry:copper_.*",
+    "!spartanweaponry:.*arrow.*",
+    "!spartanweaponry:.*bolt.*",
+    "!spartanweaponry:.*gold.*",
+    "!spartanweaponry:.*steel.*",
+    "!spartan_armory:.*gold.*",
+    "!spartan_armory:.*steel.*",
+    "!spartanweaponry:wood_.*",
+
+    // --- ENCHANTED BOOKS & POTION ITEMS ---
+    "minecraft:enchanted_book{StoredEnchantments: [{lvl: 1s, id: \"minecraft:channeling\"}]}",
+    "minecraft:enchanted_book{StoredEnchantments: [{lvl: 1s, id: \"minecraft:riptide\"}]}",
+    "minecraft:enchanted_book{StoredEnchantments: [{lvl: 2s, id: \"minecraft:riptide\"}]}",
+    "minecraft:enchanted_book{StoredEnchantments: [{lvl: 3s, id: \"minecraft:riptide\"}]}",
+    "minecraft:enchanted_book{StoredEnchantments: [{lvl: 1s, id: \"spartanweaponry:collectorang\"}]}",
+    "minecraft:enchanted_book{StoredEnchantments: [{lvl: 2s, id: \"spartanweaponry:collectorang\"}]}",
+    "minecraft:enchanted_book{StoredEnchantments: [{lvl: 3s, id: \"spartanweaponry:collectorang\"}]}",
+    "minecraft:enchanted_book{StoredEnchantments: [{lvl: 4s, id: \"spartanweaponry:collectorang\"}]}",
+    "spartanweaponry:weapon_oil{Oil: {Potion: \"legendarysurvivaloverhaul:thirst_long\", Effect: \"spartanweaponry:potion\"}}",
+    "spartanweaponry:weapon_oil{Oil: {Potion: \"legendarysurvivaloverhaul:thirst\", Effect: \"spartanweaponry:potion\"}}",
+    "spartanweaponry:tipped_bolt{Potion: \"legendarysurvivaloverhaul:cold_immunity\"}",
+    "spartanweaponry:tipped_copper_bolt{Potion: \"legendarysurvivaloverhaul:cold_immunity\"}",
+    "spartanweaponry:tipped_iron_bolt{Potion: \"legendarysurvivaloverhaul:cold_immunity\"}",
+    "spartanweaponry:tipped_diamond_bolt{Potion: \"legendarysurvivaloverhaul:cold_immunity\"}",
+  ],
+  // -----------------------------------------------------------
+  // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.
+  // Use with caution! This is a very expensive operation and can cause lag if you have a lot of items blacklisted.
+  //
+  // 	 Example to disable a regeneration potion: Potion:"minecraft:regeneration"
+  //
+  // 	 You can also use regular expressions by starting the value with !
+  "blacklisted_nbt": [],
+  // -----------------------------------------------------------
+  // Items here will be unable to be right-clicked (Interact)
+  //    Example: minecraft:apple
+  "only_disable_interactions": [],
+  // -----------------------------------------------------------
+  // Items here will not be able to be used to attack
+  //    Example: minecraft:diamond_sword
+  "only_disable_attacks": [],
+  // -----------------------------------------------------------
+  // Items here will get their recipes disabled
+  // Keep in mind this already is applied to blacklisted items
+  "only_disable_recipes": [],
+  // -----------------------------------------------------------
+  // If true, the mod will use a hashset to handle the blacklisted items
+  // This is a more optimized approach only if you have a lot of items blacklisted (20 or more is recommended)
+  // If you just have a small amount of items blacklisted, keep this false
+  //
+  // [!] Enabling this will disable all regular expressions
+  // [!] Does not apply to NBT, only item blacklist / interaction / attack
+  "use_hashmap_optimizations": false
+}

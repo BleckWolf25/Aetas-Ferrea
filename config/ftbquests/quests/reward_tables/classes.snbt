@@ -1,0 +1,59 @@
+{
+	id: "0000000000000005"
+	loot_size: 1
+	order_index: 0
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "minecraft:paper"
+				tag: {
+					ClassToken: "Mercenary"
+					display: {
+						Name: "{\"text\":\"Mercenary Class Token\",\"italic\":false}"
+					}
+				}
+			}
+			title: "Mercenary"
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:paper"
+				tag: {
+					ClassToken: "Ranger"
+					display: {
+						Name: "{\"text\":\"Ranger Class Token\",\"italic\":false}"
+					}
+				}
+			}
+			title: "Ranger"
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:paper"
+				tag: {
+					ClassToken: "Scholar"
+					display: {
+						Name: "{\"text\":\"Scholar Class Token\",\"italic\":false}"
+					}
+				}
+			}
+			title: "Scholar"
+		}
+		{
+			item: {
+				Count: 1
+				id: "minecraft:paper"
+				tag: {
+					ClassToken: "Artisan"
+					display: {
+						Name: "{\"text\":\"Artisan Class Token\",\"italic\":false}"
+					}
+				}
+			}
+			title: "Artisan"
+		}
+	]
+}

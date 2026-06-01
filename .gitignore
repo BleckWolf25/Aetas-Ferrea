@@ -1,0 +1,50 @@
+# Minecraft / Forge Runtime Directories
+/saves/
+/logs/
+/crash-reports/
+/cache/
+/local/
+/webcache/
+/usercache.json
+/usernamecache.json
+/options.txt
+/hotbar.nbt
+/data
+/configureddefaults
+/caxton_cache
+/blueprints
+/.mixing.out
+/screenshots
+
+# Mod Binaries
+/mods/
+
+# Third-Party Shader & Resource Packs
+/shaderpacks/*
+/resourcepacks/*
+
+# Aetas Ferrea specific custom pack textures/overrides
+!/resourcepacks/aetas_ferrea_spartan_armory/
+
+# Mod-Specific Caching Noise
+/config/fancymenu/cache/
+/config/ftbquests/players/
+
+# OS and IDE Junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.txt
+*.tmp
+*.bak
+/last
+/win_event*
+
+# Local patches
+!/local_patches/
+
+# Other
+/example_resourcepack

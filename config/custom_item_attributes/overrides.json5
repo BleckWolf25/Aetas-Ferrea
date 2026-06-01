@@ -1,0 +1,1169 @@
+{
+  "items": [
+    {
+      "item": "minecraft:leather_helmet",
+      "affected_slots": [
+        "head"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.01,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": 1.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -1.0,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:leather_chestplate",
+      "affected_slots": [
+        "chest"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.02,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": 4.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -4.0,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:leather_leggings",
+      "affected_slots": [
+        "legs"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.015,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": 3.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -3.0,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:leather_boots",
+      "affected_slots": [
+        "feet"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": 0.005,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": 1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -1.5,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:chainmail_helmet",
+      "affected_slots": [
+        "head"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.01,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.02,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -0.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -0.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:head_resistance",
+          "value": 0.1,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:chainmail_chestplate",
+      "affected_slots": [
+        "chest"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.02,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.06,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -2.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -2.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:chest_resistance",
+          "value": 0.3,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:chainmail_leggings",
+      "affected_slots": [
+        "legs"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.015,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.05,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:legs_resistance",
+          "value": 0.25,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:chainmail_boots",
+      "affected_slots": [
+        "feet"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.005,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.02,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:feet_resistance",
+          "value": 0.1,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:iron_helmet",
+      "affected_slots": [
+        "head"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.03,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.02,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.08,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:head_resistance",
+          "value": 0.4,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:iron_chestplate",
+      "affected_slots": [
+        "chest"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.06,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.04,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.2,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -4.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -4.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:chest_resistance",
+          "value": 1,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:iron_leggings",
+      "affected_slots": [
+        "legs"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.04,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.03,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.15,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -3.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -3.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:legs_resistance",
+          "value": 0.75,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:iron_boots",
+      "affected_slots": [
+        "feet"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.02,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.01,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.07,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -1.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -1.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:feet_resistance",
+          "value": 0.35000000000000003,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_helmet",
+      "affected_slots": [
+        "head"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.0375,
+          "operation": "MULTIPLY_TOTAL"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.04,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": -0.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -1.0,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_chestplate",
+      "affected_slots": [
+        "chest"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.0375,
+          "operation": "MULTIPLY_TOTAL"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.08,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": -1.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.1,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -4.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -4.0,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_leggings",
+      "affected_slots": [
+        "legs"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.0375,
+          "operation": "MULTIPLY_TOTAL"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": -1.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.1,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -3.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -3.0,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_boots",
+      "affected_slots": [
+        "feet"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.0375,
+          "operation": "MULTIPLY_TOTAL"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.01,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_damage",
+          "value": -0.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": -1.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": -1.5,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:diamond_helmet",
+      "affected_slots": [
+        "head"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.0625,
+          "operation": "MULTIPLY_TOTAL"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.04,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.13,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": 1.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": 1.5,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:head_resistance",
+          "value": 0.65,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:diamond_chestplate",
+      "affected_slots": [
+        "chest"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.0625,
+          "operation": "MULTIPLY_TOTAL"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.1,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.35,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": 4.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": 4.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:chest_resistance",
+          "value": 1.75,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:diamond_leggings",
+      "affected_slots": [
+        "legs"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.0625,
+          "operation": "MULTIPLY_TOTAL"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.07,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.25,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": 3.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": 3.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:legs_resistance",
+          "value": 1.25,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:diamond_boots",
+      "affected_slots": [
+        "feet"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.attack_speed",
+          "value": -0.0625,
+          "operation": "MULTIPLY_TOTAL"
+        },
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.04,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.knockback_resistance",
+          "value": 0.12,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:cold_resistance",
+          "value": 1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:heat_resistance",
+          "value": 1.0,
+          "operation": "ADDITION"
+        },
+        {
+          "attribute": "legendarysurvivaloverhaul:feet_resistance",
+          "value": 0.6,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_sword",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "value": 1,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "farmersdelight:golden_knife",
+      "affected_slots": [
+        "mainhand"
+      ],
+      "attribute_overrides": [
+        {
+          "attribute": "minecraft:generic.movement_speed",
+          "value": -0.05,
+          "operation": "MULTIPLY_BASE"
+        },
+        {
+          "attribute": "minecraft:generic.attack_knockback",
+          "value": 1,
+          "operation": "ADDITION"
+        }
+      ],
+      "unbreakable": false,
+      "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:wooden_sword",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -2.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": 0.2, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": 0.0, "operation": "MULTIPLY_BASE" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:wooden_pickaxe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -1.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": 0.1, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.8, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:wooden_axe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -2.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.3, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.5, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:wooden_shovel",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -2.0, "operation": "ADDITION" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.8, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:wooden_hoe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -2.0, "operation": "ADDITION" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.5, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:stone_sword",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -0.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.4, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.5, "operation": "ADDITION" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.3, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:stone_pickaxe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 0.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.5, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.06, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.5, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:stone_axe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -1.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.5, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 2.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.1, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.3, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:stone_shovel",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -1.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.04, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.5, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:stone_hoe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -1.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.04, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.3, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:iron_sword",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 0.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": 0.0, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 0.5, "operation": "ADDITION" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": 0.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.01, "operation": "MULTIPLY_BASE" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:iron_pickaxe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 1.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.2, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.02, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.2, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:iron_axe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 3.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.4, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.04, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": 0.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:iron_shovel",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -0.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.01, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.3, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:iron_hoe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -0.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.01, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.1, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:diamond_sword",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 1.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.15, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 0.8, "operation": "ADDITION" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": 0.2, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.04, "operation": "MULTIPLY_BASE" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:diamond_pickaxe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 2.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.25, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.04, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": 0.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:diamond_axe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 5.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.7, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.8, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.06, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": 0.2, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:diamond_shovel",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 0.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.02, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.1, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:diamond_hoe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.1, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.02, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": 0.1, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_sword",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 0.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.6, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 2.5, "operation": "ADDITION" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.4, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.15, "operation": "MULTIPLY_BASE" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "farmersdelight:golden_knife",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_dagger",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_longsword",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_katana",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_saber",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_rapier",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_greatsword",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_halberd",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_pike",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_lance",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_spear",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_mace",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_hammer",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_warhammer",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_battleaxe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "spartanweaponry:gold_glaive",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.05, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 1.0, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_pickaxe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 0.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.6, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.1, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.5, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_axe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": 2.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.attack_speed", "value": -0.6, "operation": "MULTIPLY_BASE" },
+        { "attribute": "minecraft:generic.attack_knockback", "value": 2.5, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.15, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.3, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_shovel",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -1.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.08, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.5, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    },
+    {
+      "item": "minecraft:golden_hoe",
+      "affected_slots": ["mainhand"],
+      "attribute_overrides": [
+        { "attribute": "minecraft:generic.attack_damage", "value": -1.0, "operation": "ADDITION" },
+        { "attribute": "minecraft:generic.movement_speed", "value": -0.08, "operation": "MULTIPLY_BASE" },
+        { "attribute": "reach-entity-attributes:attack_range", "value": -0.2, "operation": "ADDITION" }
+      ],
+      "unbreakable": false, "force_unbreakable": false
+    }
+  ],
+  "CONFIG_VERSION": 2
+}

@@ -1,0 +1,824 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "act_2"
+	group: "222ABD79E8D2DC44"
+	hide_quest_details_until_startable: true
+	icon: {
+		Count: 1
+		id: "minecraft:iron_sword"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "71AD12667155E3B9"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["49C214257F51D6A0"]
+			description: ["The rivers of this fallen age run thick with the rot of the dead and the filth of the wilderness. To drink raw water is to invite a slow, agonizing death from within. Force the impurities out with the violence of heat. Only the fire can make the water whole again."]
+			id: "190226EB520E5848"
+			subtitle: "Purge the Corruption"
+			tasks: [{
+				id: "2FD6A8ED24659936"
+				item: "legendarysurvivaloverhaul:purified_water_bottle"
+				type: "item"
+			}]
+			title: "Aqua Pura"
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["6D6219F3E58683DF"]
+			description: ["The march of a soldier is measured in dry throats and cracked lips. A canteen is not a luxury; it is a life-line. Wrought from timber and iron, it must hold enough to sustain you when the wells run dry and the sun becomes your executioner."]
+			id: "190226EB520E584A"
+			subtitle: "Vessel of Survival"
+			tasks: [{
+				id: "190226EB520E584C"
+				item: "legendarysurvivaloverhaul:large_canteen"
+				type: "item"
+			}]
+			title: "The Soldier's Flask"
+			x: 9.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0000000000000123"]
+			description: ["Pain is a constant, but death is final. A rudimentary plaster will not knit a shattered limb, but it will stem the flow of your life-blood long enough to limp toward safety. Remember: the earth does not care if you bleed out in the mud."]
+			id: "49AB7D87BAEA4240"
+			subtitle: "Stem the Flow"
+			tasks: [{
+				id: "49AB7D87BAEA424D"
+				item: "legendarysurvivaloverhaul:plaster"
+				type: "item"
+			}]
+			title: "Ars Medica: First Aid"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["49AB7D87BAEA4240"]
+			description: ["The roots and leaves of the valley hold secrets that the sword cannot unlock. Learn which plants clot the blood and which soothe the fever. Knowledge is the only shield against a slow infection. Scour the earth before it scours you."]
+			id: "49AB7D87BAEA4241"
+			subtitle: "Secrets of the Root"
+			tasks: [
+				{
+					id: "49AB7D87BAEA424E"
+					title: " Flora Identification"
+					type: "checkmark"
+				}
+				{
+					id: "0DE1307F34219F30"
+					item: "legendarysurvivaloverhaul:healing_herbs"
+					type: "item"
+				}
+			]
+			title: "Herb Lore"
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["49AB7D87BAEA4241"]
+			description: ["Open flesh is a dinner bell for the pack. Sterilize your linen and wrap the wounds tight. If the iron-scent of your blood carries on the wind, you are no longer the hunter. Bind yourself, or become the prey."]
+			id: "49AB7D87BAEA4246"
+			rewards: [{
+				auto: "enabled"
+				id: "0797A0210A8E7EA0"
+				item: "legendarysurvivaloverhaul:bandage"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "Silence the Scent"
+			tasks: [{
+				id: "6B5DDD97A70ED8D9"
+				item: "legendarysurvivaloverhaul:bandage"
+				type: "item"
+			}]
+			title: "Linen Ligatures"
+			x: 4.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["49AB7D87BAEA4246"]
+			description: ["The sky turns cold and the ground turns brittle. To survive the shifting humors of the world, you must harvest the grains of heat and frost. These seeds are the foundation of your equilibrium. Plant them, or perish in the first frost."]
+			id: "55EE7D87BAEA4240"
+			subtitle: "Balance the Humors"
+			tasks: [
+				{
+					id: "55EE7D87BAEA424A"
+					item: "legendarysurvivaloverhaul:ice_fern_seeds"
+					type: "item"
+				}
+				{
+					id: "55EE7D87BAEA424B"
+					item: "legendarysurvivaloverhaul:sun_fern_seeds"
+					type: "item"
+				}
+			]
+			title: "Seeds of Equilibrium"
+			x: 6.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["55EE7D87BAEA4240"]
+			description: ["The air itself is a weapon. Layer your armor with the processed leaves of the sun and ice. Hyperthermic shock and systemic frost are silent killers that no shield can block. Insulate your flesh, or let the elements claim it."]
+			id: "55EE7D87BAEA4241"
+			subtitle: "Defy the Seasons"
+			tasks: [
+				{
+					count: 6L
+					id: "55EE7D87BAEA424C"
+					item: "legendarysurvivaloverhaul:sun_fern_leaf"
+					type: "item"
+				}
+				{
+					count: 6L
+					id: "55EE7D87BAEA424D"
+					item: "legendarysurvivaloverhaul:ice_fern_leaf"
+					type: "item"
+				}
+			]
+			title: "Thermal Resilience"
+			x: 8.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["0000000000000123"]
+			description: ["The black blood of the earth. Without coal, the forge is cold and the iron remains sleeping in the stone. Strip it from the veins of the world and feed the hunger of your furnace. It is the only breath that gives life to the Iron Age."]
+			icon: "minecraft:coal"
+			id: "4F61E8D825BE51E7"
+			subtitle: "Fuel the Hunger"
+			tasks: [{
+				count: 8L
+				id: "595B4FFB8B53FBC5"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			title: "Breath of the Forge"
+			x: 0.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["4F61E8D825BE51E7"]
+			description: ["The dark is not merely an absence of light; it is a hungry, living thing that hides the predators of the deep. A guttering torch is your only shield against the horrors that crawl in the shadows. Keep the flame alive, or join the skeletons that litter the veins of the earth."]
+			id: "430888FBB460352F"
+			subtitle: "Banish the Shadows"
+			tasks: [{
+				count: 4L
+				id: "45FF0C3B4D243627"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			title: "The Flickering Bulwark"
+			x: 2.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["430888FBB460352F"]
+			description: ["A hole in the ground is a grave, not a home. To withstand the coming sieges, you must reinforce your perimeter with cold stone and heavy timber. Forget aesthetics; a fortress is judged by its ability to keep the blood inside and the monsters out. Build deep, and build strong."]
+			id: "000000000000020F"
+			subtitle: "Stone and Timber"
+			tasks: [
+				{
+					count: 64L
+					id: "0000000000000211"
+					item: "minecraft:cobblestone"
+					type: "item"
+				}
+				{
+					icon: "minecraft:oak_log"
+					id: "0000000000000212"
+					observe_type: 1
+					timer: 0L
+					title: "Any Log"
+					to_observe: "#minecraft:logs"
+					type: "observation"
+				}
+			]
+			title: "Castellum: The Foundation"
+			x: 4.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["000000000000020F"]
+			description: ["What you cannot carry, you will lose. In this world, any resource left in the mud is an invitation for scavengers. Construct heavy chests to stockpile your spoils. A warrior without a reserve is a warrior who will eventually starve or break."]
+			id: "2B6213C2F8371D98"
+			subtitle: "Hoard the Spoils"
+			tasks: [{
+				count: 6L
+				id: "46CB305C73FC2FFC"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			title: "Quartermaster's Stores"
+			x: 6.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2B6213C2F8371D98"]
+			description: ["Intelligent predators do not walk through open gates; they scale walls and dig through barriers. Drive sharpened stakes into the earth and brace your perimeter. Force the pack to pay for every inch in blood and broken claws. Make your base a wall of thorns."]
+			id: "0000000000000210"
+			subtitle: "Wall of Thorns"
+			tasks: [{
+				count: 16L
+				id: "000000000000021E"
+				item: "minecraft:oak_fence"
+				type: "item"
+			}]
+			title: "The Outer Wall"
+			x: 8.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0000000000000210"]
+			description: ["Shadows are the shield of the predator. Strip them away. Elevate your lanterns to pierce the gloom of the siege lines. Visibility is the difference between an organized defense and a midnight slaughter. Let them see the iron waiting for them."]
+			id: "000000000000021B"
+			subtitle: "Piercing the Gloom"
+			tasks: [{
+				id: "000000000000021F"
+				item: "minecraft:lantern"
+				type: "item"
+			}]
+			title: "Sentinels of Light"
+			x: 10.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["0000000000000123"]
+			description: ["The earth is indifferent to your hunger. Force the soil to yield with the labor of the hoe. Establish a secure field within your walls, for a kingdom that cannot feed itself is a kingdom that is already dead. Sanguis in terra—blood in the earth."]
+			id: "0000000000000213"
+			subtitle: "Labor of the Soil"
+			tasks: [
+				{
+					id: "0000000000000215"
+					item: {
+						Count: 1
+						id: "minecraft:stone_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "0000000000000216"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+			]
+			title: "Ars Fabrilis: The Tilled Field"
+			x: 0.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0000000000000213"]
+			description: ["Man does not live by bread alone—at least, not for long. A body raised on wheat alone will be brittle and slow. Forage for diverse seeds to bolster your nutrition. Stamina is forged in the garden as much as it is at the anvil."]
+			id: "0000000000000214"
+			subtitle: "The Diverse Harvest"
+			tasks: [
+				{
+					id: "000000000000021A"
+					item: "farmersdelight:tomato_seeds"
+					type: "item"
+				}
+				{
+					id: "0664D9B9007E9900"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+			]
+			title: "Nutritional Fortitude"
+			x: 2.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0000000000000214"]
+			description: ["A warrior is a machine of muscle and bone. Neglect the fuel, and the machine will fail when it is needed most. Balance your humors and your intake. Respect your mortality, or it will claim you through the slow rot of neglect."]
+			id: "33768B6E075C86FC"
+			subtitle: "Temper the Flesh"
+			tasks: [{
+				id: "79FA06D1BDA36A6E"
+				title: "I will eat with purpose."
+				type: "checkmark"
+			}]
+			title: "Cura Corporis"
+			x: 4.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["33768B6E075C86FC"]
+			description: ["The raw kill of the hunt is a desperate meal. A proper hunter uses the butcher's board to carve clean, high-caloric cuts. Preparation is the difference between a scavenger's scrap and a soldier's ration. Carve your path to survival."]
+			id: "0000000000000217"
+			subtitle: "The Butcher's Blade"
+			tasks: [{
+				id: "0B323C53209A9B06"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			title: "Tabula Lanionia"
+			x: 6.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["0000000000000217"]
+			description: ["The iron pot is the heart of the winter camp. Combine your preparation into a slow-boiled stew that can mend the core and warm the spirit. In the cold of the Iron Age, a warm meal is a victory that no enemy can take from you."]
+			id: "000000000000021C"
+			subtitle: "Warmth in the Dark"
+			tasks: [{
+				id: "000000000000021D"
+				item: "farmersdelight:cooking_pot"
+				type: "item"
+			}]
+			title: "The Soldier's Mess"
+			x: 8.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["000000000000021C"]
+			description: ["A fortress that only hunts is a fortress that eventually goes hungry. Secure active animal pairs with the weight of the lead. Wool for insulation, hide for leather, and tallow for light—these are the logistical marrow of your kingdom. Fence them in, or watch the wolves tear your future apart."]
+			id: "550B29D809A27EB9"
+			subtitle: "Binding the Beast"
+			tasks: [{
+				id: "55AD1FD5E676EEB9"
+				item: "minecraft:lead"
+				type: "item"
+			}]
+			title: "The Pastoral Pipeline"
+			x: 10.0d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"000000000000020F"
+				"4F61E8D825BE51E7"
+			]
+			description: ["The furnace is not just a tool; it is the altar of the Iron Age. Harness the concentrated heat to transform the raw gifts of the stone into the implements of your ascension. Without the fire, you are just another animal in the mud. Ignite the hearth, and begin your transition into the age of iron."]
+			id: "49C214257F51D6A0"
+			subtitle: "Ignite the Future"
+			tasks: [{
+				id: "29A6AD891ABB6147"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			title: "The Heart of the Fort"
+			x: 0.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["49C214257F51D6A0"]
+			description: ["Iron is the skeleton of civilization and the currency of power. Strip it from the veins of the earth and leave the brittle era of stone behind. Sanguis et ferrum—every ingot is bought with the sweat of the labor and the blood of the miners who came before you."]
+			id: "35362018ADC3BC88"
+			subtitle: "Blood and Ore"
+			tasks: [{
+				count: 16L
+				id: "4CDB40448FAD96B4"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			title: "The Iron Pulse"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["35362018ADC3BC88"]
+			description: ["Plate steel is a hollow shell without the foundation of the under-mesh. Interlocking chain rings distribute the weight and catch the blades that find the gaps. You cannot bear the majesty of plate without the humility of mail. Stitch the rings, or watch the first arrow find your heart."]
+			id: "35362018ADC3BC89"
+			subtitle: "The Interlocking Mesh"
+			tasks: [
+				{
+					id: "35362018ADC3BC8A"
+					item: {
+						Count: 1
+						id: "minecraft:chainmail_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "35362018ADC3BC8B"
+					item: {
+						Count: 1
+						id: "minecraft:chainmail_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "35362018ADC3BC8C"
+					item: {
+						Count: 1
+						id: "minecraft:chainmail_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "35362018ADC3BC8D"
+					item: {
+						Count: 1
+						id: "minecraft:chainmail_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Lorica Hamata"
+			x: 4.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["35362018ADC3BC89"]
+			description: ["A warrior who relies solely on their armor is a warrior who is waiting to be exhausted. Forge an iron-bound shield to deflect the strikes of the scavengers and the arrows of the skeletons. Make your arm an extension of the wall. Let them break themselves against your unyielding aegis."]
+			id: "2B58F8EDFFD31134"
+			subtitle: "The Unyielding Aegis"
+			tasks: [{
+				id: "3B8AB03D5CCAD481"
+				item: {
+					Count: 1
+					id: "minecraft:shield"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "The Iron-Bound Shield"
+			x: 6.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2B58F8EDFFD31134"]
+			description: ["Discard the blunt edges of stone for the honed dominion of iron. Picks that can bite into the deepest veins and blades that can cleave through the hides of the mythical beasts. Master the tools that carved kingdoms out of the wilderness. Dominion is not given; it is forged."]
+			id: "22E8AA2215F1F360"
+			subtitle: "Master the Earth"
+			tasks: [
+				{
+					id: "22E8AA2215F1F36A"
+					item: {
+						Count: 1
+						id: "minecraft:iron_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22E8AA2215F1F36B"
+					item: {
+						Count: 1
+						id: "minecraft:iron_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22E8AA2215F1F36C"
+					item: {
+						Count: 1
+						id: "minecraft:iron_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22E8AA2215F1F36D"
+					item: {
+						Count: 1
+						id: "minecraft:iron_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Tools of Dominion"
+			x: 8.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22E8AA2215F1F360"]
+			description: ["Bolted over your mail, these rigid iron plates are the final barrier between you and the grave. They turn mortal strikes into superficial bruises and keep your vital core whole. But remember: the weight of survival is heavy. It will drain your speed and restrict your vision. Wear it with respect."]
+			id: "22E8AA2215F1F361"
+			subtitle: "The Weight of Survival"
+			tasks: [
+				{
+					id: "22E8AA2215F1F37A"
+					item: {
+						Count: 1
+						id: "minecraft:iron_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22E8AA2215F1F37B"
+					item: {
+						Count: 1
+						id: "minecraft:iron_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22E8AA2215F1F37C"
+					item: {
+						Count: 1
+						id: "minecraft:iron_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "22E8AA2215F1F37D"
+					item: {
+						Count: 1
+						id: "minecraft:iron_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Iron Plate: The Second Skin"
+			x: 10.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22E8AA2215F1F361"]
+			description: ["The age of simple masonry is over. High-temperature refractory engineering is required to tame the heat needed for high-carbon steel. Build the industrial bastion of the blast furnace and the smoker. Efficiency is the only way to outpace the mounting difficulty of the world."]
+			id: "22E8AA2215F1F362"
+			subtitle: "Refractory Might"
+			tasks: [
+				{
+					id: "22E8AA2215F1F38A"
+					item: "minecraft:blast_furnace"
+					type: "item"
+				}
+				{
+					id: "22E8AA2215F1F38B"
+					item: "minecraft:smoker"
+					type: "item"
+				}
+			]
+			title: "The Industrial Bastion"
+			x: 12.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["22E8AA2215F1F362"]
+			description: ["A massive, solid block of forged metal where the destiny of gear is decided. The anvil is the smith's altar, where broken blades are mended and the weak iron of the past is reshaped into the strength of the future. Hammer the world until it takes the shape you desire."]
+			id: "0000000000000207"
+			rewards: [{
+				id: "18CCFBCF25CC9EA7"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Hammer and Anvil"
+			tasks: [{
+				id: "000000000000020A"
+				item: "minecraft:anvil"
+				type: "item"
+			}]
+			title: "The Smith's Altar"
+			x: 14.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["35362018ADC3BC89"]
+			description: ["In the directional chaos of the front lines, hesitation is death. Practice your swings and master your ranges on a straw training dummy. Muscle memory is the only thing that will keep your shield up and your blade true when the sieges reach your gates. The dance of death requires a disciplined partner."]
+			id: "7F301389D98E491A"
+			subtitle: "The Dance of Death"
+			tasks: [{
+				id: "7F301389D98E491E"
+				item: "dummmmmmy:target_dummy"
+				type: "item"
+			}]
+			title: "Combat Pacing"
+			x: 4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["7F301389D98E491A"]
+			description: ["The world is cold, but a loyal hound is warm. In the chaos of the Iron Age, a companion can watch your back when the shadows move. They are stray souls in a broken world—give them purpose, and they will give you their life. A wolf at your side is one less predator at your throat."]
+			id: "000000000000022D"
+			optional: true
+			rewards: [
+				{
+					count: 6
+					id: "1160358B2D81D4D6"
+					item: "farmersdelight:dog_food"
+					type: "item"
+				}
+				{
+					id: "1F6982519CD9524F"
+					type: "xp"
+					xp: 50
+				}
+			]
+			subtitle: "Stray Souls"
+			tasks: [{
+				icon: "minecraft:wolf_spawn_egg"
+				id: "7389FA6A29E560E9"
+				observe_type: 5
+				timer: 0L
+				to_observe: "minecraft:wolf"
+				type: "observation"
+			}]
+			title: "Companions in Chaos"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["000000000000022D"]
+			description: ["The siege lines are thick with the rot of the undead and the malice of the pack. To hold your fortress, you must thin their numbers. Cleanse the perimeter and purge the scavengers that wait for your walls to fail. Every kill is a temporary peace bought with the edge of your blade."]
+			id: "7F301389D98E491B"
+			rewards: [
+				{
+					count: 8
+					id: "1EEAD22BE4C728E2"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "2C8C67B2B303151C"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			subtitle: "Cleanse the Siege"
+			tasks: [
+				{
+					entity: "minecraft:zombie"
+					icon: "minecraft:zombie_head"
+					id: "058517FDF8FD679E"
+					type: "kill"
+					value: 16L
+				}
+				{
+					entity: "minecraft:skeleton"
+					icon: "minecraft:skeleton_skull"
+					id: "058517FDF8FD679F"
+					type: "kill"
+					value: 16L
+				}
+				{
+					entity: "minecraft:spider"
+					icon: "minecraft:spider_eye"
+					id: "058517FDF8FD67A0"
+					type: "kill"
+					value: 16L
+				}
+			]
+			title: "Thinning the Horde"
+			x: 8.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["22E8AA2215F1F360"]
+			description: ["The surface is a battlefield, but the dark below is a tomb. The deep earth hides ancient terrors that have waited eons for the sound of a pickaxe. Bring ventilation, light, and the courage to face the things that never saw the sun. The Mundus Subterraneus does not forgive the unprepared."]
+			id: "0000000000000227"
+			rewards: [{
+				id: "6E80DB72BDDCB5F6"
+				type: "xp"
+				xp: 5
+			}]
+			subtitle: "The Dark Below"
+			tasks: [{
+				id: "5EFE24EEB78EF01C"
+				title: "I understand the risks of the dark."
+				type: "checkmark"
+			}]
+			title: "Mundus Subterraneus"
+			x: 9.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["22E8AA2215F1F360"]
+			description: ["To hold a kingdom, you must be able to move it. Master the logistics of supply carts and heavy beasts of burden. Transporting the wealth of the earth and the spoils of war requires more than just your hands. Strengthen the wheel and the axle, or watch your progress stall in the mud."]
+			id: "6C459C6477684FEB"
+			optional: true
+			rewards: [{
+				id: "1CA135C1F4EB4C15"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "Wheel and Axle"
+			tasks: [{
+				id: "012EEB7F0FE83AC2"
+				item: "astikorcarts:supply_cart"
+				type: "item"
+			}]
+			title: "Logistics of War"
+			x: 7.0d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"000000000000021B"
+				"000000000000021E"
+				"0000000000000207"
+				"7F301389D98E491B"
+				"550B29D809A27EB9"
+				"3854541EB3AA0716"
+			]
+			description: [
+				"You have survived the initial, crushing friction of the Iron Age. Your walls are standing, your plate is locked, and your blade has tasted the blood of the pack. You are no longer just a survivor; you are the master of your domain."
+				"But do not grow complacent. The world is growing darker, and the next chapter demands the extraction of complex alloys and the construction of massive, world-defying fortifications. Claim your majesty, or lose it to the coming storm."
+			]
+			id: "71AD12667155E3FF"
+			shape: "gear"
+			size: 1.5d
+			subtitle: "Master of Iron"
+			tasks: [{
+				id: "71AD12667155E3FE"
+				title: "Claiming Majesty"
+				type: "checkmark"
+			}]
+			title: "Dominus Ferreus"
+			x: 16.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["55EE7D87BAEA4241"]
+			description: ["Even the strongest plate needs a soft inner lining. Mend your garments and reinforce your under-mesh at the sewing table. It is where the fine, essential details of survival are stitched together. A warrior with a torn lining is a warrior with a cold core. Stitch for war."]
+			id: "3854541EB3AA0716"
+			subtitle: "Stitched for War"
+			tasks: [{
+				id: "779163D6A82F3479"
+				item: "legendarysurvivaloverhaul:sewing_table"
+				type: "item"
+			}]
+			title: "Tailor of Resilience"
+			x: 10.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["22E8AA2215F1F360"]
+			description: ["Thirst is the quietest executioner. A simple vessel for a vital need—never let the fire in your throat distract you from the iron in your hand. Quench the fire, and keep moving. In this world, to stop is to die."]
+			id: "6D6219F3E58683DF"
+			subtitle: "Quench the Fire"
+			tasks: [{
+				id: "4BA9E5F30A71D3A2"
+				item: "legendarysurvivaloverhaul:canteen"
+				type: "item"
+			}]
+			title: "The Hydration Vessel"
+			x: 7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0000000000000123"]
+			description: [
+				"Interact with a Fletching Table holding components in order: Flint, Stick, Feather, then String. Success yields 4x Arrows."
+				""
+				"Tip: Sneak + M2 with an empty hand to reset the table."
+			]
+			id: "1A2B3C4D5E6F7082"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				count: 4
+				id: "3C4D5E6F708192A3"
+				item: "minecraft:arrow"
+				team_reward: false
+				type: "item"
+			}]
+			subtitle: "The Archer's Craft"
+			tasks: [{
+				consume_items: false
+				count: 4L
+				id: "5E6F708192A3B4C5"
+				item: "minecraft:arrow"
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "Tactile Fletching"
+			x: 0.0d
+			y: 5.0d
+		}
+	]
+	title: "II. Sanguis et Ferrum"
+}

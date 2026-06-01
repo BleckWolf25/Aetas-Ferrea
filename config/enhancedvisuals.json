@@ -1,0 +1,20 @@
+{
+  "messages": {
+    "deathMessages": [
+      "Your armor was no match for the kinetic strike.",
+      "Life is hard. Deal with it!",
+      "The shield shattered. The bone followed.",
+      "You failed to parry.",
+      "The blade found the gaps in your maille.",
+      "The weight of your gear dragged you down.",
+      "The wilderness does not negotiate",
+      "Another soul claimed by the dirt.",
+      "The ravens will feast well tonight.",
+      "Your lineage ends in the mud.",
+      "Iron and blood... mostly blood.",
+      "Your story ends as a warning to others.",
+      "Even the mightiest steel turns to rust."
+    ],
+    "enabled": true
+  }
+}

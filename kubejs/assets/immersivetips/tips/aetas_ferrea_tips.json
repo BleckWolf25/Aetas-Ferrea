@@ -1,0 +1,92 @@
+{
+  "tips": [
+    {
+      "text": "Natura non contristatur. Nature does not care if you live or die. Every choice has a price.",
+      "color": "dark_red"
+    },
+    {
+      "text": "Sanguis et ferrum. Blood and iron are the only currencies that matter in the Iron Age.",
+      "color": "gray"
+    },
+    {
+      "text": "Predators can smell your open wounds from over a hundred paces away. Bind your flesh, or become the prey.",
+      "item": "legendarysurvivaloverhaul:bandage",
+      "color": "red"
+    },
+    {
+      "text": "Punching trees will only break your hands. Scavenge the ground for loose pebbles and twigs to craft your first edge.",
+      "item": "minecraft:flint",
+      "color": "gold"
+    },
+    {
+      "text": "The dark is not merely an absence of light; it is a hungry thing. Keep your flickering bulwark alive.",
+      "item": "minecraft:torch",
+      "color": "dark_gray"
+    },
+    {
+      "text": "Raw river water is a slow executioner. Boil away the corruption before you drink, or rot from within.",
+      "item": "legendarysurvivaloverhaul:purified_water_bottle",
+      "color": "aqua"
+    },
+    {
+      "text": "Heavy plate armor makes you an unstoppable tank but severely drains your speed and restricts your vision.",
+      "item": "minecraft:iron_chestplate",
+      "color": "gray"
+    },
+    {
+      "text": "Every weapon has a unique reach and swing. Learn the rhythm of war, or be buried by it.",
+      "item": "minecraft:iron_sword",
+      "color": "dark_green"
+    },
+    {
+      "text": "A hole in the ground is a grave, not a home. Build walls capable of withstanding organized sieges.",
+      "item": "minecraft:stone_bricks",
+      "color": "dark_gray"
+    },
+    {
+      "text": "The seasons are as deadly as any blade. Insulate your layers against systemic frost and hyperthermic shock.",
+      "item": "legendarysurvivaloverhaul:sun_fern_leaf",
+      "color": "yellow"
+    },
+    {
+      "text": "Slumber is a dangerous gamble. You will awake with a hollow belly and a parched throat. Stockpile rations.",
+      "item": "minecraft:white_bed",
+      "color": "light_purple"
+    },
+    {
+      "text": "The deep earth hides ancient terrors that have waited eons for the sound of a pickaxe. Bring courage.",
+      "item": "minecraft:iron_pickaxe",
+      "color": "dark_purple"
+    },
+    {
+      "text": "A warrior is only as strong as their last meal. Balance your humors and your nutrients to maintain your stamina.",
+      "item": "farmersdelight:cooking_pot",
+      "color": "gold"
+    },
+    {
+      "text": "Forging high-carbon steel requires more than a simple fire. Mastery of the blast furnace is your next step.",
+      "item": "minecraft:blast_furnace",
+      "color": "dark_red"
+    },
+    {
+      "text": "Golden tools are soft and dull as they break, but to the desperate, they gleam with the authority of empire.",
+      "item": "minecraft:golden_sword",
+      "color": "gold"
+    },
+    {
+      "text": "Lore: The fallen kingdoms were not destroyed by time, but by the creatures that now rule the night.",
+      "item": "minecraft:skeleton_skull",
+      "color": "dark_gray"
+    },
+    {
+      "text": "In single-player, death is final. Memento Mori. Remember that you must die.",
+      "item": "minecraft:skeleton_skull",
+      "color": "dark_red"
+    },
+    {
+      "text": "In multiplayer, a friend can revive you, but at the permanent cost of your total health pool.",
+      "item": "legendarysurvivaloverhaul:bandage",
+      "color": "red"
+    }
+  ]
+}

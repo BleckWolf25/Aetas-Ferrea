@@ -1,0 +1,149 @@
+{
+  "_schemaVersion": 7,
+  "_lastMCVersionId": 763,
+  "generalSettings": {
+    "detectATLauncherInstance": true,
+    "detectCurseManifest": true,
+    "detectMultiMCManifest": true,
+    "detectMCUpdaterInstance": true,
+    "detectTechnicPack": true,
+    "detectModrinthPack": true,
+    "detectBiomeData": true,
+    "detectDimensionData": true,
+    "detectWorldData": true,
+    "clientId": "450485984333660181",
+    "defaultIcon": "grass",
+    "enableJoinRequests": true,
+    "preferredClientLevel": 3,
+    "resetTimeOnInit": true,
+    "autoRegister": true
+  },
+  "biomeSettings": {
+    "fallbackBiomeIcon": "the_overworld",
+    "biomeData": {
+      "default": {
+        "textOverride": "Scouting the {biome.name}"
+      }
+    }
+  },
+  "dimensionSettings": {
+    "fallbackDimensionIcon": "unknown",
+    "dimensionData": {
+      "default": {
+        "textOverride": "Breathing the air of {dimension.name}"
+      }
+    }
+  },
+  "serverSettings": {
+    "fallbackServerIcon": "default",
+    "fallbackServerName": "Aetas Ferrea",
+    "fallbackServerMotd": "Sanguis et Ferrum",
+    "serverData": {
+      "default": {
+        "textOverride": "Defending the Realm on {server.name}"
+      }
+    },
+    "pingRateInterval": 5,
+    "pingRateUnit": "minutes"
+  },
+  "statusMessages": {
+    "mainMenuData": {
+      "textOverride": "Contemplating Mortality (Main Menu)"
+    },
+    "loadingData": {
+      "textOverride": "Tempering Sanguis et Ferrum..."
+    },
+    "lanData": {
+      "textOverride": "Holding the Outpost (LAN) | Day {world.time.day}"
+    },
+    "singleplayerData": {
+      "textOverride": "A Lone Soul in the Mud | Day {world.time.day}"
+    },
+    "realmData": {
+      "textOverride": "Garrisoned in the Kingdom | Day {world.time.day}"
+    }
+  },
+  "advancedSettings": {
+    "enablePerGui": false,
+    "enablePerItem": true,
+    "enablePerEntity": true,
+    "formatWords": true,
+    "debugMode": false,
+    "verboseMode": false,
+    "refreshRate": 2,
+    "allowPlaceholderPreviews": false,
+    "guiSettings": {
+      "fallbackGuiIcon": "unknown",
+      "guiData": {
+        "default": {
+          "textOverride": "Reviewing ledger: {screen.name}"
+        }
+      }
+    },
+    "itemMessages": {
+      "default": "Wielding {item.message.holding}"
+    },
+    "entitySettings": {
+      "fallbackEntityIcon": "unknown",
+      "targetData": {
+        "default": {
+          "textOverride": "Confronting a {entity.target.name}"
+        }
+      },
+      "ridingData": {
+        "default": {
+          "textOverride": "Mounted atop a {entity.riding.name}"
+        }
+      }
+    },
+    "allowEndpointIcons": true,
+    "serverIconEndpoint": "https://api.mcsrvstat.us/icon/{server.address.short}",
+    "playerSkinEndpoint": "https://mc-heads.net/avatar/{getOrDefault(player.uuid.short, player.name)}",
+    "allowDuplicatePackets": false,
+    "maxConnectionAttempts": 15,
+    "enableClassGraph": false
+  },
+  "accessibilitySettings": {
+    "languageId": "en_us",
+    "stripTranslationColors": false,
+    "stripTranslationFormatting": false,
+    "stripExtraGuiElements": false,
+    "configKeyCode": 269
+  },
+  "displaySettings": {
+    "presenceData": {
+      "enabled": true,
+      "useAsMain": false,
+      "isInstance": false,
+      "activityType": 0,
+      "statusDisplayType": 0,
+      "partyPrivacy": 1,
+      "details": "{player and player.health ? format('❤️ HP: %s/%s | 🌲 %s [%s, %s]', round(player.health.current, 0), round(player.health.max, 0), getOrDefault(biome.name, 'Unknown Biome'), round(player.position.x, 0), round(player.position.z, 0)) : menu.message}",
+      "detailsUrl": "",
+      "gameState": "{player and player.health ? format('%s | %s', getOrDefault(server.message, 'Singleplayer'), getOrDefault(entity.riding.message, getOrDefault(entity.target.message, format('⏰ %s (%s)', world.time.format_12, getOrDefault(world.weather.name, 'Clear'))))) : menu.message}",
+      "gameStateUrl": "",
+      "appName": "",
+      "largeImageKey": "{getOrDefault(menu.icon, dimension.icon)}",
+      "largeImageText": "{getOrDefault(menu.message, dimension.message)}",
+      "largeImageUrl": "",
+      "smallImageKey": "modrinth",
+      "smallImageText": "🛡️ Aetas Ferrea",
+      "smallImageUrl": "",
+      "startTimestamp": "{data.general.time}",
+      "endTimestamp": "",
+      "buttons": {
+        "0": {
+          "label": "🛡️ Face the Iron Age",
+          "url": "https://modrinth.com/modpack/aetas-ferrea"
+        }
+      }
+    },
+    "dynamicIcons": {},
+    "dynamicVariables": {
+      "mods": "{general.mods} Mod(s)",
+      "player_info_coordinate": "At {player.position.x}, {player.position.z}",
+      "players": "{server.players.current} / {server.players.max} Players",
+      "pack": "{pack.name}"
+    }
+  }
+}

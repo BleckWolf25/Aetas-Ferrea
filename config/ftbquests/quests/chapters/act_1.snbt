@@ -1,0 +1,770 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "act_1"
+	group: "222ABD79E8D2DC44"
+	hide_quest_details_until_startable: true
+	icon: "minecraft:soul_campfire"
+	id: "0000000000000100"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"0000000000000010"
+				"0000000000000020"
+				"0000000000000030"
+				"0000000000000040"
+			]
+			dependency_requirement: "one_completed"
+			description: [
+				""
+				""
+				"The winds of the Iron Age howl through the ruins of what once was. You wake with nothing but the clothes on your back and a mounting dread."
+				""
+				"Natura non contristatur. Nature does not care if you live or die. Every step is a choice, and every choice has a price."
+				""
+				""
+			]
+			hide_until_deps_visible: true
+			id: "0000000000000101"
+			rewards: [{
+				auto: "enabled"
+				id: "0000000000000103"
+				team_reward: false
+				type: "xp"
+				xp: 10
+			}]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "Natura non contristatur."
+			tasks: [{
+				id: "0000000000000102"
+				title: "I accept my fate."
+				type: "checkmark"
+			}]
+			title: "A Cold Awakening"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0000000000000101"]
+			description: [
+				"In this age, a wound is not just a loss of 'hearts'. Your body is a machine of fragile parts."
+				""
+				"Localized Damage: Taking a blow to the head will blur your vision and cause nausea. A broken leg will slow you to a crawl, rendering you easy prey."
+				""
+				"Bleeding: Deep cuts will not heal on their own. You must apply bandages to stop the flow of life, otherwise you will bleed out in the mud."
+			]
+			icon: {
+				Count: 1
+				id: "legendarysurvivaloverhaul:bandage"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "4A1B2C3D4E5F6A7B"
+			rewards: [{
+				auto: "enabled"
+				id: "5B6C7D8E9F0A1B2C"
+				team_reward: false
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			subtitle: "Fragile Flesh and Broken Bone"
+			tasks: [{
+				id: "6C7D8E9F0A1B2C3D"
+				title: "I understand my mortality."
+				type: "checkmark"
+			}]
+			title: "Lore: The Mortal Coil"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0000000000000101"]
+			description: [
+				"While you can carry many items in your pack, the equipment you wear and wield has a severe physical toll on your body."
+				""
+				"Equipment Weight: Heavy plate armor and large weapons will significantly reduce your movement speed and drain your stamina faster."
+				""
+				"Choose your arsenal wisely. A heavily armored knight cannot outrun the horde."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "7D8E9F0A1B2C3D4E"
+			rewards: [{
+				auto: "enabled"
+				id: "0344B26AC32F350F"
+				team_reward: false
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			subtitle: "The Physical Toll of War"
+			tasks: [{
+				id: "19A679F6D79C0181"
+				title: "I will balance my steel."
+				type: "checkmark"
+			}]
+			title: "Lore: The Burden of Steel"
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["0000000000000101"]
+			description: [
+				"Swinging a sword is an art of timing, distance, and direction."
+				""
+				"Dynamic Combat: Every weapon has a unique reach, sweep, and swing speed. Greatswords cleave through groups, while lances pierce from afar."
+				""
+				"Do not just attack mindlessly, step into your strikes and learn the rhythm of war."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_sword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "0A1B2C3D4E5F6A7B"
+			rewards: [{
+				auto: "enabled"
+				id: "1B2C3D4E5F6A7B8C"
+				team_reward: false
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			subtitle: "Master the Art of the Kill"
+			tasks: [{
+				id: "2C3D4E5F6A7B8C9D"
+				title: "I will master the blade."
+				type: "checkmark"
+			}]
+			title: "Lore: The Rhythm of War"
+			x: -2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0000000000000101"]
+			description: [
+				"The sky and the earth are as deadly as any blade."
+				""
+				"Thirst: Clear water is rare. Drinking from stagnant pools or swamps is a gamble with disease and parasites."
+				""
+				"Temperature: The freezing cold of the night and the blistering heat of the forge will kill you if you are unprepared. Manage your clothing and shelter."
+			]
+			icon: "minecraft:water_bucket"
+			id: "3D4E5F6A7B8C9D0E"
+			rewards: [{
+				auto: "enabled"
+				id: "4E5F6A7B8C9D0E1F"
+				team_reward: false
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			subtitle: "Thirst and the Bitter Cold"
+			tasks: [{
+				id: "5F6A7B8C9D0E1F2A"
+				title: "I will respect the elements."
+				type: "checkmark"
+			}]
+			title: "Lore: Breath and Bone"
+			x: 2.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["0000000000000101"]
+			description: [
+				"The creatures of the Iron Age are not brainless."
+				""
+				"Blood Scent: If you are bleeding, predators will smell you from over a hundred paces away and track you down."
+				""
+				"Sound: Mining blocks, sprinting, or fighting makes noise. The hordes are listening. Move quietly if you wish to survive."
+			]
+			icon: "minecraft:zombie_head"
+			id: "6F5E4D3C2B1A0001"
+			rewards: [{
+				auto: "enabled"
+				id: "6F5E4D3C2B1A0002"
+				team_reward: false
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			subtitle: "They Hear Your Heartbeat"
+			tasks: [{
+				id: "6F5E4D3C2B1A0003"
+				title: "I will watch my step."
+				type: "checkmark"
+			}]
+			title: "Lore: The Eyes in the Dark"
+			x: -1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0000000000000101"]
+			description: [
+				"A dirt hut will not save you. The hordes will adapt to your defenses."
+				""
+				"Sieges: Monsters will form groups, scale walls, dig through soft blocks, and find weaknesses in your perimeter."
+				""
+				"You are not gonna build a house you are going to build a fortress to withstand the end of the world."
+			]
+			icon: "minecraft:stone_bricks"
+			id: "6F5E4D3C2B1A0004"
+			rewards: [{
+				auto: "enabled"
+				id: "6F5E4D3C2B1A0005"
+				team_reward: false
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			subtitle: "No Wall is High Enough"
+			tasks: [{
+				id: "6F5E4D3C2B1A0006"
+				title: "I will build walls of stone."
+				type: "checkmark"
+			}]
+			title: "Lore: The Siege"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["0000000000000101"]
+			description: [
+				"You cannot punch trees to survive. Doing so will only break your hands."
+				""
+				"Search the ground for loose pebbles and snap twigs from leaves or bushes to gather Sticks."
+				""
+				"Scavenging: Breaking loose Rocks has a 25% chance to yield Flint."
+				""
+				"Tip: Flint is often found in gravel deposits near water or in shallow caves."
+			]
+			id: "0000000000000104"
+			rewards: [{
+				auto: "enabled"
+				id: "609738B9830B38B7"
+				team_reward: false
+				type: "xp"
+				xp: 5
+			}]
+			shape: "hexagon"
+			subtitle: "Sticks and Stones"
+			tasks: [
+				{
+					consume_items: false
+					count: 2L
+					id: "000000000000010A"
+					item: "minecraft:stick"
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "000000000000010B"
+					item: "minecraft:flint"
+					type: "item"
+				}
+			]
+			title: "Scavenging for Life"
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0000000000000104"]
+			description: [
+				"With a stick and a sharp piece of flint, you can finally defend yourself barely."
+				""
+				"Use your gathered Flint and Stick to craft a Flint Knife. This is your first tool, and your only hope."
+			]
+			id: "0000000000000105"
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "000000000000010D"
+				item: "minecraft:apple"
+				team_reward: true
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "A Desperate Weapon"
+			tasks: [{
+				consume_items: false
+				id: "000000000000010C"
+				item: {
+					Count: 1
+					id: "farmersdelight:flint_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				match_nbt: true
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "The First Edge"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0000000000000104"]
+			description: [
+				"The ruins of civilization are not empty. Venatores (Vindicators) and Praedatores (Pillagers) roam the wilds, claiming what remains."
+				""
+				"Look for them in dense forests, open plains, and the stone ruins of forgotten villages. They are organized, armed, and hostile. Avoid them until you have armor."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:iron_axe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "78E9A2B3C4D5F601"
+			rewards: [{
+				auto: "enabled"
+				id: "1A2B3C4D5E6F7081"
+				team_reward: false
+				type: "xp"
+				xp: 10
+			}]
+			subtitle: "Avoid the Vultures"
+			tasks: [{
+				id: "2B3C4D5E6F708192"
+				title: "I will watch the shadows."
+				type: "checkmark"
+			}]
+			title: "Tip: The Fallen Legions"
+			x: -2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0000000000000104"]
+			description: [
+				"Heat is life. Without a fire, the night's chill will claim you before the wolves do."
+				""
+				"Assemble a Campfire. It provides warmth, a light source to ward off predators, and a way to cook raw meat."
+				""
+				"Tip: Campfires will slowly soothe your core, mending overall hearts, but shattered limbs require medicine."
+			]
+			id: "3D4E5F6A7B8C9D0F"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "4E5F6A7B8C9D0E20"
+				item: "minecraft:cooked_beef"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "Ward Off the Chill"
+			tasks: [{
+				consume_items: false
+				id: "5F6A7B8C9D0E1F3B"
+				item: "minecraft:campfire"
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "Survival Optional: The Eternal Hearth"
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["0000000000000105"]
+			description: [
+				"Tools need to be bound tightly, otherwise they will fall apart in your hands."
+				""
+				"Use your Flint Knife to cut tall grass for Straw, then weave it into Rope. You will need a lot of this."
+			]
+			id: "0000000000000106"
+			shape: "hexagon"
+			subtitle: "Bind it Tight"
+			tasks: [{
+				consume_items: false
+				id: "000000000000010F"
+				item: "farmersdelight:rope"
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "Binding Material"
+			x: 0.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["0000000000000106"]
+			description: [
+				"All basic Wooden and Stone tools require Rope to assemble."
+				""
+				"Craft your first bound Wooden Axe to finally begin harvesting logs and shaping the world to your will."
+			]
+			id: "0000000000000107"
+			rewards: [{
+				auto: "enabled"
+				id: "0000000000000111"
+				team_reward: false
+				type: "xp"
+				xp: 15
+			}]
+			shape: "hexagon"
+			subtitle: "Taming the Wild"
+			tasks: [{
+				consume_items: false
+				id: "0000000000000110"
+				item: {
+					Count: 1
+					id: "minecraft:wooden_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "Tools of the Trade"
+			x: 0.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0000000000000107"]
+			description: [
+				"While a Wooden Axe is essential for logs, having a full set of basic tools will make your early survival much smoother."
+				""
+				"Complete your wooden arsenal. Remember that all of these require Rope!"
+			]
+			id: "25D3ACBC1C2E5C47"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "6F581A2E4B167E0A"
+				team_reward: true
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "The Carpenter's Kit"
+			tasks: [
+				{
+					consume_items: false
+					id: "716D8145819792B2"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "48E9A25AC2D1B444"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "6F458CBA30B1E5E7"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5BD096560EC96BCA"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "4FE6B73D908DD5EE"
+					item: {
+						Count: 1
+						id: "minecraft:wooden_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Wooden Arsenal"
+			x: 2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0000000000000107"]
+			description: [
+				"In the Iron Age, sleep is no luxury it is a brutal necessity. Yet, you will find no comfort in simple wool here. A proper bed demands a rigid wooden frame and heavy fabric to withstand the elements."
+				""
+				"Construct a Bed to establish a sanctuary, anchor your fleeting soul, and wait out the freezing, horde-infested nights."
+				""
+				"⚠️ THE COST OF SLUMBER:"
+				"Slumber is a dangerous gamble. While a night's rest offers fleeting relief to your battered limbs, your metabolism never sleeps. Expect to awake with a hollow belly and a parched throat significantly drained of nutrition and hydration."
+				""
+				"Ensure you possess rations before you dare close your eyes."
+			]
+			id: "2A3B4C5D6E7F8094"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "4D5E6F708192A3B5"
+				team_reward: true
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "The Price of Slumber"
+			tasks: [{
+				consume_items: false
+				id: "6F708192A3B4C5D7"
+				item: {
+					Count: 1
+					id: "minecraft:white_bed"
+					tag: { }
+				}
+				only_from_crafting: false
+				title: "Any Bed"
+				type: "item"
+			}]
+			title: "A Place to Rest"
+			x: -2.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0000000000000107"]
+			description: [
+				"Raw cobblestone is too jagged and brittle to bind directly to a hilt."
+				""
+				"Knapping: Combine Cobblestone with 2x Flint in a crafting grid to flake the stone into a smooth, manageable block of Stone."
+			]
+			id: "0000000000000120"
+			rewards: [{
+				auto: "enabled"
+				id: "0000000000000121"
+				team_reward: true
+				type: "xp"
+				xp: 25
+			}]
+			shape: "hexagon"
+			subtitle: "Shaping the Earth"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "0000000000000122"
+				item: "minecraft:stone"
+				only_from_crafting: false
+				type: "item"
+			}]
+			title: "Flint Knapping"
+			x: 0.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["0000000000000120"]
+			description: [
+				"Processed stone makes for reliable, durable tools."
+				""
+				"These carry a significant durability bonus (+20 from vanilla). Remember: Rope is essential for assembly."
+			]
+			id: "0000000000000123"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "133D1BD6724011F5"
+					item: {
+						Count: 1
+						id: "minecraft:stone_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					team_reward: false
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "0000000000000124"
+					team_reward: true
+					type: "xp"
+					xp: 100
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Strength from the Stone"
+			tasks: [
+				{
+					id: "0000000000000125"
+					item: {
+						Count: 1
+						id: "minecraft:stone_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					consume_items: false
+					id: "0000000000000126"
+					item: {
+						Count: 1
+						id: "minecraft:stone_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2EFE82A2D24277EC"
+					item: {
+						Count: 1
+						id: "minecraft:stone_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Iron Resolve, Stone Strength"
+			x: 0.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["0000000000000120"]
+			description: [
+				"If you are desperate, you can bind Mossy Cobblestone directly."
+				""
+				"However, mossy stone yields weathered tools that are already damaged when crafted, breaking much faster (-20 durability from vanilla)."
+			]
+			icon: "minecraft:mossy_cobblestone"
+			id: "5E1A2B3C4D5F6071"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "23D4E5F6A7B8C9D0"
+				team_reward: false
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "Brittle Alternatives"
+			tasks: [{
+				consume_items: false
+				count: 8L
+				id: "7B8C9D0E1F2A3B4C"
+				item: "minecraft:mossy_cobblestone"
+				type: "item"
+			}]
+			title: "Weathered Alternatives"
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["2A3B4C5D6E7F8094"]
+			description: [
+				"Walls are the difference between a survivor and a statistic."
+				""
+				"Build a basic shelter to protect yourself from the freezing temperature and the predatory eyes in the dark. Make sure the walls are thick."
+			]
+			id: "4A5B6C7D8E9F00B6"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "5B6C7D8E9F0A1B2D"
+				team_reward: true
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "Shelter from the Storm"
+			tasks: [{
+				id: "6C7D8E9F0A1B2C3E"
+				title: "Established a Perimeter"
+				type: "checkmark"
+			}]
+			title: "Survival Optional: Fortification Basics"
+			x: -4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0000000000000107"]
+			description: [
+				"Logs are incredibly heavy and will weigh you down."
+				""
+				"Shortcut: Hollow out 8x Logs directly in a crafting table to create 4x Chests immediately, saving you time and letting you drop your heavy inventory."
+			]
+			id: "2A3B4C5D6E7F8093"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "4D5E6F708192A3B4"
+				team_reward: true
+				type: "xp"
+				xp: 25
+			}]
+			subtitle: "Organized Scavenging"
+			tasks: [{
+				consume_items: false
+				count: 2L
+				id: "6F708192A3B4C5D6"
+				item: "minecraft:chest"
+				optional_task: true
+				type: "item"
+			}]
+			title: "Survival Shortcut: Bulk Storage"
+			x: 4.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["0000000000000105"]
+			description: [
+				"If you are short on string from spiders, you can manufacture it yourself."
+				""
+				"Shred plant fibers with your knife. Recipe: 1x Straw + 1x Flint Knife (Shapeless)."
+			]
+			id: "3A4B5C6D7E8F90A4"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				count: 2
+				id: "2C782E01F2A4FD42"
+				item: "minecraft:string"
+				team_reward: true
+				type: "item"
+			}]
+			subtitle: "Thread of Life"
+			tasks: [{
+				consume_items: false
+				id: "708192A3B4C5D6E7"
+				item: "minecraft:string"
+				type: "item"
+			}]
+			title: "Survival Shortcut: Plant-Fiber String"
+			x: 2.0d
+			y: 5.0d
+		}
+	]
+	title: "I. The Long Night"
+}

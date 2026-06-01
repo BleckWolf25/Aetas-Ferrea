@@ -1,0 +1,61 @@
+[
+  {
+    "hostile": true,
+    "maxspawndist": 96,
+    "seesky": true,
+    "result": "deny"
+  },
+  {
+    "mob": [
+      "minecraft:creeper",
+      "minecraft:witch",
+      "minecraft:phantom"
+    ],
+    "result": "deny"
+  },
+  {
+    "phase": "phase_1",
+    "mincount": {
+      "amount": 12,
+      "hostile": true
+    },
+    "seesky": true,
+    "result": "deny"
+  },
+  {
+    "phase": "phase_2",
+    "mincount": {
+      "amount": 20,
+      "hostile": true
+    },
+    "seesky": true,
+    "result": "deny"
+  },
+  {
+    "phase": "phase_3",
+    "mincount": {
+      "amount": 32,
+      "hostile": true
+    },
+    "seesky": true,
+    "result": "deny"
+  },
+  {
+    "phase": "phase_4",
+    "mincount": {
+      "amount": 45,
+      "hostile": true
+    },
+    "seesky": true,
+    "result": "deny"
+  },
+  {
+    "phase": "phase_5",
+    "mincount": {
+      "amount": 60,
+      "hostile": true
+    },
+    "seesky": true,
+    "result": "deny"
+  }
+]

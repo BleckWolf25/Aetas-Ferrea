@@ -1,0 +1,130 @@
+
+[general]
+	disable_mod = false
+	auto_start = false
+	space_modules = false
+	shadow_text = true
+	animations = true
+	animationSpeed = 1.0
+	fontScale = 0.9
+	background_color = 1867534416
+	hide_debug_crosshair = false
+	hide_sidebar = true
+	hide_bossbar = true
+	always_show_profiler = false
+	always_show_tps = true
+
+[[modules_left]]
+	name = "minecraft"
+	name_color = 11184810
+	value_color = 13735741
+	enabled = true
+
+	[modules_left.lines]
+		minecraft = true
+
+[[modules_left]]
+	name = "fps"
+	color_high = 13735741
+	color_med = 16755200
+	color_low = 16733525
+	enabled = true
+
+	[modules_left.lines]
+		fps = true
+
+[[modules_left]]
+	name = "graphics"
+	name_color = 11184810
+	value_color = 13735741
+	enabled = true
+
+	[modules_left.lines]
+		render_distance = true
+		graphics = true
+		clouds = false
+		biome_blend_radius = false
+		shader = true
+
+[[modules_left]]
+	name = "server"
+	name_color = 11184810
+	value_color = 16755200
+	enabled = true
+
+	[modules_left.lines]
+		server_tick = true
+		packets_sent = false
+		packets_received = false
+
+[[modules_left]]
+	name = "coords"
+	name_color = 13735741
+	color_x = 11184810
+	color_y = 11184810
+	color_z = 11184810
+	enabled = true
+
+	[modules_left.lines]
+		player_coords = true
+		block_coords = false
+		chunk_relative_coords = false
+		chunk_coords = false
+
+[[modules_left]]
+	name = "location"
+	name_color = 11184810
+	value_color = 13735741
+	enabled = true
+
+	[modules_left.lines]
+		dimension = true
+		facing = true
+		rotation = false
+		light = true
+		light_server = false
+		highest_block = false
+		highest_block_server = false
+		biome = true
+		local_difficulty = true
+		day_ticks = false
+		days_played = true
+		slime_chunk = false
+
+[[modules_left]]
+	name = "empty"
+	empty_lines = 1
+	enabled = true
+
+	[modules_left.lines]
+		nothing = true
+
+[[modules_right]]
+	name = "system"
+	name_color = 11184810
+	value_color = 13735741
+	memory_color_toggle = true
+	time_format = "HH:mm:ss"
+	enabled = true
+
+	[modules_right.lines]
+		time = true
+		java_version = false
+		memory_usage = true
+		allocation_rate = false
+		allocated_memory = true
+		cpu = true
+		display = true
+		gpu = true
+		gpu_utilization = true
+		opengl_version = false
+		gpu_driver = false
+
+[[modules_right]]
+	name = "empty"
+	empty_lines = 1
+	enabled = true
+
+	[modules_right.lines]
+		nothing = true
+
