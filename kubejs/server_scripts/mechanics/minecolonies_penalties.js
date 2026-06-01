@@ -45,11 +45,31 @@ LevelEvents.tick((event) => {
   
   let mourningUntil = server.persistentData.getLong("mourningUntil");
   if (server.tickCount < mourningUntil) {
-    // Apply Mining Fatigue to all citizens to simulate reduced work speed
+    // Apply Mining Fatigue IV to all citizens to significantly slow their work/interaction speed
+    // This does NOT affect movement speed.
     level.getEntities().filter(e => e.type === 'minecolonies:citizen').forEach(citizen => {
-      // Mining Fatigue IV significantly slows down any interaction/swing
-      citizen.potionEffects.add("minecraft:mining_fatigue", 120, 3, false, false);
+      citizen.potionEffects.add("minecraft:mining_fatigue", 150, 3, false, false);
     });
+  }
+});
+
+// ---------- CONTRACT OF THE DEAD: USAGE
+ItemEvents.rightClick('kubejs:contract_of_the_dead', event => {
+  const { player, server, item } = event;
+  
+  let mourningUntil = server.persistentData.getLong("mourningUntil");
+  if (server.tickCount < mourningUntil) {
+    // Clear mourning
+    server.persistentData.putLong("mourningUntil", 0);
+    item.count--;
+    
+    player.tell(Text.of("§8[§cColony§8] §6The Contract is signed in blood. The mourning period has ended early.§r"));
+    server.tell(Text.of(`§8[§cColony§8] §7${player.name.string} has restored the sovereign order. Normal operations resume.§r`));
+    
+    // Sound effect
+    server.runCommandSilent(`execute at ${player.uuid} run playsound minecraft:item.totem.use ambient @a ~ ~ ~ 1 0.5`);
+  } else {
+    player.tell(Text.of("§8[§cColony§8] §7The colony is not currently in mourning. Save this for a time of loss.§r"));
   }
 });
 
