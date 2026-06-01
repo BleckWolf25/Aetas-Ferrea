@@ -54,7 +54,7 @@ LevelEvents.tick((event) => {
 });
 
 // ---------- CONTRACT OF THE DEAD: USAGE
-ItemEvents.rightClick('kubejs:contract_of_the_dead', event => {
+ItemEvents.rightClicked('kubejs:contract_of_the_dead', event => {
   const { player, server, item } = event;
   
   let mourningUntil = server.persistentData.getLong("mourningUntil");
