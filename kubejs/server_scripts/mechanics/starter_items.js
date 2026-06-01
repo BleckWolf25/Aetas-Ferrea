@@ -22,6 +22,7 @@ PlayerEvents.loggedIn((event) => {
   // Give the FTB Quests book once per player lifetime
   if (!player.persistentData.contains("receivedStarterBook")) {
     player.give(Item.of("ftbquests:book"));
+    player.give(Item.of("minecraft:steak", 1));
     player.persistentData.putBoolean("receivedStarterBook", true);
   }
 });
