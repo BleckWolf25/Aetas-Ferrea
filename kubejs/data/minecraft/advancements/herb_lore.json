@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "legendarysurvivaloverhaul:healing_herbs"
+    },
+    "title": {
+      "text": "Herb Lore"
+    },
+    "description": {
+      "text": "Learn which plants soothe the fever and clot the blood."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:root",
+  "criteria": {
+    "has_herbs": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["legendarysurvivaloverhaul:healing_herbs"]
+          }
+        ]
+      }
+    }
+  }
+}

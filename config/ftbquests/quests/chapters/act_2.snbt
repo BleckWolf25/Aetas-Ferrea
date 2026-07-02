@@ -12,6 +12,32 @@
 		}
 	}
 	id: "71AD12667155E3B9"
+	images: [
+		{
+			height: 1.0d
+			image: "pingwheel:textures/arrow.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			height: 1.0d
+			image: "pingwheel:textures/arrow.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -2.5d
+		}
+		{
+			height: 1.0d
+			image: "pingwheel:textures/arrow.png"
+			rotation: 0.0d
+			width: 1.0d
+			x: -1.5d
+			y: -0.5d
+		}
+	]
 	order_index: 1
 	quest_links: [ ]
 	quests: [
@@ -40,7 +66,7 @@
 				type: "item"
 			}]
 			title: "The Soldier's Flask"
-			x: 9.0d
+			x: 10.0d
 			y: 0.5d
 		}
 		{
@@ -65,7 +91,7 @@
 			tasks: [
 				{
 					id: "49AB7D87BAEA424E"
-					title: " Flora Identification"
+					title: "Flora Identification"
 					type: "checkmark"
 				}
 				{
@@ -176,7 +202,7 @@
 		}
 		{
 			dependencies: ["430888FBB460352F"]
-			description: ["A hole in the ground is a grave, not a home. To withstand the coming sieges, you must reinforce your perimeter with cold stone and heavy timber. Forget aesthetics; a fortress is judged by its ability to keep the blood inside and the monsters out. Build deep, and build strong."]
+			description: ["A hole in the ground is a grave, not a home. To withstand the coming sieges, you must reinforce your perimeter with cold stone and heavy timber. Forget aesthetics, a fortress is judged by its ability to keep the blood inside and the monsters out. Build deep, and build strong."]
 			id: "000000000000020F"
 			subtitle: "Stone and Timber"
 			tasks: [
@@ -187,12 +213,12 @@
 					type: "item"
 				}
 				{
-					icon: "minecraft:oak_log"
+					icon: "minecraft:oak_planks"
 					id: "0000000000000212"
 					observe_type: 1
 					timer: 0L
-					title: "Any Log"
-					to_observe: "#minecraft:logs"
+					title: "Any Plank"
+					to_observe: "#minecraft:planks"
 					type: "observation"
 				}
 			]
@@ -592,6 +618,7 @@
 			description: ["A massive, solid block of forged metal where the destiny of gear is decided. The anvil is the smith's altar, where broken blades are mended and the weak iron of the past is reshaped into the strength of the future. Hammer the world until it takes the shape you desire."]
 			id: "0000000000000207"
 			rewards: [{
+				auto: "enabled"
 				id: "18CCFBCF25CC9EA7"
 				type: "xp"
 				xp: 100
@@ -622,20 +649,27 @@
 		}
 		{
 			dependencies: ["7F301389D98E491A"]
-			description: ["The world is cold, but a loyal hound is warm. In the chaos of the Iron Age, a companion can watch your back when the shadows move. They are stray souls in a broken world—give them purpose, and they will give you their life. A wolf at your side is one less predator at your throat."]
+			description: ["The world is cold, but a loyal hound is warm. In the chaos of the Iron Age, a companion can watch your back when the shadows move. They are stray souls in a broken world, give them purpose, and they will give you their life. A wolf at your side is one less predator at your throat."]
 			id: "000000000000022D"
 			optional: true
 			rewards: [
 				{
+					auto: "enabled"
 					count: 6
 					id: "1160358B2D81D4D6"
 					item: "farmersdelight:dog_food"
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					id: "1F6982519CD9524F"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "6EC8B9CC42A70F47"
+					item: "minecraft:bone"
+					type: "item"
 				}
 			]
 			subtitle: "Stray Souls"
@@ -652,17 +686,19 @@
 			y: 3.5d
 		}
 		{
-			dependencies: ["000000000000022D"]
+			dependencies: ["7F301389D98E491A"]
 			description: ["The siege lines are thick with the rot of the undead and the malice of the pack. To hold your fortress, you must thin their numbers. Cleanse the perimeter and purge the scavengers that wait for your walls to fail. Every kill is a temporary peace bought with the edge of your blade."]
 			id: "7F301389D98E491B"
 			rewards: [
 				{
+					auto: "enabled"
 					count: 8
 					id: "1EEAD22BE4C728E2"
 					item: "minecraft:apple"
 					type: "item"
 				}
 				{
+					auto: "enabled"
 					id: "2C8C67B2B303151C"
 					item: "minecraft:golden_apple"
 					type: "item"
@@ -701,7 +737,9 @@
 			description: ["The surface is a battlefield, but the dark below is a tomb. The deep earth hides ancient terrors that have waited eons for the sound of a pickaxe. Bring ventilation, light, and the courage to face the things that never saw the sun. The Mundus Subterraneus does not forgive the unprepared."]
 			id: "0000000000000227"
 			rewards: [{
+				auto: "enabled"
 				id: "6E80DB72BDDCB5F6"
+				team_reward: false
 				type: "xp"
 				xp: 5
 			}]
@@ -712,7 +750,7 @@
 				type: "checkmark"
 			}]
 			title: "Mundus Subterraneus"
-			x: 9.0d
+			x: 7.0d
 			y: 2.5d
 		}
 		{
@@ -720,25 +758,41 @@
 			description: ["To hold a kingdom, you must be able to move it. Master the logistics of supply carts and heavy beasts of burden. Transporting the wealth of the earth and the spoils of war requires more than just your hands. Strengthen the wheel and the axle, or watch your progress stall in the mud."]
 			id: "6C459C6477684FEB"
 			optional: true
-			rewards: [{
-				id: "1CA135C1F4EB4C15"
-				type: "xp"
-				xp: 50
-			}]
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1CA135C1F4EB4C15"
+					type: "xp"
+					xp: 50
+				}
+				{
+					auto: "enabled"
+					count: 8
+					id: "63DA5D4267A73FC4"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+			]
 			subtitle: "Wheel and Axle"
-			tasks: [{
-				id: "012EEB7F0FE83AC2"
-				item: "astikorcarts:supply_cart"
-				type: "item"
-			}]
+			tasks: [
+				{
+					id: "012EEB7F0FE83AC2"
+					item: "astikorcarts:supply_cart"
+					type: "item"
+				}
+				{
+					id: "203E529F380735FF"
+					item: "astikorcarts:animal_cart"
+					type: "item"
+				}
+			]
 			title: "Logistics of War"
-			x: 7.0d
+			x: 9.0d
 			y: 2.5d
 		}
 		{
 			dependencies: [
 				"000000000000021B"
-				"000000000000021E"
 				"0000000000000207"
 				"7F301389D98E491B"
 				"550B29D809A27EB9"
@@ -749,6 +803,21 @@
 				"But do not grow complacent. The world is growing darker, and the next chapter demands the extraction of complex alloys and the construction of massive, world-defying fortifications. Claim your majesty, or lose it to the coming storm."
 			]
 			id: "71AD12667155E3FF"
+			rewards: [
+				{
+					auto: "enabled"
+					count: 8
+					id: "6CF4D6A0EB61C901"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "7C4B1F6028E4D82B"
+					item: "minecraft:stonecutter"
+					type: "item"
+				}
+			]
 			shape: "gear"
 			size: 1.5d
 			subtitle: "Master of Iron"
@@ -757,7 +826,7 @@
 				title: "Claiming Majesty"
 				type: "checkmark"
 			}]
-			title: "Dominus Ferreus"
+			title: "Iron Age"
 			x: 16.5d
 			y: 1.5d
 		}
@@ -786,11 +855,14 @@
 				type: "item"
 			}]
 			title: "The Hydration Vessel"
-			x: 7.0d
+			x: 9.0d
 			y: 0.5d
 		}
 		{
-			dependencies: ["0000000000000123"]
+			dependencies: [
+				"0000000000000123"
+				"13769B915AA69F25"
+			]
 			description: [
 				"Interact with a Fletching Table holding components in order: Flint, Stick, Feather, then String. Success yields 4x Arrows."
 				""
@@ -800,7 +872,7 @@
 			optional: true
 			rewards: [{
 				auto: "enabled"
-				count: 4
+				count: 8
 				id: "3C4D5E6F708192A3"
 				item: "minecraft:arrow"
 				team_reward: false
@@ -816,8 +888,23 @@
 				type: "item"
 			}]
 			title: "Tactile Fletching"
-			x: 0.0d
-			y: 5.0d
+			x: 6.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["000000000000020F"]
+			description: ["The bow is a silent extension of the hunter's will, but the arrow is its teeth. Construct a fletching table to begin the tactile assembly of your ammunition. Precision starts at the bench."]
+			hide_text_until_complete: false
+			id: "13769B915AA69F25"
+			subtitle: "The Bench of Precision"
+			tasks: [{
+				id: "0A5118113BC8AB80"
+				item: "minecraft:fletching_table"
+				type: "item"
+			}]
+			title: "Tactile Assembly"
+			x: 4.0d
+			y: 0.5d
 		}
 	]
 	title: "II. Sanguis et Ferrum"

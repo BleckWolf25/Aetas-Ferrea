@@ -5,25 +5,25 @@
 		#Set Fullscreen mode
 		#Borderless let you change between screens more faster and move your mouse across monitors
 		#Allowed Values: WINDOWED, BORDERLESS, FULLSCREEN
-		fullscreen = "FULLSCREEN"
+		fullscreen = "BORDERLESS"
 		#Configure FPS Display mode
 		#Complete mode gives you min FPS count and average count
 		#Allowed Values: OFF, SIMPLE, ADVANCED
-		fpsDisplay = "ADVANCED"
+		fpsDisplay = "SIMPLE"
 		#Configure FPS Display gravity
 		#Places counter on specified corner of your screen
 		#Allowed Values: LEFT, CENTER, RIGHT
 		fpsDisplayGravity = "LEFT"
 		#Shows GPU and memory usage onto FPS display
 		#Allowed Values: OFF, ON, GPU, RAM
-		fpsDisplaySystem = "ON"
+		fpsDisplaySystem = "OFF"
 		#Configure FPS Display margin
 		#Give some space between corner and text
 		#Range: 0 ~ 48
 		fpsDisplayMargin = 12
 		#Toggle FPS Display shadow
 		#In case sometimes you can't see the text
-		fpsDisplayShadow = true
+		fpsDisplayShadow = false
 
 	[embeddiumextras.quality]
 		#Toggle fog feature
@@ -81,7 +81,7 @@
 		#Toggles Minecraft Fonts shadows
 		#Depending of the case may increase performance
 		#Gives a flat style text
-		fontShadows = true
+		fontShadows = false
 
 		[embeddiumextras.performance.distanceCulling]
 

@@ -2,5 +2,10 @@
 	chapter_groups: [
 		{ id: "0000000000000200", title: "Setup" }
 		{ id: "222ABD79E8D2DC44", title: "The Iron Age" }
+		{ id: "1A2B3C4D5E6F7085", title: "Civitas Path" }
+		{ id: "6A7B8C9D0E1F2A3B", title: "Viae Mundi Path" }
+		{ id: "5A6B7C8D9E0F1A2C", title: "Homestead" }
+		{ id: "4EE06986C43372CA", title: "Instruments of War" }
+		{ id: "73C77350C5FF9319", title: "Survivor's Journal" }
 	]
 }

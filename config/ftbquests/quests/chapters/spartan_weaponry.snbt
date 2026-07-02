@@ -1,0 +1,746 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "spartan_weaponry"
+	group: "4EE06986C43372CA"
+	hide_quest_details_until_startable: true
+	icon: {
+		Count: 1
+		id: "spartanweaponry:wooden_longsword"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "666AD12667155E3D"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"The ancient Spartans mastered the art of war through diverse weaponry. From the humble wooden training implements to the devastating diamond war machines."
+				""
+				"Begin your journey with wooden weapons—light, quick, and perfect for learning the deadly dance of the battlefield."
+			]
+			icon: {
+				Count: 1
+				id: "spartanweaponry:wooden_longsword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000200"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6660000000000201"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 12
+					id: "3B107C6AE2488AF8"
+					item: "minecraft:apple"
+					type: "item"
+				}
+				{
+					id: "473EC3832A002739"
+					item: "farmersdelight:apple_cider"
+					type: "item"
+				}
+			]
+			subtitle: "Training Grounds"
+			tasks: [
+				{
+					id: "6660000000000202"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_parrying_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000203"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000204"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_longsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000205"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_greatsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000206"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_warhammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000207"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000208"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_halberd"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000209"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_pike"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000210"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_lance"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000211"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_battleaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000212"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_flanged_mace"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000213"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_glaive"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000214"
+					item: {
+						Count: 1
+						id: "spartanweaponry:wooden_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Spartan Wooden Arsenal"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6660000000000200"]
+			description: [
+				"Stone weapons offer greater durability and striking power. The weight of the earth in your hands."
+				""
+				"Master these heavier implements before progressing to the forge. Stone is the foundation of all that follows."
+			]
+			icon: {
+				Count: 1
+				id: "spartanweaponry:stone_longsword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000300"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6660000000000301"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 2
+					id: "29D8FBD958A91722"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			subtitle: "Weight of Earth"
+			tasks: [
+				{
+					id: "6660000000000302"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_parrying_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000303"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000304"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_longsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000305"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_greatsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000306"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_warhammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000307"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000308"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_halberd"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000309"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_pike"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000310"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_lance"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000311"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_battleaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000312"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_flanged_mace"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000313"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_glaive"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000314"
+					item: {
+						Count: 1
+						id: "spartanweaponry:stone_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Spartan Stone Arsenal"
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6660000000000300"]
+			description: [
+				"Iron—the blood of the earth and the backbone of civilization. These weapons will serve you well in the battles to come."
+				""
+				"The Iron Age demands iron weapons. Forged in fire and tempered in battle, these are the tools of a true warrior."
+			]
+			icon: {
+				Count: 1
+				id: "spartanweaponry:iron_longsword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000400"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6660000000000401"
+					type: "xp"
+					xp: 300
+				}
+				{
+					count: 8
+					id: "274F3A4F683E261E"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "748101DD82B8905A"
+					item: "farmersdelight:apple_pie_slice"
+					type: "item"
+				}
+			]
+			subtitle: "Blood and Steel"
+			tasks: [
+				{
+					id: "6660000000000402"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_parrying_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000403"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000404"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_longsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000405"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_greatsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000406"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_warhammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000407"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000408"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_halberd"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000409"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_pike"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000410"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_lance"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000411"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_battleaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000412"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_flanged_mace"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000413"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_glaive"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000414"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Spartan Iron Arsenal"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["6660000000000400"]
+			description: [
+				"The pinnacle of Spartan craftsmanship. Diamond weapons are the ultimate expression of martial prowess."
+				""
+				"These blades will cleave through armor and bone alike. Wield them with honor, for they are the weapons of legends."
+			]
+			icon: {
+				Count: 1
+				id: "spartanweaponry:diamond_longsword"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000500"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6660000000000501"
+					type: "xp"
+					xp: 500
+				}
+				{
+					count: 3
+					id: "119E658F4B4F320C"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			subtitle: "Legendary Steel"
+			tasks: [
+				{
+					id: "6660000000000502"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_parrying_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000503"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_dagger"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000504"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_longsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000505"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_greatsword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000506"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_warhammer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000507"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000508"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_halberd"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000509"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_pike"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000510"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_lance"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000511"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_battleaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000512"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_flanged_mace"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000513"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_glaive"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000514"
+					item: {
+						Count: 1
+						id: "spartanweaponry:diamond_scythe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Spartan Diamond Arsenal"
+			x: 5.0d
+			y: -2.0d
+		}
+	]
+	title: "Armis"
+}

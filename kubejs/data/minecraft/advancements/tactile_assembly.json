@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:fletching_table"
+    },
+    "title": {
+      "text": "Tactile Assembly"
+    },
+    "description": {
+      "text": "Construct a fletching table to begin the tactile assembly of your ammunition."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:root",
+  "criteria": {
+    "has_fletching": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["minecraft:fletching_table"]
+          }
+        ]
+      }
+    }
+  }
+}

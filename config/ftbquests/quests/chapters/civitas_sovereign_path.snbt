@@ -1,0 +1,434 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "civitas_sovereign_path"
+	group: "1A2B3C4D5E6F7085"
+	hide_quest_details_until_startable: true
+	icon: "minecolonies:blockhuttownhall"
+	id: "444AD12667155E3B"
+	images: [{
+		height: 1.0d
+		image: "pingwheel:textures/arrow.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -4.5d
+		y: -4.5d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3330000000000001"]
+			description: [
+				"Every great kingdom begins with a single desk and a vision. The Town Hall is the administrative heart of your colony. From here, you will manage your citizens, assign roles, and plan the expansion of your domain."
+				""
+				"The Iron Age is brutal; a well-managed city is your best hope for long-term survival. Protect your Town Hall, for its fall is the fall of your legacy."
+			]
+			id: "4440000000000001"
+			subtitle: "Administrative Heart"
+			tasks: [{
+				id: "4440000000000002"
+				item: "minecolonies:blockhuttownhall"
+				type: "item"
+			}]
+			title: "The Seat of Power"
+			x: -3.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4440000000000106"]
+			description: [
+				"Before castles touch the sky, foundations must be laid. The Builder is the most vital citizen in your empire, responsible for physically constructing every blueprint you decree."
+				""
+				"Without a builder, your domain is nothing but parchment and dreams."
+			]
+			id: "4440000000000101"
+			subtitle: "The First Hammer Falls"
+			tasks: [{
+				id: "4440000000000102"
+				item: "minecolonies:blockhutbuilder"
+				type: "item"
+			}]
+			title: "The Hand of Progress"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4440000000000101"]
+			description: [
+				"A kingdom chokes on its own wealth without proper logistics. The Warehouse serves as the grand vault for your empire's materials, while the Courier physically transports goods between your workers."
+				""
+				"Mastering this network ensures your builders never wait for wood, and your bakers never lack for wheat."
+			]
+			id: "4440000000000103"
+			subtitle: "Logistics and Storage"
+			tasks: [{
+				id: "4440000000000104"
+				item: "minecolonies:blockhutwarehouse"
+				type: "item"
+			}]
+			title: "Veins of the Empire"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4440000000000001"]
+			description: [
+				"A sovereign is only as strong as the people who serve them. Construct the Tavern to attract wandering travelers to your banner, and provide them with Citizen Huts for permanent shelter."
+				""
+				"Happy, rested citizens are loyal citizens."
+			]
+			id: "4440000000000106"
+			subtitle: "Shelter for the Masses"
+			tasks: [
+				{
+					id: "4440000000000107"
+					item: "minecolonies:blockhuttavern"
+					type: "item"
+				}
+				{
+					id: "4440000000000108"
+					item: "minecolonies:blockhutcitizen"
+					type: "item"
+				}
+			]
+			title: "Civic Foundation"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4440000000000101"]
+			description: ["The earth offers its bounty to those bold enough to take it. The Forester will ensure your timber reserves never run dry, while the Miner delves into the dark to extract iron, coal, and precious gems."]
+			id: "4440000000000201"
+			subtitle: "Wood and Stone"
+			tasks: [
+				{
+					id: "4440000000000202"
+					item: "minecolonies:blockhutlumberjack"
+					type: "item"
+				}
+				{
+					id: "4440000000000203"
+					item: "minecolonies:blockhutminer"
+					type: "item"
+				}
+			]
+			title: "Reaping the Earth"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4440000000000201"]
+			description: ["When surface mines are no longer sufficient, scale your industry. The Quarry allows for massive, chunk-wide excavation, while the Sifter combs through dirt and gravel to unearth hidden artifacts and fragments."]
+			id: "4440000000000204"
+			subtitle: "Industrial Excavation"
+			tasks: [
+				{
+					id: "4440000000000206"
+					item: "minecolonies:blockhutsifter"
+					type: "item"
+				}
+				{
+					id: "52325E903DABAD5F"
+					item: "minecolonies:mediumquarry"
+					type: "item"
+				}
+			]
+			title: "Unearthing Riches"
+			x: 4.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4440000000000101"]
+			description: ["A hungry colony is a dead colony. The Farmer oversees vast fields of crops, while the Fisherman pulls sustenance from the rivers and seas. Establish these early to prevent starvation."]
+			id: "4440000000000301"
+			subtitle: "Sustaining the Realm"
+			tasks: [
+				{
+					id: "4440000000000302"
+					item: "minecolonies:blockhutfarmer"
+					type: "item"
+				}
+				{
+					id: "4440000000000303"
+					item: "minecolonies:blockhutfisherman"
+					type: "item"
+				}
+			]
+			title: "Fruits of the Soil"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4440000000000301"]
+			description: ["Mastery over the beasts of the field ensures your citizens will never lack for meat, leather, or feathers. Cultivate these animals to create a thriving agrarian economy."]
+			id: "4440000000000304"
+			subtitle: "Flesh, Wool, and Bone"
+			tasks: [
+				{
+					id: "4440000000000307"
+					item: "minecolonies:blockhutshepherd"
+					type: "item"
+				}
+				{
+					id: "4440000000000308"
+					item: "minecolonies:blockhutchickenherder"
+					type: "item"
+				}
+				{
+					id: "4440000000000309"
+					item: "minecolonies:blockhutbeekeeper"
+					type: "item"
+				}
+				{
+					id: "0B21E47FF346AC79"
+					item: "minecolonies:blockhutcowboy"
+					type: "item"
+				}
+				{
+					id: "2978FC81412BACFF"
+					item: "minecolonies:blockhutswineherder"
+					type: "item"
+				}
+			]
+			title: "Beasts of Burden"
+			x: 4.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4440000000000101"]
+			description: ["Raw materials possess only potential. It takes specialized stations to make them useful. The Sawmill refines timber into usable planks and complex shapes, while the Smeltery turns raw ore into molten ingots."]
+			id: "4440000000000401"
+			subtitle: "Refining the Harvest"
+			tasks: [
+				{
+					id: "4440000000000402"
+					item: "minecolonies:blockhutsawmill"
+					type: "item"
+				}
+				{
+					id: "4440000000000403"
+					item: "minecolonies:blockhutsmeltery"
+					type: "item"
+				}
+			]
+			title: "Forges and Mills"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4440000000000401"]
+			description: ["Efficiency is the hallmark of an advanced civilization. The Crusher pulverizes stone into dust, the Concrete Mixer crafts durable building materials, and the Composter turns biological waste into vital fertilizer."]
+			id: "4440000000000404"
+			subtitle: "Grinding and Mixing"
+			tasks: [
+				{
+					id: "4440000000000405"
+					item: "minecolonies:blockhutcrusher"
+					type: "item"
+				}
+				{
+					id: "4440000000000406"
+					item: "minecolonies:blockhutconcretemixer"
+					type: "item"
+				}
+				{
+					id: "4440000000000407"
+					item: "minecolonies:blockhutcomposter"
+					type: "item"
+				}
+			]
+			title: "Advanced Processing"
+			x: 2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4440000000000101"]
+			description: ["An empty stomach breeds dissent and weakness. The Restaurant and Bakery transform raw ingredients into hearty meals, keeping your workforce fed and motivated automatically."]
+			id: "4440000000000501"
+			subtitle: "Bread and Circuses"
+			tasks: [
+				{
+					id: "4440000000000502"
+					item: "minecolonies:blockhutcook"
+					type: "item"
+				}
+				{
+					id: "4440000000000503"
+					item: "minecolonies:blockhutbaker"
+					type: "item"
+				}
+			]
+			title: "The Gilded Larder"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4440000000000501"]
+			description: ["From glowing ingots and rough rock come the instruments of war and the bastions of defense. The Blacksmith forges tools and armor, while the Stonemason carves intricate structural blocks."]
+			id: "4440000000000504"
+			subtitle: "Weapons and Walls"
+			tasks: [
+				{
+					id: "4440000000000505"
+					item: "minecolonies:blockhutblacksmith"
+					type: "item"
+				}
+				{
+					id: "4440000000000506"
+					item: "minecolonies:blockhutstonemason"
+					type: "item"
+				}
+			]
+			title: "Masters of the Craft"
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4440000000000504"]
+			description: ["True sovereignty is reflected in culture and craftsmanship. The Fletcher equips your archers, the Glassblower produces pristine panes for your palaces, and the Dyer brings vibrant colors to your banners."]
+			id: "4440000000000507"
+			subtitle: "Color, Glass, and String"
+			tasks: [
+				{
+					id: "4440000000000508"
+					item: "minecolonies:blockhutfletcher"
+					type: "item"
+				}
+				{
+					id: "4440000000000509"
+					item: "minecolonies:blockhutglassblower"
+					type: "item"
+				}
+				{
+					id: "444000000000050A"
+					item: "minecolonies:blockhutdyer"
+					type: "item"
+				}
+			]
+			title: "Artisans of the Realm"
+			x: 0.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4440000000000507"]
+			description: ["Steel can be broken. Stone can shatter. But magic weaves through the very fabric of reality. The Enchanter and Alchemist imbue your tools and troops with unnatural power."]
+			id: "444000000000050B"
+			subtitle: "Magic and Mysticism"
+			tasks: [
+				{
+					id: "444000000000050C"
+					item: "minecolonies:blockhutenchanter"
+					type: "item"
+				}
+				{
+					id: "444000000000050D"
+					item: "minecolonies:blockhutalchemist"
+					type: "item"
+				}
+			]
+			title: "The Arcane Arts"
+			x: 0.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["4440000000000101"]
+			description: ["A kingdom must be able to defend itself. Establish Guard Towers along your perimeter. These brave sentinels will be your first line of defense when the shadows descend."]
+			id: "4440000000000601"
+			subtitle: "The Unyielding Perimeter"
+			tasks: [{
+				id: "4440000000000602"
+				item: "minecolonies:blockhutguardtower"
+				type: "item"
+			}]
+			title: "The Iron Watch"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4440000000000601"]
+			description: ["When the barbarian hordes arrive in force, scattered towers will not suffice. The Barracks serves as a massive fortified hub, housing multiple guards and deploying them as a unified legion."]
+			id: "4440000000000603"
+			subtitle: "The Grand Fortification"
+			tasks: [
+				{
+					id: "4440000000000604"
+					item: "minecolonies:blockhutbarracks"
+					type: "item"
+				}
+				{
+					id: "4440000000000605"
+					item: "minecolonies:blockhutbarrackstower"
+					type: "item"
+				}
+			]
+			title: "Bastion of Blades"
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4440000000000603"]
+			description: ["Do not send untried peasants into the slaughter. The Combat Academy and Archery range allow your recruits to hone their martial skills in safety before facing live combat."]
+			id: "4440000000000606"
+			subtitle: "Training the Elite"
+			tasks: [
+				{
+					id: "4440000000000607"
+					item: "minecolonies:blockhutcombatacademy"
+					type: "item"
+				}
+				{
+					id: "4440000000000608"
+					item: "minecolonies:blockhutarchery"
+					type: "item"
+				}
+			]
+			title: "Crucible of War"
+			x: -2.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["4440000000000001"]
+			description: ["A ruler without scholars is blind to the future. The Library raises the raw intelligence of your citizens, while the University conducts research to unlock the true potential of your colony."]
+			id: "4440000000000701"
+			subtitle: "Wisdom of the Ancients"
+			tasks: [
+				{
+					id: "4440000000000702"
+					item: "minecolonies:blockhutuniversity"
+					type: "item"
+				}
+				{
+					id: "4440000000000703"
+					item: "minecolonies:blockhutlibrary"
+					type: "item"
+				}
+			]
+			title: "Halls of Knowledge"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4440000000000701"]
+			description: ["Illness will strike, and battles will be lost. The Hospital will heal your sick and wounded workers, getting them back on their feet. The Graveyard honors those who fall, preventing colony-wide despair."]
+			id: "4440000000000704"
+			subtitle: "Healing and Mourning"
+			tasks: [
+				{
+					id: "4440000000000705"
+					item: "minecolonies:blockhuthospital"
+					type: "item"
+				}
+				{
+					id: "4440000000000706"
+					item: "minecolonies:blockhutgraveyard"
+					type: "item"
+				}
+			]
+			title: "Life and Death"
+			x: -4.0d
+			y: 0.0d
+		}
+	]
+	title: "The Sovereign's Ascent"
+}

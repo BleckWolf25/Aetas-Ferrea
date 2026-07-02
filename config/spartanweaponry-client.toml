@@ -1,11 +1,11 @@
 
 [general]
 	#Requires game restart! Set to true to remove the uncraftable tooltips for any uncraftable weapon (highlighted in red). Useful for modpack makers who wish to change recipes.
-	force_disable_uncraftable_tooltips = false
+	force_disable_uncraftable_tooltips = true
 
 [integration]
 	#Set to true to fully disable integration with Shoulder Surfing Reloaded
-	disable_shoulder_surfing_integration = false
+	disable_shoulder_surfing_integration = true
 
 [hud]
 	#Set to true to disable a new Crosshair for the Crossbow which visually shows inaccuracy, using the default Crosshair instead; false otherwise

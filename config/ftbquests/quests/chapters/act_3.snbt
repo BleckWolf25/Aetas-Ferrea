@@ -1,0 +1,419 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "act_3"
+	group: "222ABD79E8D2DC44"
+	hide_quest_details_until_startable: true
+	icon: {
+		Count: 1
+		id: "minecraft:diamond_chestplate"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "333AD12667155E3B"
+	images: [{
+		height: 1.0d
+		image: "pingwheel:textures/arrow.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -5.5d
+		y: 0.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["71AD12667155E3FF"]
+			description: [
+				"Iron has kept you alive, but it is soft. Under the crushing blows of the ancient predators that roam the deep, iron will buckle and shatter."
+				""
+				"You must seek the pale, cold fire of the earth, diamonds. Wrought together with reinforced steel, this composite gear will be your second skin. It is heavy, demanding, and absolute. Prepare your flesh for the weight of your crown."
+			]
+			id: "3330000000000004"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3330000000000005"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "1D1CE559121F54D6"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The Glimmer of Adamant"
+			tasks: [
+				{
+					id: "45E93275546213C8"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3330000000000007"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68E13509A61A9395"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "72B1AEFD3AB8C251"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3330000000000008"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Adamantem et Chalybs"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3330000000000004"]
+			description: [
+				"A king does not walk into battle. Break a warhorse, cinch a heavy leather saddle, and drape your mount in iron mail."
+				""
+				"Your steed must be as unyielding as your resolve when you ride down the enemies of the realm. A mount unprotected is just meat for the wolves."
+			]
+			id: "3330000000000030"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "3330000000000033"
+				type: "xp"
+				xp: 150
+			}]
+			subtitle: "The Iron Steed"
+			tasks: [
+				{
+					id: "3330000000000034"
+					item: "minecraft:saddle"
+					type: "item"
+				}
+				{
+					id: "3330000000000035"
+					item: "minecraft:iron_horse_armor"
+					type: "item"
+				}
+			]
+			title: "Equus Cataphractus"
+			x: -4.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3330000000000004"]
+			description: [
+				"You cannot build a kingdom on shifting sand or overgrown vines. Mark your boundary, clear the ancient trees, and level the soil."
+				""
+				"A ruler must shape the land to their will before laying the first stone. Ground prepared is a battle half won. Masonry starts at the cutting wheel."
+			]
+			id: "3330000000000020"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3330000000000024"
+					type: "xp"
+					xp: 200
+				}
+				{
+					count: 32
+					id: "62ED78C43C780E69"
+					item: "minecraft:torch"
+					type: "item"
+				}
+			]
+			subtitle: "Prepare the Ground"
+			tasks: [{
+				count: 64L
+				id: "3330000000000026"
+				item: "minecraft:stone_bricks"
+				type: "item"
+			}]
+			title: "Surveying the Hold"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3330000000000020"]
+			description: [
+				"Every reign begins with a roof. A simple keep, a hearth to ward off the midnight chill, and a table to map your conquests."
+				""
+				"This is the heart of your domain. If the King's house falls, the kingdom falls with it. Build it strong, build it proud, and declare your presence to the wilderness."
+			]
+			id: "3330000000000021"
+			rewards: [{
+				auto: "enabled"
+				id: "3330000000000027"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "The Sovereign's Seat"
+			tasks: [{
+				id: "3330000000000028"
+				title: "I have established my hall."
+				type: "checkmark"
+			}]
+			title: "Aula Regia"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3330000000000021"]
+			description: [
+				"The citizens of the land have needs, and they will pay in gold and rare metals for those who fulfill them."
+				""
+				"Erect a Bounty Board in your keep. Take up contracts, hunt down local threats, and hoard the coin. Survival is expensive; let the land pay for your steel."
+			]
+			id: "3330000000000032"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					count: 4
+					id: "3330000000000038"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "02798D74AFD3CA52"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "29172391FDB32BE4"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+			]
+			subtitle: "Mercenary's Wage"
+			tasks: [{
+				id: "3330000000000039"
+				item: "bountiful:bountyboard"
+				type: "item"
+			}]
+			title: "The Bountiful Board"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3330000000000021"]
+			description: [
+				"A true sovereign does not stand alone in a cold tower. They govern."
+				""
+				"Establish the Town Hall and bring citizens to your banner to work the fields, mine the depths, and stand watch. Unlocks the [Civitas Path] chapter in your Questbook."
+			]
+			id: "3330000000000001"
+			rewards: [{
+				auto: "enabled"
+				id: "3330000000000002"
+				item: "minecolonies:supplycampdeployer"
+				type: "item"
+			}]
+			subtitle: "Path of the Sovereign"
+			tasks: [{
+				id: "3330000000000003"
+				title: "Open the Civitas Path"
+				type: "checkmark"
+			}]
+			title: "The Monarch's Mandate"
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3330000000000021"]
+			description: [
+				"The walls of a keep can feel like a cage. Beyond the horizon lie ancient, crumbling kingdoms, forgotten villages, and mythical beasts sleeping in the dark."
+				""
+				"Pack your canteens, check your boots, and step into the wild. Unlocks the [Viae Mundi Path] chapter in your Questbook."
+			]
+			id: "3330000000000022"
+			rewards: [{
+				auto: "enabled"
+				id: "3330000000000029"
+				item: "minecraft:compass"
+				type: "item"
+			}]
+			subtitle: "Path of the Nomad"
+			tasks: [{
+				id: "3330000000000040"
+				title: "Open the Viae Mundi Path"
+				type: "checkmark"
+			}]
+			title: "The Wanderer's Call"
+			x: 1.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["3330000000000021"]
+			description: [
+				"They are coming. The predators of the wild will smell your success, and they will claw through your gates."
+				""
+				"Build ballistas to pierce their hides and catapults to crush their hordes. Turn your keep into an unyielding fortress. Unlocks the [Siege Path] chapter in your Questbook."
+			]
+			id: "3330000000000013"
+			rewards: [{
+				auto: "enabled"
+				id: "3330000000000014"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "Path of the Engineer"
+			tasks: [{
+				id: "3330000000000041"
+				title: "Open the Siege Path"
+				type: "checkmark"
+			}]
+			title: "Instruments of War"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3330000000000022"]
+			description: [
+				"The tall, shadow-stepping figures that stalk the night carry pearls of pure spatial void."
+				""
+				"They are dangerous, and their gaze is hostile. Hunt them, take their pearls, and prepare for the journey beyond our physical world."
+			]
+			id: "2F1377CC174FEBB1"
+			rewards: [{
+				auto: "enabled"
+				id: "3330000000000044"
+				type: "xp"
+				xp: 300
+			}]
+			subtitle: "Whispers of the Dark"
+			tasks: [{
+				count: 4L
+				id: "49BD54735778DE1A"
+				item: "minecraft:ender_pearl"
+				type: "item"
+			}]
+			title: "The Eye of the Void"
+			x: 4.5d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"3330000000000001"
+				"3330000000000022"
+				"3330000000000013"
+			]
+			description: [
+				"You have carved a kingdom out of the mud. Your walls are high, your people are fed, and your name is whispered in the winds. You have conquered the friction of the Iron Age."
+				""
+				"But the physical limits of this world are reached. To forge the highest tiers of weaponry and cross the threshold into Act IV, you must build a gate of obsidian and step into the golden hell."
+			]
+			id: "3330000000000017"
+			rewards: [{
+				id: "1B4467884248CD82"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:long_fire_resistance"
+					}
+				}
+				team_reward: false
+				type: "item"
+			}]
+			subtitle: "The Sovereign's Ascent"
+			tasks: [{
+				id: "3330000000000019"
+				title: "I have laid my foundation."
+				type: "checkmark"
+			}]
+			title: "Civitas et Castrum"
+			x: 4.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"3330000000000017"
+				"2F1377CC174FEBB1"
+			]
+			description: [
+				"Stand before the black mirror of obsidian. Light the spark, and step through the tears of the earth."
+				""
+				"The Nether awaits—a world of burning blood and ancient ash. Unlocking this gateway completes Act III and prepares you to cross the threshold into Act IV. Do not lose your soul to the flames."
+			]
+			id: "582FCD1C8E8E5F69"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "3330000000000045"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "3330000000000046"
+					type: "xp"
+					xp: 1000
+				}
+				{
+					count: 2
+					id: "1A20CFE7939F9549"
+					item: "legendarysurvivaloverhaul:warm_string"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "The Burning Descent"
+			tasks: [{
+				dimension: "minecraft:the_nether"
+				id: "60AF3E308BBBD544"
+				title: "Enter the Nether"
+				type: "dimension"
+			}]
+			title: "Porta Inferni"
+			x: 6.5d
+			y: 0.0d
+		}
+	]
+	title: "III. Civitas et Castrum"
+}

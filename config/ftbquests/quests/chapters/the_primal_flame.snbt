@@ -1,0 +1,75 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_primal_flame"
+	group: "73C77350C5FF9319"
+	hide_quest_details_until_startable: true
+	icon: "minecraft:torch"
+	id: "5F390099E8D2DC70"
+	images: [{
+		height: 1.0d
+		image: "pingwheel:textures/arrow.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -1.5d
+		y: 0.0d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"Fire is a chaotic ally. When the flames catch your garments, the raw panic of the heat will drive your legs to move faster than they ever have. "
+				""
+				"Use this surge of adrenaline to reach safety, but remember that the fire consumes as it drives. Speed is a small comfort when your flesh is turning to ash."
+			]
+			id: "5F390099E8D2DC71"
+			subtitle: "Burn to Run"
+			tasks: [{
+				id: "5F390099E8D2DC72"
+				title: "I will run from the heat."
+				type: "checkmark"
+			}]
+			title: "The Panic Sprint"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC71"]
+			description: [
+				"Lava is the earth's molten blood, it is never truly tamed. If you carry a bucket of this liquid fire and find yourself submerged in water, the thermal shock will be instantaneous and violent."
+				""
+				"The water will quench the lava immediately, encasing you in a block of solid obsidian. Unless you have the proper tools to excavate yourself, the deep will become your permanent, stone-locked grave. Never dive with the fire in your hands."
+			]
+			id: "5F390099E8D2DC73"
+			subtitle: "Obsidian Grave"
+			tasks: [{
+				id: "5F390099E8D2DC74"
+				title: "I will not dive with lava."
+				type: "checkmark"
+			}]
+			title: "Thermal Quenching"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC73"]
+			description: [
+				"In the Iron Age, anything that carries a flame is a weapon. Striking a foe with a lit torch or a bucket of lava will ignite their spirit and their flesh."
+				""
+				"When the steel fails or the night grows too dark, the fire can act as a desperate deterrent. Ignite the shadows, and let the heat do the work that your blade cannot."
+			]
+			id: "5F390099E8D2DC75"
+			subtitle: "Steel and Cinder"
+			tasks: [{
+				id: "5F390099E8D2DC76"
+				title: "I will wield the flame."
+				type: "checkmark"
+			}]
+			title: "The Burning Strike"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	title: "The Primal Flame"
+}

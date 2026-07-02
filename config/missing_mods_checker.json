@@ -1,0 +1,42 @@
+[
+  {
+    "displayName": "FTB Chunks (Forge)",
+    "pattern": "ftb-chunks-forge-2001\\.3\\.7\\.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-forge/download/7880858"
+  },
+  {
+    "displayName": "FTB Library (Forge)",
+    "pattern": "ftb-library-forge-2001\\.2\\.12\\.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-library-forge/download/7296748"
+  },
+  {
+    "displayName": "FTB Pack Companion",
+    "pattern": "ftb-pack-companion-20\\.1\\.5\\.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-pack-companion/download/7735090"
+  },
+  {
+    "displayName": "FTB Quests (Forge)",
+    "pattern": "ftb-quests-forge-2001\\.4\\.22\\.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-quests-forge/download/8078538"
+  },
+  {
+    "displayName": "FTB Ranks (Forge)",
+    "pattern": "ftb-ranks-forge-2001\\.1\\.7\\.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-ranks-forge/download/6522073"
+  },
+  {
+    "displayName": "FTB Teams (Forge)",
+    "pattern": "ftb-teams-forge-2001\\.3\\.2\\.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-teams-forge/download/7499810"
+  },
+  {
+    "displayName": "FTB XMod Compat (Forge)",
+    "pattern": "ftb-xmod-compat-forge-2\\.1\\.3\\.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/ftb-xmod-compat/download/6402486"
+  },
+  {
+    "displayName": "Town Talk (Forge)",
+    "pattern": "towntalk-1\\.20\\.1-1\\.1\\.0\\.jar",
+    "url": "https://www.curseforge.com/minecraft/mc-mods/towntalk/download/5355511"
+  }
+]

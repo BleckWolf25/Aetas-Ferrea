@@ -1,0 +1,112 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "v_finis"
+	group: "222ABD79E8D2DC44"
+	hide_quest_details_until_startable: true
+	icon: {
+		Count: 1
+		id: "minecraft:end_portal_frame"
+		tag: { }
+	}
+	id: "666AD12667155E3E"
+	images: [{
+		height: 1.0d
+		image: "ftbquests:textures/gui/arrow_expanded.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: 0.0d
+		y: -6.0d
+	}]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["42051B88C427CEE9"]
+			description: [
+				"To breach the veil between worlds and enter the End, you must first prove your worth against the Wither."
+				""
+				"The Nether Star is the key that unlocks the final dimension. Only those who have slain the beast of decay may proceed to Finis."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:nether_star"
+				tag: { }
+			}
+			id: "6660000000000600"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000601"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "The Beast of Decay"
+			tasks: [{
+				id: "6660000000000602"
+				item: "minecraft:nether_star"
+				type: "item"
+			}]
+			title: "Calamitas"
+			x: 0.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["755F78905073712A"]
+			description: [
+				"The End is the final frontier a void of floating islands, silent observers, and the ancient Dragon."
+				""
+				"Step through the portal and leave the mortal world behind. Finis awaits. Mors certa, hora incerta."
+			]
+			icon: {
+				Count: 1
+				id: "minecraft:end_portal_frame"
+				tag: { }
+			}
+			id: "6660000000000800"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "6660000000000801"
+					type: "xp"
+					xp: 2000
+				}
+				{
+					auto: "enabled"
+					count: 2
+					id: "6660000000000802"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+			]
+			shape: "gear"
+			size: 2.0d
+			subtitle: "The Final Frontier"
+			tasks: [{
+				dimension: "minecraft:the_end"
+				id: "6660000000000803"
+				title: "Enter the End"
+				type: "dimension"
+			}]
+			title: "Iron Age Legend"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6660000000000600"]
+			description: ["Find the ancient fort."]
+			id: "755F78905073712A"
+			subtitle: "Void's Gate Is Here"
+			tasks: [{
+				id: "0E62CEDD79DB8F70"
+				structure: "betterstrongholds:stronghold"
+				type: "structure"
+			}]
+			title: "Antiqua Fort"
+			x: 0.0d
+			y: -2.5d
+		}
+	]
+	title: "V. Finis"
+}

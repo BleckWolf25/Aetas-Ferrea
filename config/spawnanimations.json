@@ -1,10 +1,10 @@
 {
-  "activation_distance": 0,
-  "activation_mode": "WORLD",
-  "enable_poof_animation": "WORLD",
-  "play_animation_sounds": "WORLD",
+  "activation_distance": 32,
+  "activation_mode": "VANILLA",
+  "enable_poof_animation": "YES",
+  "play_animation_sounds": "YES",
   "hide_worn_armor_and_tools": "NO",
-  "hide_emissive_mob_layers": "WORLD",
-  "reduce_enderman_particles": "WORLD",
+  "hide_emissive_mob_layers": "YES",
+  "reduce_enderman_particles": "YES",
   "play_animation_on_unsupported_blocks": "WORLD"
 }

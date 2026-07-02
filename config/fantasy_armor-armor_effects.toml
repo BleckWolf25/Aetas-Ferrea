@@ -2,89 +2,89 @@
 ["Armor Effects"]
 
 	["Armor Effects".eclipse_soldier]
-		effects = ["minecraft:strength,259,0", "minecraft:resistance,259,0"]
+		effects = []
 
 	["Armor Effects".dragonslayer]
-		effects = ["minecraft:strength,259,0", "minecraft:fire_resistance,259,0"]
+		effects = ["minecraft:strength,259,0", "minecraft:resistance,259,2", "minecraft:fire_resistance,259,0", "spartanweaponry:ender_disruption,259,0"]
 
 	["Armor Effects".hero]
-		effects = ["minecraft:regeneration,259,0"]
+		effects = []
 
 	["Armor Effects".golden_horns]
-		effects = ["minecraft:haste,259,1"]
+		effects = []
 
 	["Armor Effects".thief]
-		effects = ["minecraft:jump_boost,259,0"]
+		effects = []
 
 	["Armor Effects".wandering_wizard]
-		effects = ["minecraft:water_breathing,259,0", "minecraft:night_vision,259,0", "minecraft:fire_resistance,259,0"]
+		effects = []
 
 	["Armor Effects".chess_board_knight]
-		effects = ["minecraft:haste,259,0", "minecraft:regeneration,259,0", "minecraft:strength,259,0"]
+		effects = []
 
 	["Armor Effects".dark_lord]
-		effects = ["minecraft:strength,259,0", "minecraft:night_vision,259,0", "minecraft:fire_resistance,259,0"]
+		effects = []
 
 	["Armor Effects".sunset_wings]
-		effects = ["minecraft:jump_boost,259,0"]
+		effects = []
 
 	["Armor Effects".fog_guard]
-		effects = ["minecraft:fire_resistance,259,0", "minecraft:resistance,259,0"]
+		effects = []
 
 	["Armor Effects".dark_cover]
-		effects = ["minecraft:regeneration,259,0", "minecraft:strength,259,0"]
+		effects = []
 
 	["Armor Effects".spark_of_dawn]
-		effects = ["minecraft:night_vision,259,0", "minecraft:fire_resistance,259,0"]
+		effects = []
 
 	["Armor Effects".golden_execution]
-		effects = ["minecraft:strength,259,0"]
+		effects = []
 
 	["Armor Effects".forgotten_trace]
-		effects = ["minecraft:haste,259,0", "minecraft:regeneration,259,0"]
+		effects = []
 
 	["Armor Effects".redeemer]
-		effects = ["minecraft:strength,259,0", "minecraft:fire_resistance,259,0"]
+		effects = []
 
 	["Armor Effects".twinned]
-		effects = ["minecraft:regeneration,259,0", "minecraft:haste,259,1"]
+		effects = []
 
 	["Armor Effects".gilded_hunt]
-		effects = ["minecraft:jump_boost,259,0", "minecraft:strength,259,0"]
+		effects = ["minecraft:strength,259,0", "minecraft:resistance,259,2"]
 
 	["Armor Effects".lady_maria]
-		effects = ["minecraft:strength,259,0", "minecraft:regeneration,259,0"]
+		effects = []
 
 	["Armor Effects".crucible_knight]
-		effects = ["minecraft:fire_resistance,259,0", "minecraft:regeneration,259,0"]
+		effects = ["minecraft:hero_of_the_village,259,0"]
 
 	["Armor Effects".evening_ghost]
-		effects = ["minecraft:regeneration,259,0", "minecraft:night_vision,259,0"]
+		effects = []
 
 	["Armor Effects".ronin]
-		effects = ["minecraft:jump_boost,259,0"]
+		effects = []
 
 	["Armor Effects".malenia]
-		effects = ["minecraft:regeneration,259,0"]
+		effects = []
 
 	["Armor Effects".old_knight]
-		effects = ["minecraft:strength,259,0", "minecraft:resistance,259,0"]
+		effects = []
 
 	["Armor Effects".silver_knight]
-		effects = ["minecraft:luck,259,0", "minecraft:strength,259,0"]
+		effects = []
 
 	["Armor Effects".dead_gladiator]
-		effects = ["minecraft:regeneration,259,0"]
+		effects = []
 
 	["Armor Effects".flesh_of_the_feaster]
-		effects = ["minecraft:resistance,259,0"]
+		effects = []
 
 	["Armor Effects".wind_worshipper]
-		effects = ["minecraft:jump_boost,259,0"]
+		effects = []
 
 	["Armor Effects".grave_sentinel]
-		effects = ["minecraft:strength,259,0", "minecraft:fire_resistance,259,0"]
+		effects = []
 
 	["Armor Effects".ornstein]
-		effects = ["minecraft:regeneration,259,0", "minecraft:resistance,259,0"]
+		effects = ["minecraft:luck,259,4", "minecraft:hero_of_the_village,259,1"]
 

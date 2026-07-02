@@ -61,7 +61,13 @@
     "com.gitlab.cdagaming.craftpresence.config.gui.PresenceEditorGui": true,
     "snownee.jade.gui.PluginsConfigScreen": true,
     "snownee.jade.gui.HomeConfigScreen": true,
-    "snownee.jade.gui.WailaConfigScreen": true
+    "snownee.jade.gui.WailaConfigScreen": true,
+    "com.ldtteam.domumornamentum.client.screens.ArchitectsCutterScreen": true,
+    "com.minecolonies.core.client.gui.containers.WindowRack": true,
+    "immersive_paintings.client.gui.ImmersivePaintingScreen": true,
+    "immersive_melodies.client.gui.ImmersiveMelodiesScreen": true,
+    "immersive_melodies.client.gui.ImmersiveMelodiesFreePlayingScreen": true,
+    "ru.magistu.siegemachines.client.gui.workbench.SiegeWorkbenchScreen": true
   },
   "hideBackground": {
     "com.illusivesoulworks.diet.client.screen.DietScreen": true,
@@ -75,6 +81,10 @@
     "com.oblivioussp.spartanweaponry.client.gui.container.QuiverBoltScreen": true,
     "io.ejekta.bountiful.client.BoardScreen": true,
     "sfiomn.legendarysurvivaloverhaul.client.screens.ThermalScreen": true,
-    "vectorwing.farmersdelight.client.gui.CookingPotScreen": true
+    "vectorwing.farmersdelight.client.gui.CookingPotScreen": true,
+    "com.ldtteam.domumornamentum.client.screens.ArchitectsCutterScreen": true,
+    "com.minecolonies.core.client.gui.containers.WindowRack": true,
+    "immersive_melodies.client.gui.ImmersiveMelodiesScreen": true,
+    "ru.magistu.siegemachines.client.gui.workbench.SiegeWorkbenchScreen": true
   }
 }

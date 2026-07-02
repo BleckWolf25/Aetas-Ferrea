@@ -14,7 +14,7 @@
 	#When true, the colony borders shown when holding the build tool will be in the colony's team color. When false, the colony you're inside will be white and any other colony will be red. [Default: true]
 	colonyteamborders = true
 	#Should special holiday content be displayed? [Default: true]
-	holidayfeatures = true
+	holidayfeatures = false
 	#When true, dyed leather items will show a tooltip so that you know what color to use. [Default: true]
 	showdyetooltips = true
 

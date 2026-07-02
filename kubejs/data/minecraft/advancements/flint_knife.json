@@ -1,0 +1,30 @@
+{
+  "display": {
+    "icon": {
+      "item": "farmersdelight:flint_knife"
+    },
+    "title": {
+      "text": "Primitive Beginnings"
+    },
+    "description": {
+      "text": "Craft a flint knife to begin your survival."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:root",
+  "criteria": {
+    "has_knife": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": ["farmersdelight:flint_knife"]
+          }
+        ]
+      }
+    }
+  }
+}

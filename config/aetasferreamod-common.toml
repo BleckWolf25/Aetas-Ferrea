@@ -1,0 +1,146 @@
+#Radius in chunks (e.g., 3 means 3x3) around world spawn where hostile mobs cannot spawn naturally.
+#Range: 0 ~ 100
+safeZoneChunkRadius = 3
+
+["Realism Mechanics"]
+	#Whether golden equipment degrades its stats as durability drops.
+	enableGoldenDulling = true
+	#Whether golden equipment automatically receives enchants when obtained.
+	enableGoldenEnchants = true
+	#Whether the Armor Realism Matrix (Slash immunity, blunt bypass) is enabled.
+	enableArmorRealism = true
+
+["Armor Realism Values"]
+	#Max arrow deflection chance for full Iron Armor (e.g., 0.20 for 20%)
+	#Range: 0.0 ~ 1.0
+	arrowDeflectionCapIron = 0.2
+	#Arrow deflection chance per Iron Armor piece
+	#Range: 0.0 ~ 1.0
+	arrowDeflectionPerPieceIron = 0.05
+	#Max arrow deflection chance for full Diamond Armor (e.g., 0.60 for 60%)
+	#Range: 0.0 ~ 1.0
+	arrowDeflectionCapDiamond = 0.6
+	#Arrow deflection chance per Diamond Armor piece
+	#Range: 0.0 ~ 1.0
+	arrowDeflectionPerPieceDiamond = 0.15
+	#Max movement speed bonus for full Leather Armor (e.g., 0.05 for +5%)
+	#Range: 0.0 ~ 1.0
+	leatherSpeedCap = 0.05
+	#Movement speed bonus per Leather Armor piece
+	#Range: 0.0 ~ 1.0
+	leatherSpeedPerPiece = 0.0125
+
+["Mob Tweaks"]
+	#Ticks before pufferfish gets exhausted from inflation
+	#Range: 20 ~ 1200
+	pufferfishInflationTicks = 200
+	#Ticks pufferfish needs to rest after exhaustion
+	#Range: 60 ~ 2400
+	pufferfishCooldownTicks = 600
+	#Y-level above which spiders are restricted to certain biomes
+	#Range: -64 ~ 320
+	spiderSurfaceYLevel = 60
+
+["Economy Tweaks"]
+	#Minimum price for armor trades
+	#Range: 1 ~ 64
+	armorTradeMinPrice = 4
+
+["Combat Tweaks"]
+	#Extra damage boost ratio dealt by blunt weapons against heavy armor
+	#Range: 0.0 ~ 10.0
+	bluntArmorCrushBoost = 0.4
+	#Durability damage taken when a wooden tool hits armor
+	#Range: 0 ~ 1000
+	woodOnArmorDurabilityDmg = 30
+	#Chance of a wooden tool taking durability damage hitting armor
+	#Range: 0.0 ~ 1.0
+	woodOnArmorDmgChance = 0.7
+	#Durability damage taken when a wooden tool hits unarmored
+	#Range: 0 ~ 1000
+	woodOnNoArmorDurabilityDmg = 1
+	#Chance of a wooden tool taking durability damage hitting unarmored
+	#Range: 0.0 ~ 1.0
+	woodOnNoArmorDmgChance = 0.1
+	#Durability damage taken when a stone tool hits armor
+	#Range: 0 ~ 1000
+	stoneOnArmorDurabilityDmg = 1
+	#Chance of a stone tool taking durability damage hitting armor
+	#Range: 0.0 ~ 1.0
+	stoneOnArmorDmgChance = 0.2
+	#Combat roll weight penalty for wearing heavy armor
+	#Range: -100.0 ~ 0.0
+	heavyArmorRollPenalty = -10.0
+	#Combat roll weight bonus for wearing leather armor
+	#Range: 0.0 ~ 10.0
+	leatherRollBonus = 1.0
+	#Combat roll recharge multiplier when wearing leather armor
+	#Range: 0.0 ~ 1.0
+	leatherRechargeMult = 0.5
+
+["Horse Tweaks"]
+	#Max combat XP a Rouncey can achieve
+	#Range: 1 ~ 10000
+	rounceyCombatXpCap = 125
+	#Max agility XP a Rouncey can achieve
+	#Range: 1 ~ 10000
+	rounceyAgilityXpCap = 150
+	#XP gained by horse when taking combat hits
+	#Range: 0 ~ 1000
+	rounceyCombatHitXp = 10
+	#XP gained by horse when rider attacks
+	#Range: 0 ~ 1000
+	rounceyCombatAttackXp = 5
+	#XP gained by horse when jumping
+	#Range: 0 ~ 1000
+	rounceyJumpXp = 5
+	#XP gained by horse when galloping
+	#Range: 0 ~ 1000
+	rounceyGallopXp = 2
+	#Chance a panicking horse ejects its rider when hit
+	#Range: 0.0 ~ 1.0
+	horsePanicEjectChance = 0.3
+
+["Harvest Tweaks"]
+	#Minimum hand trauma damage when punching wrong block
+	#Range: 0.0 ~ 20.0
+	punchWrongBlockDmgMin = 0.2
+	#Maximum hand trauma damage when punching wrong block
+	#Range: 0.0 ~ 20.0
+	punchWrongBlockDmgMax = 0.7
+	#Minimum hand trauma damage when mining with wrong tool
+	#Range: 0.0 ~ 20.0
+	mineWrongToolDmgMin = 1.0
+	#Maximum hand trauma damage when mining with wrong tool
+	#Range: 0.0 ~ 20.0
+	mineWrongToolDmgMax = 2.5
+	#Durability damage taken when mining with wrong tool
+	#Range: 0 ~ 1000
+	wrongToolDurabilityDmg = 24
+	#Durability damage taken when chopping logs with a knife
+	#Range: 0 ~ 1000
+	knifeChopDurabilityDmg = 20
+
+["Wither Tweaks"]
+	#Maximum health for the Wither (vanilla: 300)
+	#Range: 1.0 ~ 2000.0
+	witherMaxHealth = 200.0
+	#Explosion radius for Wither explosions (creeper: 3.0, TNT: 4.0)
+	#Range: 1.0 ~ 20.0
+	witherExplosionRadius = 5.0
+	#Whether Wither explosions apply the Wither effect to entities
+	witherExplosionApplyWitherEffect = false
+	#Whether Wither explosions can destroy bedrock and obsidian
+	witherExplosionDestroyBedrockObsidian = false
+	#Ticks between passive regeneration (vanilla: 20 ticks = 1 second)
+	#Range: 0 ~ 600
+	witherRegenTicks = 60
+	#Health healed when Wither kills a target (in HP, vanilla: 10 = 5 hearts)
+	#Range: 0.0 ~ 100.0
+	witherHealOnKillAmount = 10.0
+	#Duration in ticks over which heal-on-kill is applied (vanilla: instant)
+	#Range: 0 ~ 600
+	witherHealOnKillDuration = 60
+	#Whether Wither has arrow immunity in phase 2 (below half health)
+	witherArrowImmunity = false
+

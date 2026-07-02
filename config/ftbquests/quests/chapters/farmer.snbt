@@ -1,0 +1,946 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "farmer"
+	group: "5A6B7C8D9E0F1A2C"
+	hide_quest_details_until_startable: true
+	icon: "farmersdelight:cooking_pot"
+	id: "5A6B7C8D9E0F1A2D"
+	images: [{
+		height: 1.0d
+		image: "ftbquests:textures/gui/arrow_expanded.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: 0.0d
+		y: -1.5d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0000000000000217"]
+			description: [
+				"Before you cook a feast fit for a king, you must master the tools of the kitchen."
+				""
+				"Obtain a cutting board and a sharp iron knife. Precision cuts make for better meals, and a dull knife is a danger to your own fingers."
+			]
+			id: "5A60000000000001"
+			rewards: [{
+				auto: "enabled"
+				id: "5A60000000000010"
+				type: "xp"
+				xp: 150
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "The Chef's Blade"
+			tasks: [{
+				id: "5A60000000000012"
+				item: {
+					Count: 1
+					id: "farmersdelight:iron_knife"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "Kitchen Prep"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5A60000000000001"]
+			description: [
+				"Nutritional fortitude is your best defense against disease and physical exhaustion."
+				""
+				"Throw beef, potatoes, carrots, and onions into the pot to brew a thick, piping-hot Beef Stew. It will warm your bones and restore your strength in the deepest winter."
+			]
+			id: "5A60000000000003"
+			rewards: [
+				{
+					auto: "enabled"
+					count: 4
+					id: "5A60000000000015"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "1AAC553F5B2E1443"
+					item: "minecraft:egg"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "006AC5A3BC2DBA23"
+					item: "farmersdelight:fried_egg"
+					type: "item"
+				}
+			]
+			subtitle: "A Meal for the Keep"
+			tasks: [
+				{
+					id: "28C179904BD22B3A"
+					item: "farmersdelight:cooked_rice"
+					type: "item"
+				}
+				{
+					id: "2CEA3C129E460FA4"
+					item: "farmersdelight:bone_broth"
+					type: "item"
+				}
+				{
+					id: "34D793AAC58FD8BA"
+					item: "farmersdelight:beef_stew"
+					type: "item"
+				}
+				{
+					id: "1457D99AC808FC7E"
+					item: "farmersdelight:chicken_soup"
+					type: "item"
+				}
+				{
+					id: "385BEDDF4DF7E148"
+					item: "farmersdelight:vegetable_soup"
+					type: "item"
+				}
+				{
+					id: "69783CE789F43E0A"
+					item: "farmersdelight:fish_stew"
+					type: "item"
+				}
+				{
+					id: "1B725A9BBC46B452"
+					item: "farmersdelight:fried_rice"
+					type: "item"
+				}
+				{
+					id: "3A122E692FDA4EA8"
+					item: "farmersdelight:pumpkin_soup"
+					type: "item"
+				}
+				{
+					id: "01EB147278E5C948"
+					item: "farmersdelight:baked_cod_stew"
+					type: "item"
+				}
+				{
+					id: "2C6F7B3EDFF5D5F7"
+					item: "farmersdelight:onion_soup"
+					type: "item"
+				}
+				{
+					id: "09C1100F3B641CC5"
+					item: "farmersdelight:noodle_soup"
+					type: "item"
+				}
+			]
+			title: "Hearty Stews"
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A60000000000001"]
+			description: [
+				"The standard dirt of this world is depleted and dry. To grow high-yield crops, you must enrich the earth."
+				""
+				"Gather rotten organic matter, mix it into compost, and let it rot into Rich Soil. Crops planted here will grow twice as fast."
+			]
+			id: "5A60000000000004"
+			rewards: [{
+				auto: "enabled"
+				id: "5A60000000000017"
+				type: "xp"
+				xp: 150
+			}]
+			subtitle: "Black Gold"
+			tasks: [{
+				id: "5A60000000000018"
+				item: "farmersdelight:rich_soil"
+				type: "item"
+			}]
+			title: "Rich Earth"
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A60000000000004"]
+			description: [
+				"Monoculture is a path to starvation. A healthy body requires a diverse diet of sugars, proteins, and fibers."
+				""
+				"Sow and harvest tomatoes, cabbage, and onions. These cash crops form the base of almost all high-tier culinary dishes."
+			]
+			id: "5A60000000000005"
+			rewards: [{
+				auto: "enabled"
+				id: "5A60000000000019"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "The Diverse Harvest"
+			tasks: [
+				{
+					id: "0F4687B60CA2D3FC"
+					item: "farmersdelight:cabbage"
+					type: "item"
+				}
+				{
+					id: "081175DF8CB13CA7"
+					item: "farmersdelight:tomato"
+					type: "item"
+				}
+				{
+					id: "6706EE4B539A424E"
+					item: "farmersdelight:onion"
+					type: "item"
+				}
+				{
+					id: "7812555C9531C03D"
+					item: "farmersdelight:rice"
+					type: "item"
+				}
+				{
+					id: "3FE777FE78BA8737"
+					item: "farmersdelight:raw_pasta"
+					type: "item"
+				}
+				{
+					id: "52C42CF892D2F15F"
+					item: "farmersdelight:wheat_dough"
+					type: "item"
+				}
+			]
+			title: "The Cash Crops"
+			x: -4.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A60000000000001"]
+			description: [
+				"After a long day in the mud or on the battlements, your workers and guards need a place to relax and wash down the dust."
+				""
+				"Erect a bartending table and a beer barrel in your keep's tavern. A happy colony is a productive colony."
+			]
+			id: "5A60000000000006"
+			rewards: [{
+				auto: "enabled"
+				id: "5A60000000000023"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Tavern Foundations"
+			tasks: [
+				{
+					id: "5A60000000000024"
+					item: "drinkbeer:bartending_table_normal"
+					type: "item"
+				}
+				{
+					id: "5A60000000000025"
+					item: "drinkbeer:beer_barrel"
+					type: "item"
+				}
+				{
+					id: "7F2005E147011457"
+					item: "drinkbeer:trade_box_normal"
+					type: "item"
+				}
+				{
+					id: "7705D046454359B3"
+					item: "drinkbeer:recipe_board_package"
+					type: "item"
+				}
+			]
+			title: "The Tavern Hearth"
+			x: 2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A60000000000006"]
+			description: [
+				"Ferment wheat and hops in the barrel, pour it into a sturdy mug, and serve it cold."
+				""
+				"Brewing high quality ale provides your workers with temporary strength and warmth, making them resilient to the cold."
+			]
+			id: "5A60000000000007"
+			rewards: [{
+				auto: "enabled"
+				count: 16
+				id: "5A60000000000026"
+				item: "drinkbeer:empty_beer_mug"
+				type: "item"
+			}]
+			subtitle: "Cold Mugs of Strength"
+			tasks: [
+				{
+					id: "5A60000000000027"
+					item: "drinkbeer:beer_mug"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5A60000000000028"
+					item: "drinkbeer:empty_beer_mug"
+					type: "item"
+				}
+			]
+			title: "Cold Mugs"
+			x: 4.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A60000000000001"]
+			description: [
+				"Leather for armor linings, wool for warm beds, and meat for the pot."
+				""
+				"Fling fences wide, construct animal pens, and lead livestock to your keep. Feed them grain and breed them to secure your resource pipeline."
+			]
+			id: "5A60000000000008"
+			optional: true
+			rewards: [
+				{
+					auto: "enabled"
+					count: 16
+					id: "5A60000000000029"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+				{
+					id: "57930EABFA52683F"
+					item: "minecraft:lead"
+					type: "item"
+				}
+			]
+			subtitle: "Pastoral Pipeline"
+			tasks: [
+				{
+					count: 8L
+					id: "5A60000000000030"
+					item: "minecraft:leather"
+					type: "item"
+				}
+				{
+					consume_items: true
+					count: 9L
+					id: "5A60000000000031"
+					item: "minecraft:white_wool"
+					type: "item"
+				}
+			]
+			title: "Pastoral Fields"
+			x: -2.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["5A60000000000005"]
+			description: [
+				"The foundation of every great feast lies in the raw ingredients and the sweat of the farmer."
+				""
+				"Fill your pantry with every crop, raw meat, dough, and juice you can process from the earth."
+			]
+			id: "5A60000000000100"
+			rewards: [
+				{
+					count: 16
+					id: "5FF4F67444BA3CDF"
+					item: "minecraft:golden_carrot"
+					type: "item"
+				}
+				{
+					id: "48B98FC676DAE26B"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Completionist: Ingredients"
+			tasks: [
+				{
+					id: "5A60000000000101"
+					item: "farmersdelight:cabbage"
+					type: "item"
+				}
+				{
+					id: "5A60000000000102"
+					item: "farmersdelight:tomato"
+					type: "item"
+				}
+				{
+					id: "5A60000000000103"
+					item: "farmersdelight:onion"
+					type: "item"
+				}
+				{
+					id: "5A60000000000104"
+					item: "farmersdelight:rice"
+					type: "item"
+				}
+				{
+					id: "5A60000000000105"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+				{
+					id: "5A60000000000106"
+					item: "farmersdelight:tomato_seeds"
+					type: "item"
+				}
+				{
+					id: "5A60000000000107"
+					item: "farmersdelight:fried_egg"
+					type: "item"
+				}
+				{
+					id: "5A60000000000108"
+					item: "farmersdelight:milk_bottle"
+					type: "item"
+				}
+				{
+					id: "5A60000000000109"
+					item: "farmersdelight:hot_cocoa"
+					type: "item"
+				}
+				{
+					id: "5A6000000000010A"
+					item: "farmersdelight:apple_cider"
+					type: "item"
+				}
+				{
+					id: "5A6000000000010B"
+					item: "farmersdelight:melon_juice"
+					type: "item"
+				}
+				{
+					id: "5A6000000000010C"
+					item: "farmersdelight:wheat_dough"
+					type: "item"
+				}
+				{
+					id: "5A6000000000010D"
+					item: "farmersdelight:raw_pasta"
+					type: "item"
+				}
+				{
+					id: "5A6000000000010E"
+					item: "farmersdelight:pie_crust"
+					type: "item"
+				}
+				{
+					id: "5A6000000000010F"
+					item: "farmersdelight:minced_beef"
+					type: "item"
+				}
+				{
+					id: "5A60000000000110"
+					item: "farmersdelight:chicken_cuts"
+					type: "item"
+				}
+				{
+					id: "5A60000000000111"
+					item: "farmersdelight:bacon"
+					type: "item"
+				}
+				{
+					id: "5A60000000000112"
+					item: "farmersdelight:mutton_chops"
+					type: "item"
+				}
+				{
+					id: "5A60000000000113"
+					item: "farmersdelight:salmon_slice"
+					type: "item"
+				}
+				{
+					id: "5A60000000000114"
+					item: "farmersdelight:cod_slice"
+					type: "item"
+				}
+				{
+					id: "5A60000000000115"
+					item: "farmersdelight:ham"
+					type: "item"
+				}
+				{
+					id: "5A60000000000116"
+					item: "farmersdelight:beef_patty"
+					type: "item"
+				}
+				{
+					id: "5A60000000000117"
+					item: "farmersdelight:cooked_chicken_cuts"
+					type: "item"
+				}
+				{
+					id: "5A60000000000118"
+					item: "farmersdelight:cooked_bacon"
+					type: "item"
+				}
+				{
+					id: "5A60000000000119"
+					item: "farmersdelight:cooked_mutton_chops"
+					type: "item"
+				}
+				{
+					id: "5A6000000000011A"
+					item: "farmersdelight:cooked_salmon_slice"
+					type: "item"
+				}
+				{
+					id: "5A6000000000011B"
+					item: "farmersdelight:cooked_cod_slice"
+					type: "item"
+				}
+				{
+					id: "5A6000000000011C"
+					item: "farmersdelight:smoked_ham"
+					type: "item"
+				}
+				{
+					id: "5A6000000000011D"
+					item: "farmersdelight:apple_pie"
+					type: "item"
+				}
+				{
+					id: "5A6000000000011E"
+					item: "farmersdelight:sweet_berry_cheesecake_slice"
+					type: "item"
+				}
+				{
+					id: "5A6000000000011F"
+					item: "farmersdelight:chocolate_pie"
+					type: "item"
+				}
+			]
+			title: "The Grand Pantry"
+			x: -6.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A60000000000003"]
+			description: [
+				"Showcase your mastery of the culinary arts by preparing every complex meal, dessert, and plated dinner available."
+				""
+				"Your colony will revere you as a sovereign of the stove."
+			]
+			id: "5A60000000000200"
+			rewards: [
+				{
+					id: "5910355D3895A3D5"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					id: "67352C8C26F015C5"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Completionist: Meals and Feasts"
+			tasks: [
+				{
+					id: "08900EAE6605F3AB"
+					item: "farmersdelight:hot_cocoa"
+					type: "item"
+				}
+				{
+					id: "54D195B70D870BE3"
+					item: "farmersdelight:apple_cider"
+					type: "item"
+				}
+				{
+					id: "1F96E06D6E15E0AB"
+					item: "farmersdelight:melon_juice"
+					type: "item"
+				}
+				{
+					id: "6E14136D54A599F0"
+					item: "farmersdelight:apple_pie"
+					type: "item"
+				}
+				{
+					id: "71B4308975D27CC1"
+					item: "farmersdelight:barbecue_stick"
+					type: "item"
+				}
+				{
+					id: "71BF9D87743CA060"
+					item: "farmersdelight:bacon_and_eggs"
+					type: "item"
+				}
+				{
+					id: "21C78DA5AABA14CF"
+					item: "farmersdelight:pasta_with_meatballs"
+					type: "item"
+				}
+				{
+					id: "28C08D12912D8BC9"
+					item: "farmersdelight:pasta_with_mutton_chop"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0D86C6862EE34526"
+					item: "farmersdelight:roasted_mutton_chops"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "4994957703D77301"
+					item: "farmersdelight:vegetable_noodles"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0E4A1FC6D3B6CC74"
+					item: "farmersdelight:steak_and_potatoes"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0B877F1A14F0937C"
+					item: "farmersdelight:ratatouille"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7A029965327F9AEC"
+					item: "farmersdelight:squid_ink_pasta"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "7D60ABED66E736F4"
+					item: "farmersdelight:grilled_salmon"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "0CF87B5B04D9B3CF"
+					item: "farmersdelight:roast_chicken"
+					type: "item"
+				}
+				{
+					id: "1C0400DA95CD2E15"
+					item: "farmersdelight:rice_roll_medley_block"
+					type: "item"
+				}
+				{
+					id: "5A66CFE9B201CA71"
+					item: "farmersdelight:mushroom_rice"
+					type: "item"
+				}
+				{
+					id: "3F45DCA819352EA7"
+					item: "farmersdelight:stuffed_pumpkin"
+					type: "item"
+				}
+			]
+			title: "The Grand Feast"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A60000000000200"]
+			description: [
+				"You have conquered the Overworld's kitchens. Now, look to the void."
+				""
+				"Harvest alien fruits and slay the creatures of the End to create these unearthly delicacies."
+			]
+			id: "5A60000000000300"
+			rewards: [{
+				id: "43CBE40F8147F511"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Completionist: Ender's Cuisine"
+			tasks: [
+				{
+					id: "669FEB4F1F2FAE20"
+					item: "endersdelight:mite_crust"
+					type: "item"
+				}
+				{
+					id: "4E7D1003C15EFC48"
+					item: "endersdelight:shulker_mollusk"
+					type: "item"
+				}
+				{
+					id: "5E3F417D9BBCB674"
+					item: "endersdelight:shulker_filet"
+					type: "item"
+				}
+				{
+					id: "01684203D343387C"
+					item: "endersdelight:chorus_juice"
+					type: "item"
+				}
+				{
+					id: "5AF760FECAD7574D"
+					item: "endersdelight:strange_eclair"
+					type: "item"
+				}
+				{
+					id: "7F0F5D41825D3C16"
+					item: "endersdelight:uncanny_cookies"
+					type: "item"
+				}
+				{
+					id: "1C4F8801EEDC948E"
+					item: "endersdelight:chorus_pie_slice"
+					type: "item"
+				}
+				{
+					id: "77FC289EC94D0741"
+					item: "endersdelight:crawling_sandwich"
+					type: "item"
+				}
+				{
+					id: "35F348A071954D3D"
+					item: "endersdelight:crispy_skewer"
+					type: "item"
+				}
+			]
+			title: "Tasting the Void"
+			x: 6.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["5A60000000000200"]
+			description: [
+				"The world is full of regional crops and diverse cultural recipes. Expand your borders."
+				""
+				"Cultivate corn, garlic, and eggplants to roll fresh tortillas and bake hearty empanadas."
+			]
+			id: "5A60000000000400"
+			rewards: [
+				{
+					id: "4E3BA359EAD07D94"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1761C2DB9EF74A80"
+					item: "minecolonies:golden_bread"
+					type: "item"
+				}
+			]
+			subtitle: "Completionist: Cultural Delights"
+			tasks: [
+				{
+					id: "5A60000000000401"
+					item: "minecolonies:corn"
+					type: "item"
+				}
+				{
+					id: "5A60000000000402"
+					item: "minecolonies:eggplant"
+					type: "item"
+				}
+				{
+					id: "5A60000000000403"
+					item: "minecolonies:garlic"
+					type: "item"
+				}
+				{
+					id: "5A60000000000404"
+					item: "minecolonies:nether_pepper"
+					type: "item"
+				}
+				{
+					id: "5A60000000000405"
+					item: "minecolonies:chickpea"
+					type: "item"
+				}
+				{
+					id: "5A60000000000406"
+					item: "minecolonies:tortillas"
+					type: "item"
+				}
+				{
+					id: "5A60000000000407"
+					item: "minecolonies:tacos"
+					type: "item"
+				}
+				{
+					id: "5A60000000000408"
+					item: "minecolonies:rice"
+					type: "item"
+				}
+				{
+					id: "5A60000000000409"
+					item: "minecolonies:cooked_rice"
+					type: "item"
+				}
+				{
+					id: "5A6000000000040A"
+					item: "minecolonies:fried_rice"
+					type: "item"
+				}
+				{
+					id: "5A6000000000040B"
+					item: "minecolonies:chicken_broth"
+					type: "item"
+				}
+				{
+					id: "75C095904197B2EB"
+					item: "minecolonies:bell_pepper"
+					type: "item"
+				}
+				{
+					id: "709C69D7E890DCDC"
+					item: "minecolonies:cabbage"
+					type: "item"
+				}
+				{
+					id: "718A6C6AAE764D66"
+					item: "minecolonies:durum"
+					type: "item"
+				}
+				{
+					id: "0C780B4F3B07B997"
+					item: "minecolonies:soybean"
+					type: "item"
+				}
+				{
+					id: "795234E61AF0FFEF"
+					item: "minecolonies:peas"
+					type: "item"
+				}
+				{
+					id: "5864390C77CDFA8C"
+					item: "minecolonies:mint"
+					type: "item"
+				}
+			]
+			title: "A Global Palate"
+			x: 6.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["5A60000000000200"]
+			description: [
+				"Your citizens demand variety. The MineColonies Food Expansion allows you to bake and serve an incredible array of foods specifically designed for your workers."
+				""
+				"Provide them with everything from chocolate cakes and donuts to sushi rolls and pizza."
+			]
+			id: "5A60000000000500"
+			rewards: [{
+				id: "442087CCA8C332EC"
+				item: "minecraft:emerald"
+				type: "item"
+			}]
+			subtitle: "Completionist: MineColonies Expansion"
+			tasks: [
+				{
+					id: "5A60000000000501"
+					item: "minecolonies:sugary_bread"
+					type: "item"
+				}
+				{
+					id: "5A60000000000502"
+					item: "minecolonies:milky_bread"
+					type: "item"
+				}
+				{
+					id: "5A60000000000503"
+					item: "minecolonies:muffin"
+					type: "item"
+				}
+				{
+					id: "5A60000000000504"
+					item: "minecolonies:apple_pie"
+					type: "item"
+				}
+				{
+					id: "5A60000000000505"
+					item: "minecolonies:meat_ravioli"
+					type: "item"
+				}
+				{
+					id: "5A60000000000506"
+					item: "minecolonies:mintchoco_cheesecake"
+					type: "item"
+				}
+				{
+					id: "5A60000000000507"
+					item: "minecolonies:hand_pie"
+					type: "item"
+				}
+				{
+					id: "5A60000000000508"
+					item: "minecolonies:sushi_roll"
+					type: "item"
+				}
+				{
+					id: "5A6000000000050A"
+					item: "minecolonies:cheese_pizza"
+					type: "item"
+				}
+			]
+			title: "The Baker's Dozen"
+			x: 6.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["5A60000000000007"]
+			description: [
+				"Standard ale is fine for a commoner, but a true brewmaster experiments with the exotic."
+				""
+				"Gather strange ingredients from the Nether, the woods, and the harvest to brew every specialty drink in the barrel."
+			]
+			id: "33E2E01D42E97D73"
+			rewards: [{
+				id: "7D38A72B2118C693"
+				type: "xp"
+				xp: 100
+			}]
+			subtitle: "Completionist: Exotic Brews"
+			tasks: [
+				{
+					id: "6594C8D1D7EC68C5"
+					item: "drinkbeer:beer_mug_blaze_stout"
+					type: "item"
+				}
+				{
+					id: "67B37D828C23A71F"
+					item: "drinkbeer:beer_mug_blaze_milk_stout"
+					type: "item"
+				}
+				{
+					id: "6A55388ECE1F7C07"
+					item: "drinkbeer:beer_mug_apple_lambic"
+					type: "item"
+				}
+				{
+					id: "004E351F2A7A4A9D"
+					item: "drinkbeer:beer_mug_sweet_berry_kriek"
+					type: "item"
+				}
+				{
+					id: "5B22A222DF8225B7"
+					item: "drinkbeer:beer_mug_haars_icey_pale_lager"
+					type: "item"
+				}
+				{
+					id: "7940C85C5EDCF513"
+					item: "drinkbeer:beer_mug_pumpkin_kvass"
+					type: "item"
+				}
+				{
+					id: "21A2A99F79D63BD8"
+					item: "drinkbeer:beer_mug_night_howl_kvass"
+					type: "item"
+				}
+				{
+					id: "228633C95F3EF9CC"
+					item: "drinkbeer:beer_mug_frothy_pink_eggnog"
+					type: "item"
+				}
+			]
+			title: "The Master Brewer"
+			x: 6.5d
+			y: 1.5d
+		}
+	]
+	title: "Cibum"
+}

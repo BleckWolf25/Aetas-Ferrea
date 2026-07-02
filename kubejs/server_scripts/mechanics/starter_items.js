@@ -1,7 +1,7 @@
 /*
  * @file starter_items.js
  *
- * @version 1.1.0
+ * @version 1.0.0
  * @author Bleckwolf25
  * @license MIT
  *
@@ -13,16 +13,15 @@
  * - Extremely performant check restricted to the login event.
  *
  * @since 01/06/2026
- * @updated 01/06/2026
+ * @updated 07/06/2026
  */
-
+// ---------- INITIALIZATION
 PlayerEvents.loggedIn((event) => {
   const { player } = event;
 
-  // Give the FTB Quests book once per player lifetime
-  if (!player.persistentData.contains("receivedStarterBook")) {
-    player.give(Item.of("ftbquests:book"));
-    player.give(Item.of("minecraft:steak"));
-    player.persistentData.putBoolean("receivedStarterBook", true);
+  if (!player.persistentData.contains("receivedStarterItems")) {
+    player.give("ftbquests:book");
+    
+    player.persistentData.putBoolean("receivedStarterItems", true);
   }
 });

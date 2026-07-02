@@ -1,0 +1,575 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "viae_mundi_wanderer_path"
+	group: "6A7B8C9D0E1F2A3B"
+	hide_quest_details_until_startable: true
+	icon: "minecraft:compass"
+	id: "555AD12667155E3B"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3330000000000022"]
+			description: [
+				"The world is vast, indifferent, and filled with the echoes of fallen kingdoms. To survive, you must move. Beyond your walls lie the remnants of those who failed to conquer the Iron Age."
+				""
+				"Knowledge, artifacts, and vital resources are the rewards for those brave enough to wander. Will you carve a path through the wilds, or succumb to the shadows?"
+			]
+			id: "5550000000000001"
+			rewards: [
+				{
+					count: 4
+					id: "4F9A1B2C3D4E5F01"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F02"
+					type: "xp"
+					xp: 50
+				}
+			]
+			subtitle: "Beyond the Walls"
+			tasks: [{
+				id: "5550000000000002"
+				title: "I will wander the world."
+				type: "checkmark"
+			}]
+			title: "The Wanderer's Oath"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["Not all is lost to the wilds. Villages stand as bastions of life in a brutal age. Trade with the locals, gather supplies, and perhaps recruit allies for your cause."]
+			id: "555000000000000A"
+			rewards: [
+				{
+					count: 6
+					id: "4F9A1B2C3D4E5F03"
+					item: "minecraft:emerald"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F04"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Finding Civilization"
+			tasks: [{
+				id: "55500000000000AA"
+				structure: "#minecraft:village"
+				title: "Locate a Village"
+				type: "structure"
+			}]
+			title: "Sanctuary of the Living"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["The outcast illagers build towering outposts to scout and raid nearby settlements. Eliminate their captains to stop their marauding campaigns."]
+			id: "555000000000000B"
+			rewards: [
+				{
+					count: 3
+					id: "4F9A1B2C3D4E5F05"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F06"
+					type: "xp"
+					xp: 150
+				}
+			]
+			subtitle: "A Looming Threat"
+			tasks: [{
+				id: "55500000000000BB"
+				structure: "minecraft:pillager_outpost"
+				title: "Raid a Pillager Outpost"
+				type: "structure"
+			}]
+			title: "Towers of the Exiled"
+			x: 0.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["Deep within the dark forests, the illagers hoard their dark magic and stolen treasures in massive mansions. Only the bravest or most foolish dare enter."]
+			id: "555000000000000C"
+			rewards: [
+				{
+					id: "4F9A1B2C3D4E5F07"
+					item: "minecraft:totem_of_undying"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F08"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Heart of the Illagers"
+			tasks: [{
+				id: "55500000000000CC"
+				structure: "minecraft:mansion"
+				title: "Storm a Woodland Mansion"
+				type: "structure"
+			}]
+			title: "The Dark Estate"
+			x: 0.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["Buried beneath the scorching dunes, these pyramids hold vast wealth. But beware—the ancients protected their treasures with deadly pressure plates."]
+			id: "555000000000000D"
+			rewards: [
+				{
+					id: "4F9A1B2C3D4E5F09"
+					item: "minecraft:raw_gold_block"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F0A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			subtitle: "Ancient Pharaohs"
+			tasks: [{
+				id: "55500000000000DD"
+				structure: "minecraft:desert_pyramid"
+				title: "Explore a Desert Pyramid"
+				type: "structure"
+			}]
+			title: "Tombs of Sand"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["Hidden deep within the dense jungle, these mossy cobblestone temples are rigged with tripwires and arrow dispensers. Step carefully."]
+			id: "555000000000000E"
+			rewards: [
+				{
+					count: 2
+					id: "4F9A1B2C3D4E5F0B"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "4F9A1B2C3D4E5F0C"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F0D"
+					type: "xp"
+					xp: 150
+				}
+			]
+			subtitle: "Traps in the Canopy"
+			tasks: [{
+				id: "55500000000000EE"
+				structure: "minecraft:jungle_pyramid"
+				title: "Plunder a Jungle Temple"
+				type: "structure"
+			}]
+			title: "Overgrown Secrets"
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["A small, unassuming shack in the murky swamps. The witch who resides here brews deadly poisons. Approach with antidotes ready."]
+			id: "555000000000000F"
+			rewards: [
+				{
+					count: 3
+					id: "4F9A1B2C3D4E5F0E"
+					item: "minecraft:glass_bottle"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "4F9A1B2C3D4E5F0F"
+					item: "minecraft:redstone"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F10"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Potions and Black Cats"
+			tasks: [{
+				id: "55500000000000FF"
+				structure: "minecraft:swamp_hut"
+				title: "Find a Swamp Hut"
+				type: "structure"
+			}]
+			title: "The Hag's Domain"
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["A simple shelter from the biting cold of the snowy tundras. Some igloos hide a dark basement where horrifying experiments were once conducted."]
+			id: "5550000000000010"
+			rewards: [
+				{
+					id: "4F9A1B2C3D4E5F11"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F12"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Cold Secrets"
+			tasks: [{
+				id: "5550000000000100"
+				structure: "minecraft:igloo"
+				title: "Investigate an Igloo"
+				type: "structure"
+			}]
+			title: "Frozen Refuge"
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["The oceans are unforgiving. Many vessels met their end on rocky shores or in fierce storms. Plunder their waterlogged chests for treasure maps and iron."]
+			id: "5550000000000014"
+			rewards: [
+				{
+					count: 4
+					id: "4F9A1B2C3D4E5F13"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F14"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Rotting Hulls"
+			tasks: [{
+				id: "5550000000000144"
+				structure: "#minecraft:shipwreck"
+				title: "Board a Shipwreck"
+				type: "structure"
+			}]
+			title: "Graveyard of the Sea"
+			x: 2.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["Once proud villages, now submerged beneath the tides. The Drowned aggressively guard the remains of their flooded homes."]
+			id: "5550000000000015"
+			rewards: [
+				{
+					count: 8
+					id: "4F9A1B2C3D4E5F15"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F16"
+					type: "xp"
+					xp: 150
+				}
+			]
+			subtitle: "Under the Waves"
+			tasks: [{
+				id: "5550000000000155"
+				structure: "#minecraft:ocean_ruin"
+				title: "Dive into Ocean Ruins"
+				type: "structure"
+			}]
+			title: "Drowned Cities"
+			x: 2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["Massive structures of prismarine construct, guarded by the cyclopean Guardians. Defeat the Elder Guardians to claim the sponges and gold within."]
+			id: "5550000000000016"
+			rewards: [
+				{
+					count: 2
+					id: "4F9A1B2C3D4E5F17"
+					item: "minecraft:sponge"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F18"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "The Prismarine Vault"
+			tasks: [{
+				id: "5550000000000166"
+				structure: "minecraft:monument"
+				title: "Conquer an Ocean Monument"
+				type: "structure"
+			}]
+			title: "Temples of the Tide"
+			x: -2.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["Miles of wooden supports and rusty rails snake through the underground. The miners are long dead, replaced by venomous spiders and shambling corpses."]
+			id: "5550000000000011"
+			rewards: [
+				{
+					count: 5
+					id: "4F9A1B2C3D4E5F19"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F1A"
+					type: "xp"
+					xp: 150
+				}
+			]
+			subtitle: "Cobwebs and Timber"
+			tasks: [{
+				id: "5550000000000111"
+				structure: "#minecraft:mineshaft"
+				title: "Explore a Mineshaft"
+				type: "structure"
+			}]
+			title: "The Abandoned Depths"
+			x: 2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["A massive, ruined metropolis buried at the bottom of the world, overtaken by sculk. Sneak quietly, for the Warden listens for any disturbance."]
+			id: "5550000000000012"
+			rewards: [
+				{
+					count: 2
+					id: "4F9A1B2C3D4E5F1B"
+					item: "minecraft:echo_shard"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F1C"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Do Not Make a Sound"
+			tasks: [{
+				id: "5550000000000122"
+				structure: "minecraft:ancient_city"
+				title: "Uncover an Ancient City"
+				type: "structure"
+			}]
+			title: "Echoes of the Deep Dark"
+			x: 5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["The last surviving stronghold of an ancient order. Deep within its labyrinthine halls lies the gateway to the void."]
+			id: "5550000000000013"
+			rewards: [
+				{
+					count: 2
+					id: "4F9A1B2C3D4E5F1D"
+					item: "minecraft:ender_pearl"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F1E"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "The End Portal"
+			tasks: [{
+				id: "5550000000000133"
+				structure: "minecraft:stronghold"
+				title: "Delve into a Stronghold"
+				type: "structure"
+			}]
+			title: "The Final Bastion"
+			x: 7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: ["Scattered across the world are the shattered frames of Nether portals. Gather the weeping obsidian and gold left behind, and prepare to rebuild the gate."]
+			id: "5550000000000017"
+			rewards: [
+				{
+					count: 2
+					id: "4F9A1B2C3D4E5F1F"
+					item: "minecraft:obsidian"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F20"
+					type: "xp"
+					xp: 100
+				}
+			]
+			subtitle: "Tears in Reality"
+			tasks: [{
+				id: "5550000000000177"
+				structure: "#minecraft:ruined_portal"
+				title: "Find a Ruined Portal"
+				type: "structure"
+			}]
+			title: "Shattered Gateways"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"582FCD1C8E8E5F69"
+				"5550000000000001"
+			]
+			description: ["Towering fortresses of nether brick bridge lakes of lava. You must storm these ancient structures to harvest the blaze rods required to find the End."]
+			id: "5550000000000019"
+			rewards: [
+				{
+					count: 2
+					id: "4F9A1B2C3D4E5F21"
+					item: "minecraft:blaze_powder"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F22"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Blackened Bricks"
+			tasks: [{
+				id: "5550000000000199"
+				structure: "minecraft:fortress"
+				title: "Assault a Nether Fortress"
+				type: "structure"
+			}]
+			title: "Citadels of Fire"
+			x: -5.0d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"582FCD1C8E8E5F69"
+				"5550000000000001"
+			]
+			description: ["The scattered remnants of Piglin society. These massive bastions are filled with gold and unique artifacts, but the Piglin Brutes defend them to the death."]
+			id: "555000000000001A"
+			rewards: [
+				{
+					count: 4
+					id: "4F9A1B2C3D4E5F23"
+					item: "minecraft:gilded_blackstone"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F24"
+					type: "xp_levels"
+					xp_levels: 3
+				}
+			]
+			subtitle: "Ruins of Gold"
+			tasks: [{
+				id: "55500000000001AA"
+				structure: "minecraft:bastion_remnant"
+				title: "Infiltrate a Bastion Remnant"
+				type: "structure"
+			}]
+			title: "The Piglin's Hoard"
+			x: -2.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"582FCD1C8E8E5F69"
+				"5550000000000001"
+			]
+			description: [
+				"Scattered through the Soul Sand Valleys lie the colossal skeletal remains of ancient, forgotten beasts."
+				""
+				"Mine their bone blocks to grind into fertilizer, but tread lightly—the restless dead wander these valleys in great numbers."
+			]
+			id: "555000000000001D"
+			rewards: [
+				{
+					count: 8
+					id: "4F9A1B2C3D4E5F25"
+					item: "minecraft:bone_block"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F26"
+					type: "xp"
+					xp: 150
+				}
+			]
+			subtitle: "Ancient Remains"
+			tasks: [{
+				id: "55500000000001DD"
+				structure: "minecraft:nether_fossil"
+				title: "Excavate a Nether Fossil"
+				type: "structure"
+			}]
+			title: "Bones of the Behemoths"
+			x: -7.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["5550000000000001"]
+			description: [
+				"Traverse the barren, floating islands to find the towering End Cities. Brave the Shulkers to claim the ultimate prize: the Elytra."
+				""
+				"(Note: End Cities are the sole grand structures naturally generated in the Vanilla End void.)"
+			]
+			id: "555000000000001C"
+			rewards: [
+				{
+					count: 2
+					id: "4F9A1B2C3D4E5F27"
+					item: "minecraft:shulker_shell"
+					type: "item"
+				}
+				{
+					id: "4F9A1B2C3D4E5F28"
+					type: "xp_levels"
+					xp_levels: 5
+				}
+			]
+			subtitle: "Chorus and Purpur"
+			tasks: [{
+				id: "55500000000001CC"
+				structure: "minecraft:endcity"
+				title: "Raid an End City"
+				type: "structure"
+			}]
+			title: "Islands in the Sky"
+			x: -2.5d
+			y: 0.0d
+		}
+	]
+	title: "The Wanderer's Oaths"
+}

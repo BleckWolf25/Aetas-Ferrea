@@ -1,0 +1,2228 @@
+{
+    "type": "library",
+    "engineversion": 2,
+    "defaults": {
+        "volume": {
+            "min": 90.0,
+            "max": 100.0
+        },
+        "pitch": {
+            "min": 95.0,
+            "max": 104.99999
+        }
+    },
+    "soundroot": "pf_presence.",
+    "contents": {
+        "heavyboots": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "metalbar.metalbar_walk",
+                "volume": {
+                    "min": 2.0,
+                    "max": 3.0
+                },
+                "pitch": {
+                    "min": 0.6,
+                    "max": 0.8
+                }
+            }
+        },
+        "deckwood": {
+            "type": "events",
+            "walk": "deckwood.deckwood_run",
+            "land": [
+                "deckwood.deckwood_run",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "wood.wood_walk"
+                }
+            ],
+            "wander": "deckwood.deckwood_run"
+        },
+        "metalsubparts": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "metalbar.metalbar_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "basic",
+                    "name": "metalbox.metalbox_walk",
+                    "volume": 50.0
+                }
+            ],
+            "land": [
+                "metalbox.metalbox_run",
+                "metalbar.metalbar_walk",
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": "metalbar.metalbar_walk"
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "metalbox.metalbox_run"
+                }
+            ],
+            "wander": "marble.marble_wander"
+        },
+        "lavafine": {
+            "type": "events",
+            "walk": {
+                "type": "probability",
+                "entries": [
+                    1,
+                    {
+                        "type": "basic",
+                        "name": "water.water_through",
+                        "pitch": 0.25
+                    },
+                    1,
+                    {
+                        "type": "basic",
+                        "name": "water_stereofix.water_through",
+                        "pitch": 0.25
+                    }
+                ]
+            },
+            "land": [
+                {
+                    "type": "basic",
+                    "name": "water.water_through",
+                    "pitch": 0.25
+                },
+                {
+                    "type": "basic",
+                    "name": "water_stereofix.water_through",
+                    "pitch": 0.25
+                }
+            ],
+            "wander": {
+                "type": "probability",
+                "entries": [
+                    1,
+                    {
+                        "type": "basic",
+                        "name": "water.water_wander",
+                        "pitch": 0.25
+                    },
+                    1,
+                    {
+                        "type": "basic",
+                        "name": "water_stereofix.water_wander",
+                        "pitch": 0.25
+                    }
+                ]
+            }
+        },
+        "rug": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "rug.rug_walk",
+                "volume": 70.0
+            },
+            "land": [
+                "rug.rug_walk",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "rug.rug_walk"
+                }
+            ],
+            "wander": "grass.grass_wander"
+        },
+        "hardmetal": {
+            "type": "events",
+            "walk": "metalbox.metalbox_walk",
+            "land": [
+                "metalbox.metalbox_run",
+                {
+                    "type": "basic",
+                    "name": "metalbox.metalbox_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "metalbox.metalbox_run"
+                }
+            ],
+            "run": "metalbox.metalbox_run",
+            "wander": [
+                "marble.marble_wander",
+                {
+                    "type": "probability",
+                    "entries": [
+                        4,
+                        {
+                            "type": "basic",
+                            "name": "metalbox.metalbox_wander",
+                            "volume": {
+                                "min": 10.0,
+                                "max": 50.0
+                            }
+                        },
+                        7,
+                        "@"
+                    ]
+                }
+            ]
+        },
+        "crumblystone": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "pitch": {
+                        "min": 65.0,
+                        "max": 104.99999
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "crumbly_stone.crumbly_stone_walk",
+                    "volume": {
+                        "min": 3.0,
+                        "max": 8.0
+                    },
+                    "pitch": {
+                        "min": 0.4,
+                        "max": 0.5
+                    }
+                }
+            ],
+            "land": [
+                "concrete.concrete_walk",
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": {
+                        "type": "basic",
+                        "name": "crumbly_stone.crumbly_stone_walk",
+                        "volume": {
+                            "min": 3.0,
+                            "max": 10.0
+                        },
+                        "pitch": {
+                            "min": 0.4,
+                            "max": 0.5
+                        }
+                    }
+                }
+            ],
+            "run": [
+                {
+                    "type": "basic",
+                    "name": "stone.stone_run",
+                    "pitch": {
+                        "min": 65.0,
+                        "max": 70.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "crumbly_stone.crumbly_stone_walk",
+                    "volume": {
+                        "min": 9.0,
+                        "max": 11.0
+                    },
+                    "pitch": 0.5
+                }
+            ],
+            "wander": "stone.stone_wander"
+        },
+        "_WING": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "wing",
+                "volume": {
+                    "min": 10.0,
+                    "max": 100.0
+                },
+                "pitch": {
+                    "min": 80.0,
+                    "max": 100.0
+                }
+            },
+            "swim": {
+                "type": "basic",
+                "name": "wing",
+                "volume": {
+                    "min": 10.0,
+                    "max": 100.0
+                },
+                "pitch": {
+                    "min": 80.0,
+                    "max": 100.0
+                }
+            }
+        },
+        "magma": {
+            "type": "events",
+            "walk": [
+                "mud.mud_walk",
+                {
+                    "type": "basic",
+                    "name": "@minecraft:block.fire.extinguish",
+                    "volume": {
+                        "min": 8.0,
+                        "max": 15.000001
+                    },
+                    "pitch": {
+                        "min": 70.0,
+                        "max": 80.0
+                    }
+                }
+            ],
+            "stand": {
+                "type": "basic",
+                "name": "@minecraft:block.fire.extinguish",
+                "volume": {
+                    "min": 1.0,
+                    "max": 5.0
+                },
+                "pitch": {
+                    "min": 60.000004,
+                    "max": 70.0
+                }
+            },
+            "land": {
+                "type": "basic",
+                "name": "@minecraft:block.fire.extinguish",
+                "volume": {
+                    "min": 20.0,
+                    "max": 80.0
+                },
+                "pitch": {
+                    "min": 70.0,
+                    "max": 80.0
+                }
+            },
+            "jump": {
+                "type": "basic",
+                "name": "mud.mud_walk",
+                "volume": {
+                    "min": 1.0,
+                    "max": 5.0
+                },
+                "pitch": {
+                    "min": 30.000002,
+                    "max": 60.000004
+                }
+            },
+            "wander": {
+                "type": "basic",
+                "name": "@minecraft:block.fire.extinguish",
+                "volume": {
+                    "min": 20.0,
+                    "max": 80.0
+                },
+                "pitch": {
+                    "min": 70.0,
+                    "max": 80.0
+                }
+            }
+        },
+        "ice": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "pitch": {
+                        "min": 65.0,
+                        "max": 70.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "muffledice.muffledice_walk",
+                    "volume": {
+                        "min": 40.0,
+                        "max": 50.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "weakice.weakice_walk",
+                    "volume": {
+                        "min": 0.0,
+                        "max": 10.0
+                    }
+                }
+            ],
+            "stand": {
+                "type": "basic",
+                "name": "weakice.weakice_walk",
+                "volume": {
+                    "min": 0.0,
+                    "max": 10.0
+                }
+            },
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "stone.stone_run"
+                },
+                {
+                    "type": "basic",
+                    "name": "muffledice.muffledice_walk",
+                    "volume": {
+                        "min": 80.0,
+                        "max": 100.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "weakice.weakice_walk",
+                    "volume": {
+                        "min": 50.0,
+                        "max": 70.0
+                    }
+                }
+            ],
+            "run": [
+                {
+                    "type": "basic",
+                    "name": "stone.stone_run",
+                    "pitch": {
+                        "min": 65.0,
+                        "max": 70.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "muffledice.muffledice_walk",
+                    "volume": {
+                        "min": 60.000004,
+                        "max": 70.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "weakice.weakice_walk",
+                    "volume": {
+                        "min": 0.0,
+                        "max": 20.0
+                    }
+                }
+            ],
+            "jump": "stone.stone_wander",
+            "wander": "stone.stone_wander"
+        },
+        "none": {
+            "type": "events"
+        },
+        "glowstone": {
+            "type": "events",
+            "walk": [
+                "concrete.concrete_walk",
+                {
+                    "type": "basic",
+                    "name": "weakice.weakice_walk",
+                    "volume": {
+                        "min": 10.0,
+                        "max": 20.0
+                    },
+                    "pitch": 130.0
+                }
+            ],
+            "stand": {
+                "type": "basic",
+                "name": "weakice.weakice_walk",
+                "volume": {
+                    "min": 0.0,
+                    "max": 5.0
+                },
+                "pitch": 130.0
+            },
+            "land": [
+                "concrete.concrete_walk",
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": "concrete.concrete_walk"
+                },
+                {
+                    "type": "basic",
+                    "name": "weakice.weakice_walk",
+                    "volume": {
+                        "min": 40.0,
+                        "max": 60.000004
+                    },
+                    "pitch": 130.0
+                }
+            ],
+            "wander": "dirt.dirt_wander"
+        },
+        "leaves": {
+            "type": "events",
+            "walk": [
+                "dirt.dirt_walk",
+                "leaves.leaves_through"
+            ],
+            "land": [
+                "dirt.dirt_land",
+                "leaves.leaves_through",
+                {
+                    "type": "basic",
+                    "name": "dirt.dirt_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "dirt.dirt_run"
+                }
+            ],
+            "run": [
+                "dirt.dirt_run",
+                "leaves.leaves_through"
+            ],
+            "jump": [
+                "dirt.dirt_wander",
+                "leaves.leaves_through"
+            ],
+            "wander": "dirt.dirt_wander"
+        },
+        "hardsteel": {
+            "type": "events",
+            "walk": "marble.marble_walk",
+            "land": [
+                "marble.marble_wander",
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": "metalbar.metalbar_walk"
+                }
+            ],
+            "jump": "marble.marble_wander",
+            "wander": [
+                "marble.marble_wander",
+                {
+                    "type": "probability",
+                    "entries": [
+                        9,
+                        {
+                            "type": "basic",
+                            "name": "metalbar.metalbar_wander",
+                            "volume": {
+                                "min": 10.0,
+                                "max": 50.0
+                            }
+                        },
+                        7,
+                        "@"
+                    ]
+                }
+            ]
+        },
+        "waterfine": {
+            "type": "events",
+            "walk": {
+                "type": "probability",
+                "entries": [
+                    1,
+                    "water.water_through",
+                    1,
+                    "water_stereofix.water_through"
+                ]
+            },
+            "land": [
+                "water.water_through",
+                "water_stereofix.water_through"
+            ],
+            "wander": {
+                "type": "probability",
+                "entries": [
+                    1,
+                    "water.water_wander",
+                    1,
+                    "water_stereofix.water_wander"
+                ]
+            }
+        },
+        "composite": {
+            "type": "events",
+            "walk": "lino.lino_walk",
+            "land": [
+                "lino.lino_run",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "lino.lino_run"
+                }
+            ],
+            "run": "lino.lino_run",
+            "wander": "marble.marble_wander"
+        },
+        "fire": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "fire.flames",
+                "pitch": {
+                    "min": 70.0,
+                    "max": 80.0
+                }
+            },
+            "land": {
+                "type": "basic",
+                "name": "fire_flames",
+                "pitch": {
+                    "min": 70.0,
+                    "max": 80.0
+                }
+            },
+            "jump": {
+                "type": "basic",
+                "name": "fire.flames",
+                "pitch": {
+                    "min": 70.0,
+                    "max": 80.0
+                }
+            }
+        },
+        "wood": {
+            "type": "events",
+            "walk": "wood.wood_walk",
+            "land": [
+                "wood.wood_walk",
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": "wood.wood_walk"
+                }
+            ],
+            "wander": "dirt.dirt_wander"
+        },
+        "slate_ore": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "gravel.gravel_run",
+                    "volume": 30.000002,
+                    "pitch": {
+                        "min": 45.0,
+                        "max": 50.0
+                    }
+                },
+                "stone.stone_walk"
+            ],
+            "land": [
+                "stone.stone_run",
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "stone.stone_run"
+                }
+            ],
+            "run": "stone.stone_run",
+            "wander": "stone.stone_wander"
+        },
+        "metalbar": {
+            "type": "events",
+            "walk": "metalbar.metalbar_walk",
+            "land": [
+                "metalbar.metalbar_walk",
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": "metalbar.metalbar_walk"
+                }
+            ],
+            "jump": "metalbar.metalbar_wander",
+            "wander": [
+                "marble.marble_wander",
+                {
+                    "type": "probability",
+                    "entries": [
+                        4,
+                        {
+                            "type": "basic",
+                            "name": "metalbar.metalbar_wander",
+                            "volume": {
+                                "min": 10.0,
+                                "max": 50.0
+                            }
+                        },
+                        7,
+                        "@"
+                    ]
+                }
+            ]
+        },
+        "mushroom": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "mud.mud_walk",
+                    "volume": {
+                        "min": 30.000002,
+                        "max": 50.0
+                    },
+                    "pitch": {
+                        "min": 150.0,
+                        "max": 170.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "snow.snow_walk",
+                    "volume": {
+                        "min": 30.000002,
+                        "max": 40.0
+                    }
+                }
+            ],
+            "land": [
+                {
+                    "type": "basic",
+                    "name": "mud.mud_walk",
+                    "volume": {
+                        "min": 30.000002,
+                        "max": 50.0
+                    },
+                    "pitch": {
+                        "min": 150.0,
+                        "max": 170.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "snow.snow_walk",
+                    "volume": {
+                        "min": 30.000002,
+                        "max": 40.0
+                    }
+                }
+            ],
+            "wander": [
+                {
+                    "type": "basic",
+                    "name": "mud.mud_walk",
+                    "volume": {
+                        "min": 30.000002,
+                        "max": 50.0
+                    },
+                    "pitch": {
+                        "min": 150.0,
+                        "max": 170.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "snow.snow_walk",
+                    "volume": {
+                        "min": 30.000002,
+                        "max": 40.0
+                    }
+                }
+            ]
+        },
+        "slate": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "gravel.gravel_run",
+                    "volume": 30.000002,
+                    "pitch": {
+                        "min": 45.0,
+                        "max": 50.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "pitch": {
+                        "min": 65.0,
+                        "max": 70.0
+                    }
+                }
+            ],
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "stone.stone_run"
+                }
+            ],
+            "run": {
+                "type": "basic",
+                "name": "stone.stone_run",
+                "pitch": {
+                    "min": 65.0,
+                    "max": 70.0
+                }
+            },
+            "wander": "stone.stone_wander"
+        },
+        "slick": {
+            "type": "events",
+            "walk": {
+                "type": "probability",
+                "entries": [
+                    3,
+                    "mud.mud_walk",
+                    1,
+                    "water_stereofix.water_through"
+                ]
+            },
+            "land": [
+                "water.water_through",
+                "mud.mud_walk",
+                "water_stereofix.water_through"
+            ],
+            "wander": {
+                "type": "probability",
+                "entries": [
+                    3,
+                    "mud.mud_walk",
+                    1,
+                    "water_stereofix.water_through"
+                ]
+            }
+        },
+        "brush": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "brush.brush_through",
+                "volume": 65.0
+            },
+            "land": {
+                "type": "basic",
+                "name": "brush.brush_through",
+                "volume": 65.0
+            },
+            "jump": {
+                "type": "basic",
+                "name": "brush.brush_through",
+                "volume": 65.0
+            }
+        },
+        "_SWIFT": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "land",
+                "volume": {
+                    "min": 10.0,
+                    "max": 100.0
+                },
+                "pitch": {
+                    "min": 80.0,
+                    "max": 100.0
+                }
+            },
+            "swim": {
+                "type": "basic",
+                "name": "land",
+                "volume": {
+                    "min": 10.0,
+                    "max": 100.0
+                },
+                "pitch": {
+                    "min": 80.0,
+                    "max": 100.0
+                }
+            }
+        },
+        "glass": {
+            "type": "events",
+            "walk": [
+                "wood.wood_walk",
+                "glass.glass_hit"
+            ],
+            "land": [
+                "wood.wood_walk",
+                {
+                    "type": "basic",
+                    "name": "glass.glass_hard",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": "wood.wood_walk"
+                },
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": "glass.glass_hit"
+                }
+            ],
+            "wander": "dirt.dirt_wander"
+        },
+        "obsidian": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "volume": 80.0,
+                    "pitch": {
+                        "min": 65.0,
+                        "max": 70.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "lino.lino_walk",
+                    "pitch": {
+                        "min": 75.0,
+                        "max": 85.0
+                    }
+                }
+            ],
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "stone.stone_run"
+                }
+            ],
+            "run": [
+                {
+                    "type": "basic",
+                    "name": "stone.stone_run",
+                    "volume": 80.0,
+                    "pitch": {
+                        "min": 65.0,
+                        "max": 70.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "lino.lino_run",
+                    "pitch": {
+                        "min": 75.0,
+                        "max": 85.0
+                    }
+                }
+            ],
+            "wander": [
+                "stone.stone_wander",
+                "marble.marble_wander"
+            ]
+        },
+        "ladder_default": {
+            "type": "events",
+            "walk": "@minecraft:block.ladder.step",
+            "land": [
+                "@minecraft:block.ladder.step",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "@minecraft:block.ladder.step"
+                }
+            ]
+        },
+        "bluntwood": {
+            "type": "events",
+            "walk": "bluntwood.bluntwood_walk",
+            "land": [
+                "bluntwood.bluntwood_walk",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "bluntwood.bluntwood_walk"
+                }
+            ],
+            "wander": "bluntwood.bluntwood_wander"
+        },
+        "organic_dry": {
+            "type": "events",
+            "walk": "grass.grass_run",
+            "land": [
+                "grass.grass_run",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "grass.grass_run"
+                }
+            ],
+            "run": "grass.grass_run",
+            "jump": "grass.grass_run",
+            "wander": "dirt.dirt_wander"
+        },
+        "dirt": {
+            "type": "events",
+            "walk": "dirt.dirt_walk",
+            "land": [
+                "dirt.dirt_land",
+                {
+                    "type": "basic",
+                    "name": "dirt.dirt_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "dirt.dirt_run"
+                }
+            ],
+            "run": "dirt.dirt_run",
+            "wander": "dirt.dirt_wander"
+        },
+        "rough_slate": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "gravel.gravel_run",
+                    "volume": 20.0,
+                    "pitch": {
+                        "min": 45.0,
+                        "max": 50.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "pitch": {
+                        "min": 55.0,
+                        "max": 60.000004
+                    }
+                }
+            ],
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "volume": 40.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "stone.gravel_walk"
+                }
+            ],
+            "run": [
+                {
+                    "type": "basic",
+                    "name": "gravel.gravel_run",
+                    "volume": 40.0,
+                    "pitch": {
+                        "min": 45.0,
+                        "max": 50.0
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "stone.stone_run",
+                    "pitch": {
+                        "min": 45.0,
+                        "max": 50.0
+                    }
+                }
+            ],
+            "wander": "stone.stone_wander"
+        },
+        "mudfine": {
+            "type": "chance",
+            "probability": 45.0,
+            "acoustic": {
+                "type": "events",
+                "walk": {
+                    "type": "basic",
+                    "name": "mud.mud_walk",
+                    "volume": 50.0
+                },
+                "land": [
+                    {
+                        "type": "basic",
+                        "name": "mud.mud_walk",
+                        "volume": 50.0
+                    },
+                    {
+                        "type": "delayed",
+                        "delay": 50,
+                        "acoustic": {
+                            "type": "basic",
+                            "name": "mud.mud_walk",
+                            "volume": 50.0
+                        }
+                    }
+                ],
+                "wander": {
+                    "type": "basic",
+                    "name": "mud.mud_wander",
+                    "volume": 50.0
+                }
+            }
+        },
+        "equipment": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "dirt.dirt_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "basic",
+                    "name": "lino.lino_walk",
+                    "pitch": {
+                        "min": 75.0,
+                        "max": 85.0
+                    }
+                }
+            ],
+            "land": [
+                "dirt.dirt_land",
+                {
+                    "type": "basic",
+                    "name": "dirt.dirt_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "lino.lino_run"
+                }
+            ],
+            "run": [
+                {
+                    "type": "basic",
+                    "name": "dirt.dirt_run",
+                    "volume": 50.0
+                },
+                {
+                    "type": "basic",
+                    "name": "lino.lino_run",
+                    "pitch": {
+                        "min": 75.0,
+                        "max": 85.0
+                    }
+                }
+            ],
+            "wander": [
+                "dirt.dirt_wander",
+                "marble.marble_wander"
+            ]
+        },
+        "straw": {
+            "type": "events",
+            "walk": "leaves.leaves_through",
+            "land": "leaves.leaves_through",
+            "jump": "leaves.leaves_through"
+        },
+        "gravel": {
+            "type": "events",
+            "walk": "gravel.gravel_walk",
+            "land": [
+                "gravel.gravel_run",
+                "gravel.gravel_land",
+                {
+                    "type": "basic",
+                    "name": "gravel.gravel_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "gravel.gravel_run"
+                }
+            ],
+            "run": "gravel.gravel_run",
+            "wander": "gravel.gravel_wander"
+        },
+        "sand": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "sand.sand_walk",
+                "volume": 60.000004
+            },
+            "land": [
+                {
+                    "type": "basic",
+                    "name": "sand.sand_run",
+                    "volume": 60.000004
+                },
+                {
+                    "type": "basic",
+                    "name": "sand.sand_walk",
+                    "volume": 60.000004
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": {
+                        "type": "basic",
+                        "name": "sand.sand_run",
+                        "volume": 60.000004
+                    }
+                }
+            ],
+            "run": {
+                "type": "basic",
+                "name": "sand.sand_run",
+                "volume": 60.000004
+            },
+            "wander": "dirt.dirt_wander"
+        },
+        "marble": {
+            "type": "events",
+            "walk": "marble.marble_walk",
+            "land": [
+                "marble.marble_run",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "marble.marble_run"
+                }
+            ],
+            "run": "marble.marble_run",
+            "wander": "marble.marble_wander"
+        },
+        "wood_sticky": {
+            "type": "events",
+            "walk": [
+                "wood.wood_walk",
+                {
+                    "type": "basic",
+                    "name": "mud.mud_walk",
+                    "volume": 50.0
+                }
+            ],
+            "land": [
+                [
+                    "wood.wood_walk",
+                    {
+                        "type": "basic",
+                        "name": "mud.mud_walk",
+                        "volume": 50.0
+                    }
+                ],
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": "wood.wood_walk"
+                }
+            ],
+            "wander": [
+                "dirt.dirt_wander",
+                {
+                    "type": "basic",
+                    "name": "mud.mud_wander",
+                    "volume": 50.0
+                }
+            ]
+        },
+        "snow": {
+            "type": "events",
+            "walk": "snow.snow_walk",
+            "land": [
+                "snow.snow_run",
+                {
+                    "type": "basic",
+                    "name": "snow.snow_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "snow.snow_run"
+                }
+            ],
+            "run": "snow.snow_run",
+            "jump": "snow.snow_wander",
+            "wander": "snow.snow_wander"
+        },
+        "mud": {
+            "type": "events",
+            "walk": "mud.mud_walk",
+            "land": [
+                "mud.mud_walk",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "mud.mud_walk"
+                }
+            ],
+            "wander": "mud.mud_wander"
+        },
+        "hollowmetal": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "metalbox.metalbox_walk",
+                    "volume": {
+                        "min": 70.0,
+                        "max": 80.0
+                    },
+                    "pitch": {
+                        "min": 20.0,
+                        "max": 30.000002
+                    }
+                },
+                "metalbar.metalbar_walk"
+            ],
+            "land": [
+                "metalbox.metalbox_run",
+                {
+                    "type": "basic",
+                    "name": "metalbox.metalbox_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "metalbox.metalbox_run"
+                }
+            ],
+            "run": [
+                {
+                    "type": "basic",
+                    "name": "metalbox.metalbox_run",
+                    "volume": {
+                        "min": 70.0,
+                        "max": 80.0
+                    },
+                    "pitch": {
+                        "min": 20.0,
+                        "max": 30.000002
+                    }
+                },
+                "metalbar.metalbar_run"
+            ],
+            "wander": [
+                "marble.marble_wander",
+                {
+                    "type": "probability",
+                    "entries": [
+                        4,
+                        {
+                            "type": "basic",
+                            "name": "metalbox.metalbox_wander",
+                            "volume": {
+                                "min": 10.0,
+                                "max": 30.000002
+                            }
+                        },
+                        7,
+                        "@"
+                    ]
+                }
+            ]
+        },
+        "sandstone": {
+            "type": "events",
+            "walk": [
+                "concrete.concrete_walk",
+                {
+                    "type": "basic",
+                    "name": "sand.sand_walk",
+                    "volume": 10.0
+                }
+            ],
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "concrete.concrete_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "concrete.concrete_run"
+                }
+            ],
+            "run": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "sand.sand_run",
+                    "volume": 20.0
+                }
+            ],
+            "wander": "concrete.concrete_wander"
+        },
+        "stoneutility": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "concrete.concrete_walk",
+                    "pitch": {
+                        "min": 110.0,
+                        "max": 120.00001
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "lino.lino_walk",
+                    "pitch": {
+                        "min": 75.0,
+                        "max": 85.0
+                    }
+                }
+            ],
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "concrete.concrete_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "concrete.concrete_run"
+                }
+            ],
+            "run": [
+                {
+                    "type": "basic",
+                    "name": "concrete.concrete_run",
+                    "pitch": {
+                        "min": 110.0,
+                        "max": 120.00001
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "lino.lino_run",
+                    "pitch": {
+                        "min": 75.0,
+                        "max": 85.0
+                    }
+                }
+            ],
+            "wander": [
+                "concrete.concrete_wander",
+                "marble.marble_wander"
+            ]
+        },
+        "slime": {
+            "type": "events",
+            "walk": "@minecraft:block.slime_block.step",
+            "land": "@minecraft:block.slime_block.break",
+            "wander": "@minecraft:block.slime_block.step"
+        },
+        "bedrock": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "stone.stone_walk",
+                "pitch": {
+                    "min": 55.0,
+                    "max": 60.000004
+                }
+            },
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "stone.stone_run"
+                }
+            ],
+            "run": {
+                "type": "basic",
+                "name": "stone.stone_run",
+                "pitch": {
+                    "min": 55.0,
+                    "max": 60.000004
+                }
+            },
+            "wander": "stone.stone_wander"
+        },
+        "rails": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "metalbar.metalbar_run",
+                "volume": 20.0
+            },
+            "land": {
+                "type": "basic",
+                "name": "metalbar.metalbar_run",
+                "volume": 20.0
+            },
+            "jump": {
+                "type": "basic",
+                "name": "metalbar.metalbar_run",
+                "volume": 20.0
+            }
+        },
+        "honey": {
+            "type": "events",
+            "walk": "@minecraft:block.honey_block.step",
+            "land": "@minecraft:block.honey_block.break",
+            "wander": "@minecraft:block.honey_block.step"
+        },
+        "grass": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "grass.grass_walk",
+                    "volume": {
+                        "min": 20.0,
+                        "max": 60.000004
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "brush.brush_through",
+                    "volume": 20.0
+                }
+            ],
+            "land": [
+                "grass.grass_run",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": {
+                        "type": "basic",
+                        "name": "grass.grass_run",
+                        "volume": {
+                            "min": 60.000004,
+                            "max": 70.0
+                        }
+                    }
+                }
+            ],
+            "run": [
+                {
+                    "type": "basic",
+                    "name": "grass.grass_run",
+                    "volume": {
+                        "min": 20.0,
+                        "max": 60.000004
+                    }
+                },
+                {
+                    "type": "basic",
+                    "name": "brush.brush_through",
+                    "volume": 20.0
+                }
+            ],
+            "wander": "grass.grass_wander"
+        },
+        "brickstone": {
+            "type": "events",
+            "walk": "concrete.concrete_walk",
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "concrete.concrete_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "concrete.concrete_run"
+                }
+            ],
+            "run": "concrete.concrete_run",
+            "jump": "concrete.concrete_wander",
+            "wander": "concrete.concrete_wander"
+        },
+        "boots": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "rug.rug_walk",
+                "volume": 7.0
+            }
+        },
+        "_SWIM_LAVA": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "@minecraft:entity.player.swim",
+                "volume": {
+                    "min": 10.0,
+                    "max": 100.0
+                },
+                "pitch": {
+                    "min": 9.0,
+                    "max": 11.0
+                }
+            },
+            "swim": {
+                "type": "basic",
+                "name": "@minecraft:entity.player.swim",
+                "volume": {
+                    "min": 10.0,
+                    "max": 100.0
+                },
+                "pitch": {
+                    "min": 9.0,
+                    "max": 11.0
+                }
+            }
+        },
+        "copper": {
+            "type": "events",
+            "walk": "@minecraft:block.copper.step",
+            "land": "@minecraft:block.copper.break",
+            "jump": [
+                "@minecraft:block.copper.step",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "lino.lino_run"
+                }
+            ],
+            "wander": [
+                "@minecraft:block.copper.step",
+                "marble.marble_wander"
+            ]
+        },
+        "squeakycopper": {
+            "type": "events",
+            "walk": [
+                "@minecraft:block.copper.step",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": {
+                        "type": "basic",
+                        "name": "waxedsurface.waxedsurface_wander",
+                        "volume": {
+                            "min": 20.0,
+                            "max": 50.0
+                        },
+                        "pitch": {
+                            "min": 95.0,
+                            "max": 50.0
+                        }
+                    }
+                }
+            ],
+            "land": "@minecraft:block.copper.break",
+            "jump": [
+                "@minecraft:block.copper.step",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "lino.lino_run"
+                }
+            ],
+            "wander": [
+                "@minecraft:block.copper.step",
+                {
+                    "type": "basic",
+                    "name": "waxedsurface.waxedsurface_wander",
+                    "volume": {
+                        "min": 20.0,
+                        "max": 50.0
+                    },
+                    "pitch": {
+                        "min": 95.0,
+                        "max": 50.0
+                    }
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": {
+                        "type": "basic",
+                        "name": "waxedsurface.waxedsurface_wander",
+                        "volume": {
+                            "min": 20.0,
+                            "max": 50.0
+                        },
+                        "pitch": {
+                            "min": 95.0,
+                            "max": 50.0
+                        }
+                    }
+                }
+            ]
+        },
+        "metalcompressed": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "metalbar.metalbar_walk",
+                "pitch": {
+                    "min": 80.0,
+                    "max": 85.0
+                }
+            },
+            "land": [
+                {
+                    "type": "basic",
+                    "name": "metalbar.metalbar_walk",
+                    "pitch": {
+                        "min": 80.0,
+                        "max": 85.0
+                    }
+                },
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": {
+                        "type": "basic",
+                        "name": "metalbar.metalbar_walk",
+                        "pitch": {
+                            "min": 80.0,
+                            "max": 85.0
+                        }
+                    }
+                }
+            ],
+            "wander": {
+                "type": "basic",
+                "name": "metalbar.metalbar_wander",
+                "pitch": {
+                    "min": 80.0,
+                    "max": 85.0
+                }
+            }
+        },
+        "organic": {
+            "type": "events",
+            "walk": [
+                "dirt.dirt_walk",
+                "mud.mud_walk"
+            ],
+            "land": [
+                "dirt.dirt_land",
+                "mud.mud_walk",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "mud.mud_wander"
+                }
+            ],
+            "run": [
+                "dirt.dirt_run",
+                "mud.mud_walk"
+            ],
+            "jump": [
+                "dirt.dirt_wander",
+                "mud.mud_wander"
+            ],
+            "wander": "dirt.dirt_wander"
+        },
+        "chain": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "chain.chain_wander",
+                "pitch": {
+                    "min": 1.0,
+                    "max": 2.0
+                }
+            },
+            "land": [
+                {
+                    "type": "basic",
+                    "name": "chain.chain_wander",
+                    "volume": 170.0,
+                    "pitch": {
+                        "min": 1.0,
+                        "max": 5.0
+                    }
+                },
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": {
+                        "type": "basic",
+                        "name": "chain.chain_wander",
+                        "pitch": {
+                            "min": 1.0,
+                            "max": 5.0
+                        }
+                    }
+                }
+            ],
+            "jump": {
+                "type": "basic",
+                "name": "chain.chain_wander",
+                "pitch": {
+                    "min": 1.0,
+                    "max": 50.0
+                }
+            },
+            "wander": [
+                "marble.marble_wander",
+                {
+                    "type": "probability",
+                    "entries": [
+                        4,
+                        {
+                            "type": "basic",
+                            "name": "chain.chain_wander",
+                            "volume": {
+                                "min": 10.0,
+                                "max": 50.0
+                            }
+                        },
+                        7,
+                        "@"
+                    ]
+                }
+            ]
+        },
+        "organic_solid": {
+            "type": "events",
+            "walk": [
+                "grass.grass_run",
+                "mud.mud_walk"
+            ],
+            "land": [
+                "grass.grass_run",
+                "mud.mud_walk",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "mud.mud_wander"
+                }
+            ],
+            "run": [
+                "grass.grass_run",
+                "mud.mud_walk"
+            ],
+            "jump": [
+                "grass.grass_run",
+                "mud.mud_wander"
+            ],
+            "wander": "dirt.dirt_wander"
+        },
+        "ore": {
+            "type": "events",
+            "walk": "stone.stone_walk",
+            "land": [
+                "stone.stone_run",
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "stone.stone_run"
+                }
+            ],
+            "run": "stone.stone_run",
+            "wander": "stone.stone_wander"
+        },
+        "chainmail": {
+            "type": "events",
+            "walk": {
+                "type": "chance",
+                "probability": 45.0,
+                "acoustic": {
+                    "type": "basic",
+                    "name": "chain.chain_wander",
+                    "volume": {
+                        "min": 1.0,
+                        "max": 4.0
+                    },
+                    "pitch": {
+                        "min": 0.25,
+                        "max": 0.5
+                    }
+                }
+            }
+        },
+        "quicksand": {
+            "type": "events",
+            "walk": "quicksand.quicksand_walk",
+            "land": [
+                "sand.sand_run",
+                {
+                    "type": "basic",
+                    "name": "quicksand.quicksand_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "quicksand.quicksand_walk"
+                }
+            ],
+            "wander": "dirt.dirt_wander"
+        },
+        "souls": {
+            "type": "events",
+            "walk": "@minecraft:block.soul_soil.place",
+            "land": "@minecraft:block.soul_soil.place",
+            "run": "@minecraft:block.soul_soil.place",
+            "wander": "@minecraft:block.soul_soil.step"
+        },
+        "bone": {
+            "type": "events",
+            "walk": [
+                "concrete.concrete_walk",
+                {
+                    "type": "basic",
+                    "name": "weakice.weakice_walk",
+                    "volume": {
+                        "min": 10.0,
+                        "max": 20.0
+                    },
+                    "pitch": 130.0
+                }
+            ],
+            "land": [
+                "concrete.concrete_walk",
+                {
+                    "type": "delayed",
+                    "delay": 30,
+                    "acoustic": "concrete.concrete_walk"
+                },
+                {
+                    "type": "basic",
+                    "name": "weakice.weakice_walk",
+                    "volume": {
+                        "min": 40.0,
+                        "max": 60.000004
+                    },
+                    "pitch": 130.0
+                }
+            ],
+            "wander": "dirt.dirt_wander"
+        },
+        "chimes": {
+            "type": "events",
+            "walk": "@minecraft:block.amethyst_block.step",
+            "land": [
+                "@minecraft:block.amethyst_block.break",
+                {
+                    "type": "delayed",
+                    "delay": 70,
+                    "acoustic": {
+                        "type": "basic",
+                        "name": "minecraft:block.amethyst_cluster.break",
+                        "volume": {
+                            "min": 20.0,
+                            "max": 50.0
+                        }
+                    }
+                }
+            ],
+            "jump": "@minecraft:block.amethyst_block.hit"
+        },
+        "stone": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "stone.stone_walk",
+                "pitch": {
+                    "min": 65.0,
+                    "max": 70.0
+                }
+            },
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "stone.stone_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "stone.stone_run"
+                }
+            ],
+            "run": {
+                "type": "basic",
+                "name": "stone.stone_run",
+                "pitch": {
+                    "min": 65.0,
+                    "max": 70.0
+                }
+            },
+            "wander": "stone.stone_wander"
+        },
+        "woodutility": {
+            "type": "events",
+            "walk": [
+                "bluntwood.bluntwood_walk",
+                {
+                    "type": "basic",
+                    "name": "lino.lino_walk",
+                    "pitch": {
+                        "min": 75.0,
+                        "max": 85.0
+                    }
+                }
+            ],
+            "land": [
+                "bluntwood.bluntwood_walk",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "bluntwood.bluntwood_walk"
+                }
+            ],
+            "run": [
+                "bluntwood.bluntwood_walk",
+                {
+                    "type": "basic",
+                    "name": "lino.lino_run",
+                    "pitch": {
+                        "min": 75.0,
+                        "max": 85.0
+                    }
+                }
+            ],
+            "wander": [
+                "bluntwood.bluntwood_wander",
+                "marble.marble_wander"
+            ]
+        },
+        "ladder": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "bluntwood.bluntwood_walk",
+                "volume": 50.0,
+                "pitch": 140.0
+            },
+            "land": [
+                {
+                    "type": "basic",
+                    "name": "bluntwood.bluntwood_walk",
+                    "pitch": {
+                        "min": 170.0,
+                        "max": 180.0
+                    }
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": {
+                        "type": "basic",
+                        "name": "bluntwood.bluntwood_walk",
+                        "pitch": {
+                            "min": 170.0,
+                            "max": 180.0
+                        }
+                    }
+                }
+            ],
+            "wander": "bluntwood.bluntwood_wander"
+        },
+        "brush_straw_transition": {
+            "type": "events",
+            "walk": [
+                {
+                    "type": "basic",
+                    "name": "leaves.leaves_through",
+                    "volume": 50.0
+                },
+                {
+                    "type": "basic",
+                    "name": "brush.brush_through",
+                    "volume": 30.000002
+                }
+            ],
+            "land": [
+                {
+                    "type": "basic",
+                    "name": "leaves.leaves_through",
+                    "volume": 50.0
+                },
+                {
+                    "type": "basic",
+                    "name": "brush.brush_through",
+                    "volume": 30.000002
+                }
+            ],
+            "jump": [
+                {
+                    "type": "basic",
+                    "name": "leaves.leaves_through",
+                    "volume": 50.0
+                },
+                {
+                    "type": "basic",
+                    "name": "brush.brush_through",
+                    "volume": 30.000002
+                }
+            ]
+        },
+        "stonemachine": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "concrete.concrete_walk",
+                "pitch": {
+                    "min": 110.0,
+                    "max": 120.00001
+                }
+            },
+            "land": [
+                "concrete.concrete_run",
+                {
+                    "type": "basic",
+                    "name": "concrete.concrete_walk",
+                    "volume": 50.0
+                },
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "concrete.concrete_run"
+                }
+            ],
+            "run": {
+                "type": "basic",
+                "name": "concrete.concrete_run",
+                "pitch": {
+                    "min": 110.0,
+                    "max": 120.00001
+                }
+            },
+            "wander": "concrete.concrete_wander"
+        },
+        "metalboots": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "metalbar.metalbar_wander",
+                "volume": {
+                    "min": 13.0,
+                    "max": 16.0
+                },
+                "pitch": {
+                    "min": 1.25,
+                    "max": 1.5
+                }
+            }
+        },
+        "_SWIM_WATER": {
+            "type": "events",
+            "walk": {
+                "type": "basic",
+                "name": "@minecraft:entity.player.swim",
+                "volume": {
+                    "min": 10.0,
+                    "max": 100.0
+                },
+                "pitch": {
+                    "min": 90.0,
+                    "max": 110.0
+                }
+            },
+            "swim": {
+                "type": "basic",
+                "name": "@minecraft:entity.player.swim",
+                "volume": {
+                    "min": 10.0,
+                    "max": 100.0
+                },
+                "pitch": {
+                    "min": 90.0,
+                    "max": 110.0
+                }
+            }
+        },
+        "scaffold": {
+            "type": "events",
+            "walk": "@minecraft:block.scaffolding.step",
+            "land": [
+                "@minecraft:block.scaffolding.step",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "squeakywood.bluntwood_walk"
+                }
+            ],
+            "wander": [
+                "@minecraft:block.scaffolding.step",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "squeakywood.bluntwood_wander"
+                }
+            ]
+        },
+        "squeakywood": {
+            "type": "events",
+            "walk": "squeakywood.squeakywood_walk",
+            "land": [
+                "squeakywood.squeakywood_walk",
+                {
+                    "type": "delayed",
+                    "delay": 50,
+                    "acoustic": "wood.wood_walk"
+                }
+            ],
+            "wander": "squeakywood.squeakywood_wander"
+        },
+        "splash": {
+            "type": "events",
+            "walk": {
+                "type": "chance",
+                "probability": 5.0,
+                "acoustic": [
+                    "water.water_through",
+                    "water_stereofix.water_through"
+                ]
+            },
+            "land": {
+                "type": "chance",
+                "probability": 95.0,
+                "acoustic": [
+                    "water.water_through",
+                    "water_stereofix.water_through"
+                ]
+            },
+            "jump": {
+                "type": "chance",
+                "probability": 45.0,
+                "acoustic": [
+                    "water.water_through",
+                    "water_stereofix.water_through"
+                ]
+            }
+        }
+    }
+}

@@ -12,10 +12,14 @@
  * - Used as a high-cost component for citizen recruitment to enforce Sovereign Penalty.
  *
  * @since 01/06/2026
+ * @updated 07/06/2026
  */
+// ---------- MOD NAME OVERRIDE
+Platform.mods.kubejs.name = 'Aetas Ferrea Mod';
 
+// ---------- ITEM REGISTRY
 StartupEvents.registry('item', event => {
-  event.create('contract_of_the_dead')
+  event.create('kubejs:contract_of_the_dead')
     .displayName('Contract of the Dead')
     .unstackable()
     .tooltip('§7A heavy scroll bound in blood. Required to restore the sovereign ranks of a fallen colony.§r')

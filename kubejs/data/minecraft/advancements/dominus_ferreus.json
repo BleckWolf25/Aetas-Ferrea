@@ -1,0 +1,31 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:iron_chestplate"
+    },
+    "title": {
+      "text": "Iron Age"
+    },
+    "description": {
+      "text": "Equip a full set of Iron Plate. Master of your domain."
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:iron_age",
+  "criteria": {
+    "full_iron": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          { "items": ["minecraft:iron_helmet"] },
+          { "items": ["minecraft:iron_chestplate"] },
+          { "items": ["minecraft:iron_leggings"] },
+          { "items": ["minecraft:iron_boots"] }
+        ]
+      }
+    }
+  }
+}

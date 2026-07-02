@@ -1,0 +1,220 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "siege"
+	group: "4EE06986C43372CA"
+	hide_quest_details_until_startable: true
+	icon: "siegemachines:siege_workbench"
+	id: "4EE06986C43372CB"
+	images: [{
+		height: 1.0d
+		image: "ftbquests:textures/gui/arrow_expanded.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: 0.0d
+		y: -2.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"To defend what is yours, you must build what they cannot tear down. The Siege Workbench is the foundation of all advanced defense and siegecraft."
+				""
+				"Assemble this bench to begin crafting the engines of war. In this world, passive walls are just a delay; active defense is survival."
+			]
+			id: "4EE0000000000001"
+			rewards: [{
+				auto: "enabled"
+				id: "4EE0000000000009"
+				type: "xp"
+				xp: 200
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "The Bench of War"
+			tasks: [{
+				id: "4EE0000000000010"
+				item: "siegemachines:siege_workbench"
+				type: "item"
+			}]
+			title: "The Siege Workbench"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EE0000000000001"]
+			description: [
+				"Flying beasts and large predators will laugh at your arrows. The Ballista is your answer."
+				""
+				"Firing massive bolts with bone-shattering force, this machine turns your ramparts into a deadly zone. Keep the sky clear."
+			]
+			id: "4EE0000000000002"
+			rewards: [{
+				auto: "enabled"
+				id: "4EE0000000000011"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "Piercing the Skies"
+			tasks: [{
+				id: "4EE0000000000012"
+				item: "siegemachines:ballista"
+				type: "item"
+			}]
+			title: "The Ballista"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4EE0000000000001"]
+			description: [
+				"When the pack clusters at your gates, drop stone and fire from above."
+				""
+				"The Mortar is a high-trajectory engine designed to lob explosive payloads over your walls, crushing clusters of enemies in tight chokepoints."
+			]
+			id: "4EE0000000000003"
+			rewards: [{
+				auto: "enabled"
+				id: "4EE0000000000013"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "Rain of Stone"
+			tasks: [{
+				id: "4EE0000000000014"
+				item: "siegemachines:mortar"
+				type: "item"
+			}]
+			title: "Heavy Mortar"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4EE0000000000001"]
+			description: [
+				"Tension and leverage combined to hurl massive rocks. The Catapult is the classic engine of destruction."
+				""
+				"Use it to clear paths, break incoming siege towers, and show the wild that your keep has teeth."
+			]
+			id: "4EE0000000000004"
+			rewards: [{
+				auto: "enabled"
+				id: "4EE0000000000015"
+				type: "xp"
+				xp: 300
+			}]
+			subtitle: "Tension and Payload"
+			tasks: [{
+				id: "4EE0000000000016"
+				item: "siegemachines:catapult"
+				type: "item"
+			}]
+			title: "The Catapult"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EE0000000000001"]
+			description: [
+				"The king of all siege weapons. Using a massive counterweight, the Trebuchet can hurl giant stones over immense distances."
+				""
+				"It is slow, heavy, and absolute. Nothing survives a direct hit from its payload."
+			]
+			id: "4EE0000000000005"
+			rewards: [{
+				auto: "enabled"
+				id: "4EE0000000000017"
+				type: "xp"
+				xp: 500
+			}]
+			shape: "hexagon"
+			subtitle: "King of Siege"
+			tasks: [{
+				id: "4EE0000000000018"
+				item: "siegemachines:trebuchet"
+				type: "item"
+			}]
+			title: "The Trebuchet"
+			x: -2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4EE0000000000001"]
+			description: [
+				"If you must breach the gates of a rogue fort or break through a reinforced barricade, you need weight."
+				""
+				"The Battering Ram is built purely to splinter timber and crush stone gates. Swing it with force."
+			]
+			id: "4EE0000000000006"
+			rewards: [{
+				auto: "enabled"
+				id: "4EE0000000000019"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Splinter the Gates"
+			tasks: [{
+				id: "4EE0000000000020"
+				item: "siegemachines:battering_ram"
+				type: "item"
+			}]
+			title: "The Battering Ram"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4EE0000000000001"]
+			description: ["Walls are meant to be scaled. Build Siege Ladders to mount quick, aggressive assaults or escape sticky situations on vertical cliffs."]
+			id: "4EE0000000000007"
+			rewards: [{
+				auto: "enabled"
+				id: "4EE0000000000021"
+				type: "xp"
+				xp: 150
+			}]
+			subtitle: "Breach the Ramparts"
+			tasks: [{
+				id: "4EE0000000000022"
+				item: "siegemachines:siege_ladder"
+				type: "item"
+			}]
+			title: "Breaching Ladders"
+			x: -2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4EE0000000000001"]
+			description: [
+				"Engines of war are useless without stones and iron to throw."
+				""
+				"Erect a munitions factory, craft stone missiles and giant arrows, and keep your stockpile full. A dry catapult is just a target."
+			]
+			id: "4EE0000000000008"
+			rewards: [{
+				auto: "enabled"
+				id: "4EE0000000000023"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Keep the Stockpile Full"
+			tasks: [
+				{
+					id: "4EE0000000000024"
+					item: "siegemachines:giant_arrow"
+					type: "item"
+				}
+				{
+					id: "4EE0000000000025"
+					item: "siegemachines:cannonball"
+					type: "item"
+				}
+			]
+			title: "Ammunition Factory"
+			x: -2.0d
+			y: 2.0d
+		}
+	]
+	title: "Siege Warfare"
+}

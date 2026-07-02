@@ -1,0 +1,450 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "civalization_tools"
+	group: "1A2B3C4D5E6F7085"
+	hide_quest_details_until_startable: true
+	icon: "structurize:sceptertag"
+	id: "1C88F989520DB1E1"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: [
+				"4440000000000001"
+				"3330000000000001"
+			]
+			description: [
+				"The scepter is the architect's wand, the tool that transforms vision into reality."
+				""
+				"With the golden scepter, you can place and remove blocks with precision. The shape tool allows you to define complex structures, and the tag scepter marks areas for your builders."
+			]
+			icon: {
+				Count: 1
+				id: "structurize:sceptergold"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1C80000000000001"
+			rewards: [{
+				auto: "enabled"
+				id: "1C80000000000002"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Architect's Wand"
+			tasks: [
+				{
+					id: "1C80000000000003"
+					item: {
+						Count: 1
+						id: "structurize:sceptergold"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000004"
+					item: {
+						Count: 1
+						id: "structurize:shapetool"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000005"
+					item: {
+						Count: 1
+						id: "structurize:sceptertag"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Structurize Tools"
+			x: -3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4440000000000001"
+				"3330000000000001"
+			]
+			description: [
+				"Steel is stronger than gold, and the steel scepter reflects that durability."
+				""
+				"This advanced tool allows for more complex manipulations of your colony's structures, including block substitution and precise measurements."
+			]
+			icon: {
+				Count: 1
+				id: "structurize:sceptersteel"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1C80000000000010"
+			rewards: [{
+				auto: "enabled"
+				id: "1C80000000000011"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "Advanced Manipulation"
+			tasks: [
+				{
+					id: "1C80000000000012"
+					item: {
+						Count: 1
+						id: "structurize:sceptersteel"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000013"
+					item: {
+						Count: 1
+						id: "structurize:caliper"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000014"
+					item: {
+						Count: 1
+						id: "structurize:blocksubstitution"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000015"
+					item: {
+						Count: 1
+						id: "structurize:blocksolidsubstitution"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000016"
+					item: {
+						Count: 1
+						id: "structurize:blockfluidsubstitution"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Steel Scepter"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4440000000000001"
+				"3330000000000001"
+			]
+			description: [
+				"Direct your workers with authority. The lumberjack, permission, guard, and beekeeper scepters give you direct control over specific aspects of your colony."
+				""
+				"Command your citizens to fell trees, manage access, rally guards, or tend to the bees."
+			]
+			icon: {
+				Count: 1
+				id: "minecolonies:scepterlumberjack"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1C80000000000020"
+			rewards: [{
+				auto: "enabled"
+				id: "1C80000000000021"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Command Staff"
+			tasks: [
+				{
+					id: "1C80000000000022"
+					item: {
+						Count: 1
+						id: "minecolonies:scepterlumberjack"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000023"
+					item: {
+						Count: 1
+						id: "minecolonies:scepterpermission"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000024"
+					item: {
+						Count: 1
+						id: "minecolonies:scepterguard"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000025"
+					item: {
+						Count: 1
+						id: "minecolonies:scepterbeekeeper"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Colony Scepters"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4440000000000001"
+				"3330000000000001"
+				"1C80000000000001"
+				"1C80000000000010"
+			]
+			description: [
+				"The assistant hammers are the crafting tools of the colony. With iron, gold, and diamond variants, they enable the creation of specialized items."
+				""
+				"Craft the full set to unlock all crafting possibilities for your colony."
+			]
+			icon: {
+				Count: 1
+				id: "minecolonies:assistanthammer_diamond"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1C80000000000030"
+			rewards: [{
+				auto: "enabled"
+				id: "1C80000000000031"
+				type: "xp"
+				xp: 300
+			}]
+			subtitle: "Crafting Mastery"
+			tasks: [
+				{
+					id: "1C80000000000032"
+					item: {
+						Count: 1
+						id: "minecolonies:assistanthammer_iron"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000033"
+					item: {
+						Count: 1
+						id: "minecolonies:assistanthammer_gold"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000034"
+					item: {
+						Count: 1
+						id: "minecolonies:assistanthammer_diamond"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Assistant Hammers"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4440000000000001"
+				"3330000000000001"
+				"1C80000000000030"
+				"1C80000000000050"
+			]
+			description: [
+				"A colony without leadership is chaos. The rally banner, clipboard, and resource scroll are the tools of administration."
+				""
+				"Manage your guards, track your resources, and organize your colony's operations."
+			]
+			icon: {
+				Count: 1
+				id: "minecolonies:banner_rally_guards"
+				tag: {
+					Damage: 0
+					guardtowerpositions: [ ]
+					isActive: 0b
+				}
+			}
+			id: "1C80000000000040"
+			rewards: [{
+				auto: "enabled"
+				id: "1C80000000000041"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Leadership Tools"
+			tasks: [
+				{
+					id: "1C80000000000042"
+					item: {
+						Count: 1
+						id: "minecolonies:banner_rally_guards"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000043"
+					item: {
+						Count: 1
+						id: "minecolonies:clipboard"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000044"
+					item: {
+						Count: 1
+						id: "minecolonies:resourcescroll"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Administration"
+			x: 0.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"4440000000000001"
+				"3330000000000001"
+				"1C80000000000020"
+				"1C80000000000010"
+			]
+			description: [
+				"The colony banner is the symbol of your domain. The scan analyzer reveals hidden information, the colony map shows your territory, and the quest log tracks your progress."
+				""
+				"These tools provide visibility and control over your expanding empire."
+			]
+			icon: {
+				Count: 1
+				id: "minecolonies:colony_banner"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1C80000000000050"
+			rewards: [{
+				auto: "enabled"
+				id: "1C80000000000051"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Visibility and Control"
+			tasks: [
+				{
+					id: "1C80000000000052"
+					item: {
+						Count: 1
+						id: "minecolonies:colony_banner"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000053"
+					item: {
+						Count: 1
+						id: "minecolonies:scan_analyzer"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000054"
+					item: {
+						Count: 1
+						id: "minecolonies:colonymap"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1C80000000000055"
+					item: {
+						Count: 1
+						id: "minecolonies:questlog"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Colony Essentials"
+			x: 3.0d
+			y: -2.0d
+		}
+	]
+	title: "Civalization Tools"
+}

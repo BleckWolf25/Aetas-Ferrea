@@ -1,0 +1,1100 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "fantasy_armor"
+	group: "4EE06986C43372CA"
+	hide_quest_details_until_startable: true
+	icon: {
+		Count: 1
+		id: "fantasy_armor:dragonslayer_chestplate"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "666AD12667155E3C"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Forged in the fires of the moon crystal and tempered in obsidian, the Dragonslayer armor is the pinnacle of defensive craftsmanship."
+				""
+				"Only those who have mastered the diamond arts may hope to wield this legendary protection. The dragons of old feared this steel."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:dragonslayer_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000010"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000011"
+				type: "xp"
+				xp: 300
+			}]
+			subtitle: "Bane of the Wyrm"
+			tasks: [
+				{
+					id: "6660000000000012"
+					item: {
+						Count: 1
+						id: "fantasy_armor:dragonslayer_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000013"
+					item: {
+						Count: 1
+						id: "fantasy_armor:dragonslayer_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000014"
+					item: {
+						Count: 1
+						id: "fantasy_armor:dragonslayer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000015"
+					item: {
+						Count: 1
+						id: "fantasy_armor:dragonslayer_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Dragonslayer Armor"
+			x: -3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"The armor of a true hero, forged from iron and tempered by countless battles."
+				""
+				"Simple, reliable, and unyielding. This is the protection of those who stand between the innocent and the darkness."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:hero_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000020"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000021"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "The Protector"
+			tasks: [
+				{
+					id: "6660000000000022"
+					item: {
+						Count: 1
+						id: "fantasy_armor:hero_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000023"
+					item: {
+						Count: 1
+						id: "fantasy_armor:hero_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000024"
+					item: {
+						Count: 1
+						id: "fantasy_armor:hero_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000025"
+					item: {
+						Count: 1
+						id: "fantasy_armor:hero_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Hero Armor"
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Gilded horns crown this iron armor, a symbol of both nobility and ferocity."
+				""
+				"Worn by the lords of the hunt, this protection commands respect on the battlefield and in the court."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:golden_horns_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000030"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000031"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Noble Beast"
+			tasks: [
+				{
+					id: "6660000000000032"
+					item: {
+						Count: 1
+						id: "fantasy_armor:golden_horns_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000033"
+					item: {
+						Count: 1
+						id: "fantasy_armor:golden_horns_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000034"
+					item: {
+						Count: 1
+						id: "fantasy_armor:golden_horns_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000035"
+					item: {
+						Count: 1
+						id: "fantasy_armor:golden_horns_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Golden Horns Armor"
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"A living chess piece, armored in the colors of strategy and war."
+				""
+				"The knight moves in L-shapes, unpredictable and deadly. This armor reflects that cunning on the battlefield."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:chess_board_knight_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000040"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000041"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "The Unpredictable"
+			tasks: [
+				{
+					id: "6660000000000042"
+					item: {
+						Count: 1
+						id: "fantasy_armor:chess_board_knight_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000043"
+					item: {
+						Count: 1
+						id: "fantasy_armor:chess_board_knight_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000044"
+					item: {
+						Count: 1
+						id: "fantasy_armor:chess_board_knight_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000045"
+					item: {
+						Count: 1
+						id: "fantasy_armor:chess_board_knight_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Chess Board Knight Armor"
+			x: 3.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Wings of sunset hue, forged from iron and lapis lazuli."
+				""
+				"This armor captures the fleeting beauty of dusk while offering the unyielding protection of steel."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:sunset_wings_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000050"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000051"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Dusk's Embrace"
+			tasks: [
+				{
+					id: "6660000000000052"
+					item: {
+						Count: 1
+						id: "fantasy_armor:sunset_wings_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000053"
+					item: {
+						Count: 1
+						id: "fantasy_armor:sunset_wings_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000054"
+					item: {
+						Count: 1
+						id: "fantasy_armor:sunset_wings_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000055"
+					item: {
+						Count: 1
+						id: "fantasy_armor:sunset_wings_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Sunset Wings Armor"
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Armor of the forgotten, reinforced with bone and bound in chain."
+				""
+				"This ancient protection carries the weight of history. Those who wear it walk in the footsteps of the fallen."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:forgotten_trace_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000060"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000061"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Echoes of the Past"
+			tasks: [
+				{
+					id: "6660000000000062"
+					item: {
+						Count: 1
+						id: "fantasy_armor:forgotten_trace_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000063"
+					item: {
+						Count: 1
+						id: "fantasy_armor:forgotten_trace_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000064"
+					item: {
+						Count: 1
+						id: "fantasy_armor:forgotten_trace_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000065"
+					item: {
+						Count: 1
+						id: "fantasy_armor:forgotten_trace_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Forgotten Trace Armor"
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Pure white wool sheared and woven into iron, the armor of the redeemer."
+				""
+				"Those who wear this protection seek to cleanse the world of its corruption, one blade at a time."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:redeemer_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000070"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000071"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "The Cleanser"
+			tasks: [
+				{
+					id: "6660000000000072"
+					item: {
+						Count: 1
+						id: "fantasy_armor:redeemer_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000073"
+					item: {
+						Count: 1
+						id: "fantasy_armor:redeemer_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000074"
+					item: {
+						Count: 1
+						id: "fantasy_armor:redeemer_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000075"
+					item: {
+						Count: 1
+						id: "fantasy_armor:redeemer_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Redeemer Armor"
+			x: -1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Twinned in gold and iron, this armor represents the duality of war."
+				""
+				"Forged on the anvil with precision, it balances the weight of gold with the strength of steel."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:twinned_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000080"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000081"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Dual Nature"
+			tasks: [
+				{
+					id: "6660000000000082"
+					item: {
+						Count: 1
+						id: "fantasy_armor:twinned_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000083"
+					item: {
+						Count: 1
+						id: "fantasy_armor:twinned_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000084"
+					item: {
+						Count: 1
+						id: "fantasy_armor:twinned_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000085"
+					item: {
+						Count: 1
+						id: "fantasy_armor:twinned_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Twinned Armor"
+			x: 1.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Gilded in purple and gold, the armor of the royal hunt."
+				""
+				"This protection is worn by those who chase the most dangerous prey, combining nobility with predatory skill."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:gilded_hunt_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000090"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000091"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Royal Pursuit"
+			tasks: [
+				{
+					id: "6660000000000092"
+					item: {
+						Count: 1
+						id: "fantasy_armor:gilded_hunt_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000093"
+					item: {
+						Count: 1
+						id: "fantasy_armor:gilded_hunt_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000094"
+					item: {
+						Count: 1
+						id: "fantasy_armor:gilded_hunt_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000095"
+					item: {
+						Count: 1
+						id: "fantasy_armor:gilded_hunt_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Gilded Hunt Armor"
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Ink-stained leather, the armor of the executioner."
+				""
+				"Lady Maria's protection is swift and merciless, designed for those who deliver final judgment."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:lady_maria_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000100"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000101"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "The Executioner"
+			tasks: [
+				{
+					id: "6660000000000102"
+					item: {
+						Count: 1
+						id: "fantasy_armor:lady_maria_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000103"
+					item: {
+						Count: 1
+						id: "fantasy_armor:lady_maria_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000104"
+					item: {
+						Count: 1
+						id: "fantasy_armor:lady_maria_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000105"
+					item: {
+						Count: 1
+						id: "fantasy_armor:lady_maria_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Lady Maria Armor"
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Copper-reinforced golden armor, the protection of the crucible knights."
+				""
+				"Forged in the hottest fires, this armor withstands both flame and blade with equal resilience."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:crucible_knight_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000110"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000111"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "Flame-Tempered"
+			tasks: [
+				{
+					id: "6660000000000112"
+					item: {
+						Count: 1
+						id: "fantasy_armor:crucible_knight_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000113"
+					item: {
+						Count: 1
+						id: "fantasy_armor:crucible_knight_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000114"
+					item: {
+						Count: 1
+						id: "fantasy_armor:crucible_knight_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000115"
+					item: {
+						Count: 1
+						id: "fantasy_armor:crucible_knight_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Crucible Knight Armor"
+			x: -3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Gold-dusted leather, the armor of the goddess of rot."
+				""
+				"Malenia's protection is beautiful and deadly, a reflection of her curse and her power."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:malenia_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000120"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000121"
+				type: "xp"
+				xp: 250
+			}]
+			subtitle: "Goddess of Rot"
+			tasks: [
+				{
+					id: "6660000000000122"
+					item: {
+						Count: 1
+						id: "fantasy_armor:malenia_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000123"
+					item: {
+						Count: 1
+						id: "fantasy_armor:malenia_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000124"
+					item: {
+						Count: 1
+						id: "fantasy_armor:malenia_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000125"
+					item: {
+						Count: 1
+						id: "fantasy_armor:malenia_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Malenia Armor"
+			x: -1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Coal-blackened iron, the armor of the ancient knights."
+				""
+				"Old Knight protection is weathered and worn, but its strength has only grown with age and battle."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:old_knight_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000130"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000131"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Weathered Strength"
+			tasks: [
+				{
+					id: "6660000000000132"
+					item: {
+						Count: 1
+						id: "fantasy_armor:old_knight_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000133"
+					item: {
+						Count: 1
+						id: "fantasy_armor:old_knight_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000134"
+					item: {
+						Count: 1
+						id: "fantasy_armor:old_knight_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000135"
+					item: {
+						Count: 1
+						id: "fantasy_armor:old_knight_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Old Knight Armor"
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Gold-flecked chainmail, the armor of the fallen arena champions."
+				""
+				"Dead Gladiator protection is designed for spectacle and survival, a testament to those who fought for the crowd's favor."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:dead_gladiator_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000140"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000141"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Arena's Fallen"
+			tasks: [
+				{
+					id: "6660000000000142"
+					item: {
+						Count: 1
+						id: "fantasy_armor:dead_gladiator_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000143"
+					item: {
+						Count: 1
+						id: "fantasy_armor:dead_gladiator_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000144"
+					item: {
+						Count: 1
+						id: "fantasy_armor:dead_gladiator_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000145"
+					item: {
+						Count: 1
+						id: "fantasy_armor:dead_gladiator_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Dead Gladiator Armor"
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3330000000000013"]
+			description: [
+				"Lapis-stained leather, the armor of those who worship the wind."
+				""
+				"Wind Worshipper protection is light and flowing, designed for those who move with the breeze and strike like a gale."
+			]
+			icon: {
+				Count: 1
+				id: "fantasy_armor:wind_worshipper_chestplate"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "6660000000000150"
+			rewards: [{
+				auto: "enabled"
+				id: "6660000000000151"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "Gale's Embrace"
+			tasks: [
+				{
+					id: "6660000000000152"
+					item: {
+						Count: 1
+						id: "fantasy_armor:wind_worshipper_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000153"
+					item: {
+						Count: 1
+						id: "fantasy_armor:wind_worshipper_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000154"
+					item: {
+						Count: 1
+						id: "fantasy_armor:wind_worshipper_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "6660000000000155"
+					item: {
+						Count: 1
+						id: "fantasy_armor:wind_worshipper_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Wind Worshipper Armor"
+			x: 5.0d
+			y: -6.0d
+		}
+	]
+	title: "Lamina armatura"
+}

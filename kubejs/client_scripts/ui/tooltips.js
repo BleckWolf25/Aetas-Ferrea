@@ -1,7 +1,7 @@
 /*
  * @file tooltips.js
  *
- * @version 1.4.0
+ * @version 1.0.0
  * @author Bleckwolf25
  * @license MIT
  *
@@ -9,14 +9,12 @@
  *
  * @description BEHAVIOR:
  * - Centralizes all custom tooltip logic into a single event listener to minimize overhead.
- * - Attributes (Attack Damage, Attack Speed, Range, etc) are ALWAYS visible as TOTAL values.
  * - Custom Lore & Innate Traits are HIDDEN by default, revealed only when [Shift] is held.
  * - Tags (#namespace:id) are HIDDEN by default, revealed only when [Alt] is held.
  * - Appends static mechanic warnings (Serrated, Brittle) directly to gear tags.
- * - Evaluates Real-Time Dynamic Renderers (e.g., Golden Dulling) client-side.
  *
  * @since 20/05/2026
- * @updated 31/05/2026
+ * @updated 07/06/2026
  */
 // ---------- CACHED UI COMPONENTS
 const SHIFT_HINT = Text.of("§7▶ Hold §e[Shift]§7 for Lore & Traits");
@@ -24,59 +22,7 @@ const ALT_HINT = Text.of("§7▶ Hold §6[Alt]§7 for Tags").italic();
 
 // ---------- MAIN EVENT LISTENER
 ItemEvents.tooltip((event) => {
-  /**
-   * Safely calculates the total attribute value for an item in the MAINHAND slot.
-   * Resolves the TypeError: getAttributeValue is not a function.
-   */
-  const getAttributeValue = (item, attrId) => {
-    let total = 0;
-    // Vanilla base values for a player
-    if (attrId === 'minecraft:generic.attack_damage') total = 1.0;
-    if (attrId === 'minecraft:generic.attack_speed') total = 4.0;
-    if (attrId === 'minecraft:generic.movement_speed') total = 0.1;
-
-    const $EquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot');
-    // In KubeJS 6, we can access registries via 'global' or 'Platform' in some versions, 
-    // but the most reliable way for tooltips is to check the item's own attribute map.
-    
-    const modifiersMap = item.getAttributeModifiers($EquipmentSlot.MAINHAND);
-    
-    // We need to iterate over the multimap to find modifiers for our attribute
-    const entries = modifiersMap.entries();
-    entries.forEach(entry => {
-        let attr = entry.getKey();
-        let mod = entry.getValue();
-        
-        // Match attribute ID
-        if (attr.getDescriptionId() === attrId || attr.toString().contains(attrId)) {
-            if (mod.operation.name() === 'ADDITION') total += mod.amount;
-        }
-    });
-
-    let baseTotal = total;
-    entries.forEach(entry => {
-        let attr = entry.getKey();
-        let mod = entry.getValue();
-        if (attr.getDescriptionId() === attrId || attr.toString().contains(attrId)) {
-            if (mod.operation.name() === 'MULTIPLY_BASE') total += baseTotal * mod.amount;
-        }
-    });
-
-    entries.forEach(entry => {
-        let attr = entry.getKey();
-        let mod = entry.getValue();
-        if (attr.getDescriptionId() === attrId || attr.toString().contains(attrId)) {
-            if (mod.operation.name() === 'MULTIPLY_TOTAL') total *= (1.0 + mod.amount);
-        }
-    });
-
-    return total;
-  };
-
-  // ==========================================
-  // 1. DYNAMIC LORE & TRAIT SYSTEM
-  // ==========================================
-
+  // ---------- DYNAMIC LORE & TRAIT SYSTEM
   /**
    * Registers a shift-gated tooltip for specific items.
    * @param {string|string[]} ids - The item ID(s) to target.
@@ -327,11 +273,8 @@ ItemEvents.tooltip((event) => {
     ]
   );
 
-  // ==========================================
-  // 2. STATIC TAG WARNINGS
-  // ==========================================
+  // ---------- STATIC TAG WARNINGS
   // Tags MUST be prefixed with '#' to resolve properly via the KubeJS event bus.
-
   event.add('#aetasferrea:golden_tools', [
     Text.gold('Dulling:').italic(),
     Text.gray(' Damage decreases as durability drops.').italic()
@@ -344,121 +287,13 @@ ItemEvents.tooltip((event) => {
     Text.gray(' Takes double durability damage when striking armor.').italic()
   ]);
 
-  // ==========================================
-  // 3. DYNAMIC UI RENDERERS
-  // ==========================================
-  // Real-Time Gold Dulling Tracker.
-  // Calculates exact damage penalty based on current durability every frame.
-
-  const VALID_TOOL_SUFFIXES = [
-    'sword', 'knife', 'dagger', 'longsword', 'katana', 'saber',
-    'rapier', 'greatsword', 'club', 'mace', 'hammer', 'warhammer',
-    'battleaxe', 'flanged_mace', 'glaive', 'halberd', 'pike', 'lance',
-    'spear', 'staff', 'caestus', 'quarterstaff', 'scythe', 'pickaxe',
-    'axe', 'shovel', 'hoe'
-  ];
-
-  event.addAdvanced(/.*/, (item, advanced, text) => {
-    // Is it a damageable gold item?
-    if (item.isEmpty() || !item.id.includes("gold") || item.maxDamage <= 0) return;
-
-    // Is it a recognized weapon/tool?
-    const isTool = VALID_TOOL_SUFFIXES.some(suffix => item.id.includes(suffix));
-    if (!isTool) return;
-
-    const maxDurability = item.maxDamage;
-    const currentDamage = item.damageValue;
-
-    // Mathematical degradation mirroring server-side combat logic
-    let durabilityPercent = Math.max(0.0, 1.0 - (currentDamage / maxDurability));
-    let damageMultiplier = 0.1 + (durabilityPercent * 0.9);
-
-    if (damageMultiplier < 1.0) {
-        text.add(Text.gold(`◆ Dulling Penalty: -${((1.0 - damageMultiplier) * 100).toFixed(1)}% Damage`).italic());
-    }
-  });
-
-  // ==========================================
-  // 4. ATTRIBUTE TOOLTIP CLEANUP & UNIFICATION
-  // ==========================================
-  // Removes redundant modifiers and displays unified, calculated totals in vanilla style.
-
-  event.addAdvanced(/.*/, (item, advanced, text) => {
-    if (item.isEmpty()) return;
-
-    // Retrieve calculated totals from the item stack (This includes all base + flat + mult modifiers)
-    const attackDamage = getAttributeValue(item, 'minecraft:generic.attack_damage');
-    const attackSpeed = getAttributeValue(item, 'minecraft:generic.attack_speed');
-    const attackRangeAdd = getAttributeValue(item, 'reach-entity-attributes:attack_range');
-    const attackKnockback = getAttributeValue(item, 'minecraft:generic.attack_knockback');
-    const movementSpeedAdd = getAttributeValue(item, 'minecraft:generic.movement_speed');
-
-    // Skip items that have no significant combat attributes (e.g., blocks, seeds)
-    if (attackDamage <= 1.0 && attackSpeed >= 4.0 && attackRangeAdd === 0 && movementSpeedAdd === 0.1) return;
-
-    // 1. Identify and purge all existing attribute/modifier lines
-    // Aggressive pattern to catch modded relative values (+10% etc)
-    const ATTRIBUTE_KEYWORDS = [
-      "Attack Damage", "Attack Speed", "Attack Range", 
-      "Knockback", "Main Hand", "Off Hand", "Vanilla",
-      "Reach", "speed", "Damage", "Speed", "Movement Speed"
-    ];
-
-    for (let i = 0; i < text.size(); i++) {
-      let line = text.get(i).getString();
-      
-      // Keep Lore, Shift hints, and Dulling trackers
-      if (line.includes("Hold [Shift]") || line.includes("Innate Trait") || line.includes("Dulling Penalty") || line.includes("Hold [Alt]")) continue;
-
-      // Match lines with keywords and specific modifier characters (+, -, %) or digits
-      const isAttributeLine = ATTRIBUTE_KEYWORDS.some(k => line.includes(k)) && 
-                              (/[\d]/.test(line) || line.includes("+") || line.includes("-") || line.includes("%"));
-
-      if (isAttributeLine) {
-        text.remove(i);
-        i--;
-      }
-    }
-
-    // 2. Append the Unified Vanilla-Style Tooltip
-    text.add(Text.gray("When in Main Hand:"));
-    
-    // Damage
-    text.add(Text.darkGreen(` ${attackDamage.toFixed(1).replace('.0', '')} Attack Damage`));
-    
-    // Speed
-    text.add(Text.darkGreen(` ${attackSpeed.toFixed(2).replace('.00', '')} Attack Speed`));
-
-    // Range (Base reach is 3.0)
-    if (attackRangeAdd !== 0) {
-      text.add(Text.darkGreen(` ${(3.0 + attackRangeAdd).toFixed(1).replace('.0', '')} Attack Range`));
-    }
-
-    // Movement Speed (Shown as % because that's the only one that makes sense for move speed)
-    if (movementSpeedAdd !== 0.1) { // 0.1 is base speed
-        const movePenalty = (movementSpeedAdd - 0.1) * 1000; // Simplified scale
-        if (movePenalty !== 0) {
-            text.add(Text.darkGreen(` ${movePenalty > 0 ? '+' : ''}${movePenalty.toFixed(0)}% Movement Speed`));
-        }
-    }
-
-    // Knockback
-    if (attackKnockback > 0) {
-      text.add(Text.darkGreen(` ${attackKnockback.toFixed(1).replace('.0', '')} Knockback`));
-    }
-  });
-
-  // ==========================================
-  // 5. TAG VISIBILITY CONTROL
-  // ==========================================
+  // ---------- TAG VISIBILITY CONTROL
   // Hides all tags (#namespace:path) from tooltips unless ALT is held.
-
-  event.addAdvanced(/.*/, (item, advanced, text) => {
+  event.addAdvanced(Ingredient.all, (item, advanced, text) => {
     if (!event.alt) {
       let hasTags = false;
       for (let i = 0; i < text.size(); i++) {
         let line = text.get(i).getString();
-        // Identify tags (usually start with # or contain a colon preceded by #)
         if (line.includes("#")) {
           text.remove(i);
           i--;

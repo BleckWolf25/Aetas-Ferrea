@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:stone_pickaxe"
+    },
+    "title": {
+      "text": "Saxum et Silex"
+    },
+    "description": {
+      "text": "Forge stone and flint into resilient implements."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:wooden_tools",
+  "criteria": {
+    "stone_tools": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:stone_pickaxe",
+              "minecraft:stone_axe",
+              "minecraft:stone_sword",
+              "minecraft:stone_shovel",
+              "minecraft:stone_hoe"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

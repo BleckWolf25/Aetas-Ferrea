@@ -98,7 +98,12 @@ flamesDensity = 1.0
 sparksDensity = 1.0
 soundVolume = 0.3
 entityBlocklist = [
-    "minecraft:lightning_bolt"
+    "minecraft:lightning_bolt",
+    "minecraft:horse",
+    "minecraft:mule",
+    "minecraft:donkey",
+    "minecraft:skeleton_horse",
+    "minecraft:zombie_horse"
 ]
 extinguishSteam = true
 
@@ -119,7 +124,13 @@ explosionsCauseSplashes = true
 splashOverlayTint = 0.2
 splashOverlayAlpha = 0.8
 splashVelocityThreshold = 0.35
-entityBlocklist = [  ]
+entityBlocklist = [
+    "minecraft:horse",
+    "minecraft:mule",
+    "minecraft:donkey",
+    "minecraft:skeleton_horse",
+    "minecraft:zombie_horse"
+]
 secondarySplash = true
 secondarySplashRipples = true
 secondarySplashVelocityThreshold = 0.3

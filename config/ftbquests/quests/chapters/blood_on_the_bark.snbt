@@ -1,0 +1,75 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "blood_on_the_bark"
+	group: "73C77350C5FF9319"
+	hide_quest_details_until_startable: true
+	icon: "minecraft:oak_log"
+	id: "5F390099E8D2DC60"
+	images: [{
+		height: 1.0d
+		image: "pingwheel:textures/arrow.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -1.5d
+		y: 0.0d
+	}]
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0000000000000002"]
+			description: [
+				"In this world, your hands are your most precious and most fragile tools. To strike a hard surface such as stone, timber, or bone with your bare flesh is an act of desperation that carries a heavy price."
+				""
+				"The skin will tear, the bones will crack, and the trauma will linger in your limbs. Always ensure you hold the proper instrument for the task, or the earth will take its payment in your own blood."
+			]
+			id: "5F390099E8D2DC61"
+			subtitle: "Flesh against Stone"
+			tasks: [{
+				id: "5F390099E8D2DC62"
+				title: "I will not punch the world."
+				type: "checkmark"
+			}]
+			title: "The Friction of Survival"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC61"]
+			description: [
+				"To use a tool incorrectly is to disrespect the forge. Attempting to mine or harvest with an improper instrument will cloud your senses with fatigue and shatter the tool in your hand."
+				""
+				"The shock of the improper strike vibrates through your arms, causing the same trauma as a bare-handed punch. Listen to the resonance of the strike if it sounds hollow and weak, you are inviting an injury."
+			]
+			id: "5F390099E8D2DC63"
+			subtitle: "The Hollow Resonance"
+			tasks: [{
+				id: "5F390099E8D2DC64"
+				title: "I will respect the instrument."
+				type: "checkmark"
+			}]
+			title: "Mechanical Dissonance"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC63"]
+			description: [
+				"When an axe is not at hand, a sharp knife can serve as a desperate alternative for felling timber. "
+				""
+				"While it allows you to harvest logs without tearing your hands, the strain on the thin blade is immense. A knife used for such heavy labor will dull and break with alarming speed. Use it to survive the first night, but forge a proper head as soon as the embers allow."
+			]
+			id: "5F390099E8D2DC65"
+			subtitle: "The Desperate Edge"
+			tasks: [{
+				id: "5F390099E8D2DC66"
+				title: "I will use the knife sparingly."
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	title: "Blood on the Bark"
+}

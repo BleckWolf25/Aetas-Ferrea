@@ -19,9 +19,7 @@
     "create:extendo_grip"
   ],
   "autoToggleModItems": [
-    "exposure:camera",
-    "minecraft:bow",
-    "minecraft:crossbow"
+    "exposure:camera"
   ],
   "hiddenLayers": [
     "com.illusivesoulworks.elytraslot.client.ElytraSlotLayer",

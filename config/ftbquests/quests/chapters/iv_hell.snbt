@@ -1,0 +1,406 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "iv_hell"
+	group: "222ABD79E8D2DC44"
+	icon: "minecraft:netherrack"
+	id: "01DF12EF7E4231AD"
+	images: [{
+		height: 1.0d
+		image: "ftbquests:textures/gui/arrow_expanded.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: 0.0d
+		y: -1.5d
+	}]
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: [
+				"You have crossed the obsidian threshold. The air burns your lungs, and the ground beneath you bleeds fire."
+				""
+				"There is no sanctuary here. Establish a foothold, gather the bloody soil, and prepare to face the wrath of a fallen dimension. The Iron Age does not end in the Overworld; it is forged in this heat."
+			]
+			id: "2B9B29433CB2F240"
+			rewards: [{
+				auto: "enabled"
+				id: "2B9B29433CB2F241"
+				type: "xp"
+				xp: 50
+			}]
+			shape: "gear"
+			size: 1.5d
+			subtitle: "The Burning Threshold"
+			tasks: [{
+				count: 64L
+				id: "2B9B29433CB2F242"
+				item: "minecraft:netherrack"
+				type: "item"
+			}]
+			title: "The Ashen Shore"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2B9B29433CB2F240"]
+			description: ["Mine the sharp, volatile quartz embedded in the rock, and the gold hoarded by the locals. Strip the veins of the Nether."]
+			id: "2B9B29433CB2F243"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "2B9B29433CB2F244"
+					type: "xp"
+					xp: 150
+				}
+				{
+					count: 4
+					id: "2B9B29433CB2F245"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "Scavenging the Wastes"
+			tasks: [
+				{
+					count: 32L
+					id: "2B9B29433CB2F246"
+					item: "minecraft:quartz"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "5B1FE31C9AE9D984"
+					item: "minecraft:gold_nugget"
+					type: "item"
+				}
+			]
+			title: "Veins of Hell"
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2B9B29433CB2F240"]
+			description: [
+				"The original inhabitants of this realm are organized, hostile, and armed with gold and crossbows."
+				""
+				"Thin their ranks. Show the Piglins that the conquerors of the Overworld are not to be trifled with."
+			]
+			id: "71DE6933E0E8235C"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "71DE6933E0E8235D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 12
+					id: "7885D74C4BCEE50F"
+					item: "minecraft:raw_gold"
+					type: "item"
+				}
+			]
+			subtitle: "The Fallen Legion"
+			tasks: [{
+				entity: "minecraft:piglin"
+				icon: "minecraft:piglin_spawn_egg"
+				id: "155ED7F60D137345"
+				type: "kill"
+				value: 16L
+			}]
+			title: "Purge the Legion"
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["71DE6933E0E8235C"]
+			description: [
+				"In the crimson forests, the beasts run wild and heavy. Their meat is vital, but their tusks will break your bones."
+				""
+				"Hunt them down to secure a food source in the wastes."
+			]
+			id: "23BC8CF5263C0554"
+			rewards: [
+				{
+					auto: "enabled"
+					count: 8
+					id: "23BC8CF5263C0555"
+					item: "minecraft:cooked_porkchop"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "0358A441177D0388"
+					item: "minecraft:gold_ingot"
+					type: "item"
+				}
+			]
+			subtitle: "The Crimson Hunt"
+			tasks: [{
+				entity: "minecraft:hoglin"
+				icon: "minecraft:hoglin_spawn_egg"
+				id: "15EFC576EFB001C2"
+				type: "kill"
+				value: 12L
+			}]
+			title: "Taming the Beasts"
+			x: -3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["71DE6933E0E8235C"]
+			description: [
+				"The Bastions hold the true muscle of the Piglin horde. The Brutes do not care for gold; they only care for blood."
+				""
+				"Use your shield, manage your stamina, and break their frontline."
+			]
+			id: "616FF027BF33D748"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "616FF027BF33D749"
+					item: "minecraft:golden_apple"
+					type: "item"
+				}
+				{
+					id: "57B9CAC93377E22D"
+					item: {
+						Count: 1
+						id: "minecraft:golden_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Break the Vanguard"
+			tasks: [{
+				entity: "minecraft:piglin_brute"
+				icon: {
+					Count: 1
+					id: "minecraft:golden_axe"
+					tag: {
+						Damage: 0
+					}
+				}
+				id: "771AEAF765E9F9B0"
+				type: "kill"
+				value: 4L
+			}]
+			title: "The Brute Force"
+			x: -1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["2B9B29433CB2F240"]
+			description: [
+				"The environment itself is alive and seeks your death. Fire elementals and floating horrors patrol the skies."
+				""
+				"Bring down the Ghasts and shatter the Magma Cubes before they melt your armor to slag."
+			]
+			id: "569583D1CF3CDCE4"
+			rewards: [{
+				auto: "enabled"
+				id: "569583D1CF3CDCE5"
+				type: "xp"
+				xp: 150
+			}]
+			subtitle: "The Living Heat"
+			tasks: [
+				{
+					entity: "minecraft:magma_cube"
+					icon: "minecraft:magma_cream"
+					id: "5DCFFFD345909AFD"
+					type: "kill"
+					value: 8L
+				}
+				{
+					entity: "minecraft:ghast"
+					icon: "minecraft:ghast_tear"
+					id: "399F8996201B16A1"
+					type: "kill"
+					value: 4L
+				}
+			]
+			title: "The Horror of the Heat"
+			x: 2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["569583D1CF3CDCE4"]
+			description: [
+				"Deep within the Nether Fortresses, the elementals spin rods of pure thermal energy."
+				""
+				"Slay the Blazes. You will need their powder to fuel your brewing stands and activate the relics of the End."
+			]
+			id: "2B9B29433CB2F247"
+			rewards: [
+				{
+					auto: "enabled"
+					count: 4
+					id: "2B9B29433CB2F248"
+					item: "minecraft:blaze_rod"
+					type: "item"
+				}
+				{
+					id: "65917EDEE5460678"
+					item: {
+						Count: 1
+						id: "minecraft:lingering_potion"
+						tag: {
+							Potion: "legendarysurvivaloverhaul:hydration_fill_long"
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "Thermal Cores"
+			tasks: [{
+				entity: "minecraft:blaze"
+				icon: "minecraft:blaze_powder"
+				id: "5C95D8D04A7BF406"
+				type: "kill"
+				value: 8L
+			}]
+			title: "Harvesting the Flame"
+			x: 3.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["569583D1CF3CDCE4"]
+			description: [
+				"Tall, charred remnants of ancient knights guard the crossroads. Their blades inflict a necrosis that will rot you from the inside out."
+				""
+				"Hunt them. Their skulls are the catalyst required to summon the ultimate mid-game terror back in the Overworld."
+			]
+			id: "41B8147206565EE6"
+			rewards: [{
+				auto: "enabled"
+				id: "41B8147206565EE7"
+				type: "xp"
+				xp: 200
+			}]
+			subtitle: "The Charred Bones"
+			tasks: [{
+				entity: "minecraft:wither_skeleton"
+				icon: "minecraft:wither_skeleton_skull"
+				id: "70D3DE0950180C37"
+				type: "kill"
+				value: 16L
+			}]
+			title: "The Necrotic Guard"
+			x: 1.5d
+			y: 2.5d
+		}
+		{
+			dependencies: [
+				"2B9B29433CB2F243"
+				"616FF027BF33D748"
+				"2B9B29433CB2F247"
+				"23BC8CF5263C0554"
+			]
+			description: [
+				"The standard recipe for the Eye of Ender has been destroyed."
+				""
+				"To find the Stronghold, you must hunt down the true rulers of the Nether biomes: The Vanguard and or it's knight: Hollow Monarch."
+				""
+				"Slay them, take their eyes, and prepare for the End."
+			]
+			id: "0767B07FB9E13CEE"
+			rewards: [
+				{
+					auto: "enabled"
+					id: "1BCA3D3F649B4B6E"
+					item: "minecraft:enchanted_golden_apple"
+					type: "item"
+				}
+				{
+					auto: "enabled"
+					id: "41505A880A7F03AD"
+					type: "xp"
+					xp: 500
+				}
+			]
+			shape: "rsquare"
+			size: 1.5d
+			subtitle: "The Gatekeepers of Hell"
+			tasks: [{
+				count: 12L
+				id: "114E647B60CF9480"
+				item: "minecraft:ender_eye"
+				title: "Obtain the Eyes from the Guardians"
+				type: "item"
+			}]
+			title: "The Biome Guardians"
+			x: 0.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"41B8147206565EE6"
+				"2B9B29433CB2F247"
+			]
+			description: [
+				"Deep within the wastes, in a forgotten Blackstone keep, sits the tragic ruler of this dimension. Driven mad by the heat, the Hollow Monarch waits in full iron plate."
+				""
+				"This fight is completely optional, but for those brave enough to defeat him, he drops legendary blueprints required to automate your fortress sieges back home."
+			]
+			id: "2A65F25AB1D74857"
+			optional: true
+			rewards: [{
+				auto: "enabled"
+				id: "012BF7502F735719"
+				type: "xp"
+				xp: 1000
+			}]
+			shape: "hexagon"
+			subtitle: "The Tragic Conqueror"
+			tasks: [{
+				id: "2F070BF3ADDA7E7A"
+				title: "Dethrone the Hollow Monarch"
+				type: "checkmark"
+			}]
+			title: "Boss: The Hollow Monarch"
+			x: 2.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["0767B07FB9E13CEE"]
+			description: [
+				"You have the Eyes for the stronghold, and the Skulls of the dead."
+				""
+				"Return to the Overworld. Gather the soul sand, and construct the totem. The Wither is not an endgame myth—it is the mid-game terraforming catastrophe you must defeat to truly claim the Iron Age."
+			]
+			id: "42051B88C427CEE9"
+			rewards: [{
+				auto: "enabled"
+				id: "467590546A368F21"
+				type: "xp"
+				xp: 300
+			}]
+			shape: "gear"
+			size: 1.2d
+			subtitle: "Prepare the Catalyst"
+			tasks: [
+				{
+					count: 4L
+					id: "603794FEEAC8E774"
+					item: "minecraft:soul_sand"
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "14453D83D4985B65"
+					item: "minecraft:wither_skeleton_skull"
+					type: "item"
+				}
+			]
+			title: "The Wither Catalyst"
+			x: 0.0d
+			y: 7.5d
+		}
+	]
+	title: "IV. Infernum"
+}

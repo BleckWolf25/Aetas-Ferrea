@@ -1,0 +1,33 @@
+{
+  "display": {
+    "icon": {
+      "item": "legendarysurvivaloverhaul:sun_fern_leaf"
+    },
+    "title": {
+      "text": "Thermal Resilience"
+    },
+    "description": {
+      "text": "Obtain materials to insulate your flesh against the shifting humors of the world."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:root",
+  "criteria": {
+    "has_ferns": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "legendarysurvivaloverhaul:sun_fern_leaf",
+              "legendarysurvivaloverhaul:ice_fern_leaf"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

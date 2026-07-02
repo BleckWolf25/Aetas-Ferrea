@@ -1,0 +1,81 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_burden_of_iron"
+	group: "73C77350C5FF9319"
+	hide_quest_details_until_startable: true
+	icon: {
+		Count: 1
+		id: "minecraft:iron_chestplate"
+		tag: {
+			Damage: 0
+		}
+	}
+	id: "5F390099E8D2DC50"
+	images: [{
+		height: 1.0d
+		image: "pingwheel:textures/arrow.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -1.5d
+		y: 0.0d
+	}]
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["5F390099E8D2DC53"]
+			description: [
+				"Steel is a demanding master. While a plate of iron offers salvation from the blade, it exacts a heavy toll on your mobility."
+				""
+				"Heavier armors wrought from iron, gold, or diamond are too rigid and cumbersome for agile movements. When encased in these metals, you will find it impossible to perform the swift rolls that lighter warriors rely upon. You trade your grace for the safety of the bulwark."
+			]
+			id: "5F390099E8D2DC51"
+			subtitle: "Grace for Safety"
+			tasks: [{
+				id: "5F390099E8D2DC52"
+				title: "I understand the weight of metal."
+				type: "checkmark"
+			}]
+			title: "The Rigid Shell"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			description: [
+				"Leather is the hide of the survivor. It lacks the raw stopping power of iron, but it grants a freedom that the knight can only envy."
+				""
+				"A warrior clad entirely in leather gains a significant boost to their agility, allowing for more frequent rolls and a much faster recovery of their vital stamina. In the wild, sometimes it is better to be where the blade is not."
+			]
+			id: "5F390099E8D2DC53"
+			subtitle: "The Freedom of Hide"
+			tasks: [{
+				id: "5F390099E8D2DC54"
+				title: "I will respect the agile hunter."
+				type: "checkmark"
+			}]
+			title: "The Second Skin"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC53"]
+			description: [
+				"Certain metals carry a deeper significance beyond their physical weight. "
+				""
+				"Gold, while soft, carries a ceremonial majesty that commands respect and brings fortune to the wearer. Diamond, when forged into a complete set, acts as a composite juggernaut, providing a natural resistance that can turn even the most catastrophic strikes into mere echoes of pain."
+			]
+			id: "5F390099E8D2DC55"
+			subtitle: "Ceremony and Resolve"
+			tasks: [{
+				id: "5F390099E8D2DC56"
+				title: "I will seek the set's favor."
+				type: "checkmark"
+			}]
+			title: "Majestic Resonances"
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+	title: "The Burden of Iron"
+}

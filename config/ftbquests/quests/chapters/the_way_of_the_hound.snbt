@@ -1,0 +1,129 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_way_of_the_hound"
+	group: "73C77350C5FF9319"
+	hide_quest_details_until_startable: true
+	icon: "minecraft:bone"
+	id: "5F390099E8D2DC44"
+	images: [{
+		height: 1.0d
+		image: "pingwheel:textures/arrow.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -1.5d
+		y: 0.0d
+	}]
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7389FA6A29E560E9"]
+			description: [
+				"The wild does not offer its loyalty cheaply. In the Iron Age, the pack is a fragile hierarchy, and your spirit can only tether two souls at once. "
+				""
+				"Attempting to bind a third will shatter the trust of the pack. The excess will sense your overreach, their loyalty curdling into a feral rage as they turn to tear the hand that tried to claim them."
+			]
+			id: "5F390099E8D2DC45"
+			subtitle: "A Fragile Tether"
+			tasks: [{
+				id: "5F390099E8D2DC46"
+				title: "I will respect the Pack Limit (2)."
+				type: "checkmark"
+			}]
+			title: "The Law of Two"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC45"]
+			description: [
+				"Not every wolf seeks a master. Many are born with a taste for man-flesh, their eyes burning with a hunger that no bone can sate. "
+				""
+				"In the thickets, a single yelp is a summons. Strike a member of a pack, and the valley will answer. Wild kin defend their own, and a tamed hound will answer the call of its brother. In this world, you never fight just one."
+			]
+			id: "5F390099E8D2DC47"
+			subtitle: "Summons of the Valley"
+			tasks: [{
+				id: "5F390099E8D2DC48"
+				title: "I will mind the Pack's call."
+				type: "checkmark"
+			}]
+			title: "A Chorus of Growls"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC47"]
+			description: [
+				"A wounded predator is a dangerous coward. When a wolf feels the cold touch of the grave their life-blood spilling into the mud, they will abandon the hunt. "
+				""
+				"With a burst of desperate speed, they will vanish into the shadows to lick their wounds. Do not pursue a beast that has chosen to flee; a cornered predator is a debt paid in permanent scars."
+			]
+			id: "5F390099E8D2DC49"
+			subtitle: "Licking the Wounds"
+			tasks: [{
+				id: "5F390099E8D2DC4A"
+				title: "I will let the wounded flee."
+				type: "checkmark"
+			}]
+			title: "Tactical Preservation"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC49"]
+			description: [
+				"A wolf does not merely bite. It anchors the prey to the earth. Their jaws are capable of jarring the senses and locking the limbs of even the most massive foes."
+				""
+				"When a hound strikes, the enemy is often left reeling, their movements slowed and their spirit stunned. These moments are brief, capitalize on the opening your companion provides, for the iron follows the teeth."
+			]
+			id: "5F390099E8D2DC4B"
+			subtitle: "The Anchor in the Flesh"
+			tasks: [{
+				id: "5F390099E8D2DC4C"
+				title: "I will strike when they anchor."
+				type: "checkmark"
+			}]
+			title: "The Stun-Bite"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC4B"]
+			description: [
+				"To survive the Iron Age, you must move as a ghost. If you crouch and veil your presence, your hound will sense the shift. They will ignore all distractions, matching your silent pace and staying close enough to hear your breath."
+				""
+				"But when the steel is drawn, they become your living bulwark. A healthy hound will actively intercept threats that draw too near to their master, standing between you and the rot of the world."
+			]
+			id: "5F390099E8D2DC4D"
+			subtitle: "Ghost and Bulwark"
+			tasks: [{
+				id: "5F390099E8D2DC4E"
+				title: "I will lead with silence."
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5F390099E8D2DC4D"]
+			description: [
+				"The wild knows no medicine but the kill. The warmth of fresh blood and the marrow of the prey are the only things that can knit a wolf's flesh back together."
+				""
+				"Allow your hound to feast upon the animals of the field. Each kill provides a surge of vitality, a natural regeneration that keeps them at your side. The hunter must eat, or the hunter will fall."
+			]
+			id: "5F390099E8D2DC4F"
+			subtitle: "Marrow and Blood"
+			tasks: [{
+				id: "7F91A181122D493D"
+				title: "I will let the hunter feast."
+				type: "checkmark"
+			}]
+			title: "The Crimson Gift"
+			x: 10.0d
+			y: 0.0d
+		}
+	]
+	title: "The Way of the Hound"
+}

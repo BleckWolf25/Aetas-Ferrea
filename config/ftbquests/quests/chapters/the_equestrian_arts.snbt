@@ -1,0 +1,158 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "the_equestrian_arts"
+	group: "73C77350C5FF9319"
+	hide_quest_details_until_startable: true
+	icon: "minecraft:saddle"
+	id: "01D5268A1319510E"
+	images: [{
+		height: 1.0d
+		image: "pingwheel:textures/arrow.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: -1.5d
+		y: 0.0d
+	}]
+	order_index: 4
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["0000000000000100"]
+			description: [
+				"The old tales of leaping onto a wild stallion and instantly taming it are lies. In this age, a beast must be broken with patience and discipline."
+				""
+				"Wild horses and donkeys cannot be mounted immediately. You must secure them with a lead and hand-feed them daily (up to four times a day) using wheat, sugar, hay, apples, or golden carrots until their spirit yields."
+			]
+			id: "6D3BEAAA6E13DC39"
+			rewards: [{
+				auto: "enabled"
+				id: "5F99EB0AE9624D45"
+				type: "xp"
+				xp: 50
+			}]
+			subtitle: "Patience and the Lead"
+			tasks: [
+				{
+					id: "7F8FE562428A59EA"
+					item: "minecraft:lead"
+					type: "item"
+				}
+				{
+					id: "058B555D95E54526"
+					item: "minecraft:wheat"
+					type: "item"
+				}
+			]
+			title: "Breaking the Beast"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["6D3BEAAA6E13DC39"]
+			description: [
+				"Riding is a tactical art. The reins operate on a sigmoid throttle—you must build momentum gradually to reach a full gallop, and utilize walk-mode caps for precise movements within your fort."
+				""
+				"You can now physically reverse your mount out of tight corners. But heed this warning: do not abandon the saddle in a dead sprint. Jumping off a mount at high speeds will result in severe, bone-shattering fall damage."
+			]
+			id: "2FA4A1B3B3EC6FCC"
+			subtitle: "Momentum and Gravity"
+			tasks: [{
+				id: "4A7DBFA204AAEEB8"
+				item: "minecraft:saddle"
+				type: "item"
+			}]
+			title: "The Saddle's Discipline"
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2FA4A1B3B3EC6FCC"]
+			description: [
+				"Not all steeds are forged equal. Wild horses are divided into five distinct classes: Wild, Rouncey, Destrier, Courser, and Palfrey."
+				""
+				"Each breed possesses unique absolute caps for their speed, health, and jump height. A draft horse will never outrun a Courser, and a Palfrey will never survive the front lines like a Destrier."
+			]
+			id: "0891D319BC5D5B3B"
+			rewards: [{
+				auto: "enabled"
+				id: "0BB03CB3817107E0"
+				item: "minecraft:golden_carrot"
+				team_reward: false
+				type: "item"
+			}]
+			subtitle: "Recognizing the Bloodline"
+			tasks: [{
+				id: "179DEC0EEA175654"
+				title: "I will study the breeds."
+				type: "checkmark"
+			}]
+			title: "Equine Classes"
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0891D319BC5D5B3B"]
+			description: [
+				"The Rouncey is the most malleable of all breeds. As you ride a tamed Rouncey into danger, it will accumulate combat and agility experience."
+				""
+				"Through rigorous use, a Rouncey can be promoted and specialized into one of three elite paths: the heavily-armored war Destrier, the lightning-fast Courser, or the docile, reliable Palfrey."
+			]
+			id: "795F191ED2E5C977"
+			shape: "hexagon"
+			subtitle: "Forged in Combat"
+			tasks: [{
+				id: "57CD3EAB80F33877"
+				item: "minecraft:iron_horse_armor"
+				type: "item"
+			}]
+			title: "The Rouncey's Path"
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["795F191ED2E5C977"]
+			description: [
+				"We can no longer carry the wealth of the earth on our own backs. Mounts can be equipped with custom saddlebags, though their capacity depends entirely on the breed."
+				""
+				"Horses can carry a modest 9 slots. Donkeys can hold up to 27 slots. Mules are your true logistical lifelines, capable of bearing massive 54-slot chests."
+			]
+			id: "69F3861708C3F57D"
+			subtitle: "Logistics of the Saddle"
+			tasks: [{
+				id: "136E6B5FC0B004E6"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			title: "Beasts of Burden"
+			x: 6.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["6D3BEAAA6E13DC39"]
+			description: [
+				"Water is a death trap for the greedy. Mounts now possess realistic buoyancy. If they are heavily loaded with armor or full saddlebags, they will sink like a stone."
+				""
+				"Know the temperament of your beast: if you take a donkey into deep water, it will panic and violently throw you from the saddle to save itself. A loyal mule, however, will stay with you, even as you both drown in the dark."
+			]
+			id: "29C6646D793DA85B"
+			rewards: [{
+				auto: "enabled"
+				id: "1809DE961B9D7467"
+				item: "minecraft:water_bucket"
+				team_reward: false
+				type: "item"
+			}]
+			subtitle: "The Drowning Weight"
+			tasks: [{
+				id: "2D456F3DF031A913"
+				title: "I understand the risks of deep water."
+				type: "checkmark"
+			}]
+			title: "Aquatic Buoyancy"
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+	title: "The Equestrian Arts"
+}

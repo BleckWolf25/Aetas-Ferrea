@@ -56,11 +56,8 @@
     "show_tree_block_counts": true,
     "show_num_chops_remaining": false
   },
-  "jadeaddons": {
-    "equipment_requirement": ""
-  },
-  "jadeaddons.lootr": {
-    "info": true
+  "aetasferreamod": {
+    "equine_stats": true
   },
   "jade": {
     "coordinates.rel": false,

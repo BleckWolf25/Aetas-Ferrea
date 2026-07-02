@@ -1,0 +1,36 @@
+{
+  "display": {
+    "icon": {
+      "item": "minecraft:wooden_pickaxe"
+    },
+    "title": {
+      "text": "Lignum et Funis"
+    },
+    "description": {
+      "text": "Bind wood and rope into a fragile but functional tool."
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "minecraft:flint_knife",
+  "criteria": {
+    "wooden_tools": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "minecraft:wooden_pickaxe",
+              "minecraft:wooden_axe",
+              "minecraft:wooden_sword",
+              "minecraft:wooden_shovel",
+              "minecraft:wooden_hoe"
+            ]
+          }
+        ]
+      }
+    }
+  }
+}

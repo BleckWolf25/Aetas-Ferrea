@@ -3,7 +3,16 @@
 	default_quest_shape: "rsquare"
 	filename: "classes"
 	group: "0000000000000200"
+	hide_quest_details_until_startable: true
 	id: "0566ACF4389A5B39"
+	images: [{
+		height: 1.0d
+		image: "ftbquests:textures/gui/arrow_expanded.png"
+		rotation: 0.0d
+		width: 1.0d
+		x: 0.0d
+		y: -3.5d
+	}]
 	order_index: 0
 	quest_links: [ ]
 	quests: [
@@ -15,15 +24,24 @@
 			]
 			icon: "minecraft:book"
 			id: "0000000000000002"
-			rewards: [{
-				exclude_from_claim_all: true
-				icon: "minecraft:compass"
-				id: "700565F2F7E7A63B"
-				table_id: 5L
-				team_reward: false
-				title: "Select Your Class"
-				type: "choice"
-			}]
+			rewards: [
+				{
+					auto: "disabled"
+					exclude_from_claim_all: true
+					icon: "minecraft:compass"
+					id: "700565F2F7E7A63B"
+					table_id: 5L
+					team_reward: false
+					title: "Select Your Class"
+					type: "choice"
+				}
+				{
+					count: 2
+					id: "0E4B0A246EB0DD94"
+					item: "minecraft:cooked_beef"
+					type: "item"
+				}
+			]
 			subtitle: "Precipitium Fati"
 			tasks: [{
 				id: "0000000000000003"
@@ -111,9 +129,23 @@
 					type: "gamestage"
 				}
 				{
+					auto: "enabled"
 					id: "35A61D5FAD7371C4"
 					item: "minecraft:lantern"
 					team_reward: false
+					type: "item"
+				}
+				{
+					id: "4847CDF1291CCD2E"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 279
+							holdStarted: 0b
+							parry_window: 402196L
+						}
+					}
 					type: "item"
 				}
 			]
@@ -219,6 +251,19 @@
 					team_reward: false
 					title: "Class: Ranger"
 					type: "gamestage"
+				}
+				{
+					id: "2E9CCFA2517D0216"
+					item: {
+						Count: 1
+						id: "minecraft:shield"
+						tag: {
+							Damage: 279
+							holdStarted: 0b
+							parry_window: 402196L
+						}
+					}
+					type: "item"
 				}
 			]
 			subtitle: "Umbra in Silvis"
