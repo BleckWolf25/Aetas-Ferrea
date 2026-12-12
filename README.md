@@ -59,46 +59,46 @@ Nature operates on rigid, unforgiving biological laws. Chickens suffer wing fati
 
 | Mod Name | Version |
 | --- | --- |
-| 3d-Skin-Layers | 1.11.2 |
+| 3d-Skin-Layers | 1.12.0 |
 | Adds medieval siege machines | 1.39 |
 | Advancement Plaques | 1.6.9 |
-| Advancement Screenshot | 5.0 |
+| Advancement Screenshot | 5.4 |
 | Aetas Ferrea Mod | 1.0.0 |
 | AI-Improvements | 0.5.2 |
 | Alternate Current | 1.7.0 |
 | Ambient Environment | 11.0.0.1 |
-| AmbientSounds | 6.3.8 |
+| AmbientSounds | 1.20.1 |
 | AnimaticaReforged | 1.20.1-0.1.2 |
 | Architectury | 9.2.14 |
-| Areas | 6.4 |
+| Areas | 7.0 |
 | Armor Statues | 8.0.6 |
-| AstikorCarts Redux | 1.1.8 |
+| AstikorCarts Redux | 1.2.5 |
 | AttributeFix | 21.0.5 |
-| Bad Horse Fix | 3.0.1 |
+| Bad Horse Fix | 4.0.0 |
 | Bad Wither No Cookie Reloaded | 3.17.2 |
-| BadOptimizations | 2.4.1 |
-| Baguettelib | 1.1.6 |
-| Balm | 7.3.38 |
-| Better Advancements | 0.4.2.60 |
+| BadOptimizations | 3.0.1 |
+| BaguetteLib | 1.1.6 |
+| Balm | 7.3.44 |
+| Better Advancements | 0.6.0.73 |
 | Better Combat | 1.9.0+1.20.1 |
 | Better Combat Particle | 0.0.6-forge-1.20.1 |
 | Better Third Person | 1.9.0 |
 | BetterBurning | 9.0.3 |
 | BetterF3 | 7.0.2 |
-| Biome Spawn Point | 2.4 |
+| Biome Spawn Point | 4.1 |
 | Block Swap | 5.0.0.0 |
 | Boat Break Fix | 1.0.2 |
 | Bookshelf | 20.2.15 |
 | Bountiful | 6.0.4+1.20.1 |
 | Bow Infinity Fix | 2.6.0 |
 | Caelus API | 3.2.0+1.20.1 |
-| CameraOverhaul | 2.1.1-forge+mc.1.20-1.20.5 |
+| CameraOverhaul | 2.1.2-forge+mc.1.20-1.20.5 |
 | Cave Dust | 2.0.4 |
 | Caxton | 0.6.4+1.20.1-FORGE |
 | Cerbons API | 1.1.0 |
-| Cerulean | 1.0.0 |
-| Chat Heads | 0.15.2 |
-| ChatAnimation | 1.2.0 |
+| Cerulean | 2.0.0+1.20.1-forge |
+| Chat Heads | 0.15.7 |
+| ChatAnimation | 1.3.5 |
 | Cherished Worlds | 6.1.7+1.20.1 |
 | ChoiceTheorem's Overhauled Village | 3.4.14 |
 | Chunky | 1.3.146 |
@@ -107,40 +107,40 @@ Nature operates on rigid, unforgiving biological laws. Chickens suffer wing fati
 | Clean Tooltips | 1.0 |
 | Cloth Config v10 API | 11.1.136 |
 | Clumps | 12.0.0.4 |
-| Collective | 8.39 |
+| Collective | 8.95 |
 | Combat Roll | 1.3.3+1.20.1 |
 | Configured | 2.2.3 |
 | ConfiguredDefaults | v8.0.4-1.20.1-Forge |
-| Connector | 1.0.0-beta.48+1.20.1 |
 | Connector Extras | 1.11.2+1.20.1 |
+| Connector | 1.0.0-beta.48+1.20.1 |
 | Continuity | 3.0.0+1.20.1.forge |
 | Controlling | 12.0.2 |
 | CoroUtil | 1.20.1-1.3.7 |
 | CraftingTweaks | 18.2.9 |
 | CraftPresence | 2.7.1 |
-| Crash Assistant | 1.11.10 |
-| CreativeCore | 2.12.39 |
+| Crash Assistant | 1.11.12 |
+| CreativeCore | 1.20.1 |
 | Cristel Lib | 1.1.6 |
 | Curios API | 5.14.1+1.20.1 |
-| Current Game Music Track | 2.4 |
+| Current Game Music Track | 2.7 |
 | Custom Entity Attributes (CEA) | 1.0.0 |
 | Custom Item Attributes (CIA) | 2.0.0 |
 | Default Options | 18.0.5 |
 | Delete Worlds To Trash | 8.0.0 |
 | Delight Lib | 26.05.18-1.20-forge |
-| Despawn Tweaks | 1.0.0 |
+| Despawn Tweaks | 2.0.0+1.20.1-forge |
 | Diet | 2.1.1+1.20.1 |
-| Difficulty Lock | 4.7 |
+| Difficulty Lock | 5.3 |
 | DimensionalSycnFixes | 1.20.1-0.0.1 |
-| Distraction Free Recipes (EMI) | 1.2.1 |
+| Distraction Free Recipes | 2.0.0+1.20.1-forge |
 | Domum Ornamentum | 1.20.1-1.0.301-snapshot |
-| Double Doors | 7.2 |
+| Double Doors | 7.5 |
 | Drink Beer Refill | 1.0.5 |
 | Drip Sounds | 0.5.2 |
 | Dungeons and Taverns | 3.0.3.f |
 | Dynamic Crosshair | 9.10 |
-| e4mc | 6.2.0 |
-| Easy Anvils | 8.0.2 |
+| e4mc | 6.2.3 |
+| Easy Anvils | v8.0.2-1.20.1 |
 | Easy Shulker Boxes | 8.0.2 |
 | Echoes of the End ( Structures ) | 12.00.13 |
 | Elytra Slot | 6.4.4+1.20.1 |
@@ -150,85 +150,84 @@ Nature operates on rigid, unforgiving biological laws. Chickens suffer wing fati
 | Ender's Delight | 1.1.3 |
 | Enhanced AI | 3.3.7.3 |
 | Enhanced Block Entities | 0.9+1.20 |
-| EnhancedVisuals | 1.8.29 |
+| EnhancedVisuals | 1.20.1 |
 | Entity Model Features | 3.2.4 |
 | Entity Texture Features | 7.1 |
-| EntityCulling | 1.10.5 |
+| EntityCulling | 1.12.3 |
 | EntityJS | 0.6.9-1.20.1 |
-| Explorify | 1.6.5 |
+| Explorify | v1.6.5 |
 | FancyMenu | 3.9.3 |
 | Fantasy Armor | 1.2.4-1.20.1 |
 | Farmer's Delight | 1.20.1-1.3.2 |
-| Fast IP Ping | 1.0.11 |
+| Fast IP Ping | 1.0.13 |
 | Ferrite Core | 6.0.1 |
-| FirstPerson | 2.7.2 |
-| forge | fmlloader-1.20.1-47.4.20.jar |
-| Forgified Fabric API | 0.92.6+1.11.14+1.20.1 |
+| FirstPerson | 2.8.0 |
+| Forgified Fabric API | 1.20.1 |
 | Formations | 1.0.4 |
 | Formations Nether | 1.0.5 |
 | Formations Overworld | 1.0.5 |
 | FPS Reducer | 1.20.1-2.5.1 |
 | FTB Chunks | 2001.3.7 |
 | FTB Library | 2001.2.12 |
-| FTB Pack Companion | 20.1.5 |
+| FTB Pack Companion | 20.1.4 |
 | FTB Quests | 2001.4.22 |
 | FTB Ranks | 2001.1.7 |
 | FTB Teams | 2001.3.2 |
 | FTB XMod Compat | 2.1.3 |
-| Fzzy Config | 0.7.6+1.20.1+forge |
+| Fzzy Config | 0.7.7+1.20.1+forge |
 | GameStages | 15.0.2 |
-| GeckoLib 4 | 4.8.4 |
-| GlitchCore | 0.0.1.1 |
+| GeckoLib 4 | 4.8.6 |
+| GlitchCore | 1.20.1-0.0.1.1.jar |
 | Global Packs | 19.3.7 |
 | gml | 4.0.10 |
 | Golem Spawn Fix | 1.0.2 |
 | Golems Are Friends Not Fodder | 1.20.0-1.0.1 |
-| GPUTape | 1.0.5 |
+| GPUTape | 1.0.5.1 |
 | Gravestone Curios Compatibility | 4.0.2 |
 | Gravestone Mod | 1.20.1-1.0.35 |
-| Hardcore Revival | 12.0.12 |
-| Healing Campfire | 6.3 |
+| Hardcore Revival | 20.1.19 |
+| Healing Campfire | 7.1 |
 | Horse Expert | 8.1.1 |
 | HT's TreeChop | 0.18.8 |
 | Iceberg | 1.1.25 |
 | ImmediatelyFast | 1.5.5+1.20.4 |
-| Immersive Armor HUD | 1.0.1 |
-| Immersive Melodies | 0.6.1+1.20.1 |
-| Immersive Messages API | 1.0.18 |
-| Immersive Optimization | 0.1.6 |
+| Immersive Armor HUD | 2.0.0+1.20.1-forge |
+| Immersive Melodies | 0.8.6+1.20.1 |
+| Immersive Messages | 2.0.0+1.20.1-forge |
+| Immersive Optimization | 0.3.0 |
 | Immersive Paintings | 0.6.13+1.20.1 |
-| Immersive Tips | 1.0.1 |
+| Immersive Tips | 2.0.0+1.20.1-forge |
 | ImmersiveUI | 0.3.0 |
 | InsaneLib | 1.23.4.6 |
 | InvMove | 0.9.3 |
 | Item Borders | 1.2.2 |
 | Item Obliterator | 2.3.0 |
-| ItemPhysic | 1.8.13 |
-| Jade | 11.13.2+forge |
+| ItemPhysic | 1.20.1 |
+| Jade | 11.13.3+forge |
 | JamLib | 1.3.6+1.20.1-patch.1 |
-| Just Enough Effects Descriptions | 1.20-2.2.5 |
-| Just Enough Items | 15.20.0.132 |
-| Just Player Heads | 4.4 |
-| Just Enough Beacons | 1.2.0 |
-| Just Enough Breeding | 3.0.1 |
-| Just Enough Professions (JEP) | 3.0.1 |
 | JStages | 1.0.2 |
+| Just Enough Beacons | 1.20.4-1.2.0.jar |
+| Just Enough Breeding | 1.20.1-3.1.2.jar |
+| Just Enough Effects Descriptions | 1.20-2.2.6 |
+| Just Enough Items | 15.75.0.244 |
+| Just Enough Professions (JEP) | 3.0.1 |
+| Just Player Heads | 4.5 |
 | Kambrik | 6.1.1+1.20.1 |
 | Kiwi Library | 11.10.3+forge |
 | Konkrete | 1.8.0 |
-| kotlinforforge | 4.12.0 |
+| Kotlin for Forge | 4.12.0 |
 | KubeJS | 2001.6.5-build.26 |
 | KubeJS Offline (Forge) | 5.2.0.27 |
 | Leaves Be Gone | 8.0.0 |
 | Legendary Survival Overhaul | 1.20.1-2.4.2 |
 | Legendary Tooltips | 1.4.5 |
 | LibX | 1.20.1-5.0.14 |
-| Lithostitched | 1.4.11 |
+| Lithostitched | 1.20.1-1.4.11.jar |
 | Load My F***ing Tags | 1.0.4+1.20.1 |
 | Longer Chat History | 1.3 |
 | LootJS | 1.20.1-2.13.1 |
 | Lootr | 0.7.35.94 |
-| Make Bubbles Pop | ${file.jarVersion}-forge |
+| Make Bubbles Pop | 0.3.0 |
 | MaxHealthFix | 12.0.4 |
 | Medieval Buildings | 1.1.3 |
 | Medieval Buildings [The End Edition] | 1.0.1 |
@@ -236,107 +235,107 @@ Nature operates on rigid, unforgiving biological laws. Chickens suffer wing fati
 | Medieval Paintings | 7.0 |
 | Melody | 1.0.2 |
 | Memory Leak Fix | 1.1.5 |
+| MezzConfig | 0.7.3 |
 | MidnightLib | 1.9.2 |
 | MineColonies | 1.20.1-1.1.1231 |
 | Missing Mods Checker | 1.0.1 |
-| mixin-booster | 0.1.3+1.20.1 |
+| Mixin Booster | 0.1.3+1.20.1 |
 | MmmMmmMmmMmm | 1.20-2.0.11 |
 | Model Gap Fix | 1.15 |
-| ModernFix | 5.27.58+mc1.20.1 |
-| Moonlight Library | 1.20-2.16.34 |
+| ModernFix | 5.28.9+mc1.20.1 |
+| Moonlight Library | 1.20-2.16.39 |
 | MoreJS | 0.10.1 |
 | Mouse Tweaks | 2.25.1 |
-| Move Boats | 3.5 |
+| Move Boats | 3.8 |
 | Multi-Piston | 1.20-0.0.47-snapshot |
 | MyServerIsCompatible | 1.0 |
 | Necronomicon | 1.6.0 |
-| Nether Portal Spread | 8.4 |
+| Nether Portal Spread | 8.8 |
 | NetherPortalFix | 13.0.1 |
-| No Chat Reports | 1.20.1-v2.2.2 |
+| No Chat Reports | 1.20.1-v2.2.6 |
 | No Resource Pack Warnings Forge | 1.0.0 |
-| NotEnoughAnimations | 1.12.4 |
-| Nyf's Spiders | 3.0.1 |
-| OctoLib | 0.5.0.1 |
+| NotEnoughAnimations | 1.12.8 |
+| Nyf's Spiders | 3.0.2 |
+| OctoLib | 0.5.0.2 |
 | Oculus | 1.8.0 |
 | Overflowing Bars | 8.0.1 |
 | PacketFixer | 3.3.2 |
 | Particle Core | 0.3.3+1.20.1+forge |
 | Passable Foliage | 8.2.1 |
 | Pehkui | 3.8.2+1.20.1-forge |
-| Pick Up Notifier | 8.0.0 |
+| Pick Up Notifier | v8.0.0-1.20.1 |
 | Ping Wheel | 1.12.1 |
 | Player Animator | 1.0.2-rc1+1.20 |
-| Polymorph | 0.49.10+1.20.1 |
-| Polytone | 1.20-3.5.26 |
+| Polymorph | 0.49.11+1.20.1 |
+| Polytone | 1.20-3.5.26.jar |
 | Potacore | 1.20.1-0.4.2 |
 | Presence Footsteps [FORGE] | 1.0.0 |
 | Prism | 1.0.5 |
-| Puzzles Lib | 8.1.33 |
+| Puzzles Lib | 8.1.36 |
 | Rain should extinguish campfires | 2.0.0 |
-| Random Village Names | 4.0 |
+| Random Village Names | 5.0 |
 | Realm RPG: Fallen Adventurers | 1.1.0 |
-| Redirected | 1.0.0 |
+| Redirected | 2.0.0+1.20.1-forge |
 | Rhino | 2001.2.3-build.10 |
-| Right Click Harvest | 4.6.1+1.20.1 |
+| Right Click Harvest | 4.7.2+1.20.1 |
 | Searchables | 1.0.3 |
-| Serene Seasons | 9.1.0.3 |
-| serializationisbad | 1.5.2 |
+| Serene Seasons | 1.20.1-9.1.0.3.jar |
+| SerializationIsBad | 1.5.2 |
 | ServerCore | 1.5.2+1.20.1 |
 | Shield Overhaul | 2.0.2-FORGE |
 | Ships | 3.0.3 |
 | Shut Up GL Error | 2.0.0+1.20.1 |
 | Simple Backups | 1.20.1-3.1.24 |
 | Simple Snowy Fix | 2.1.5 |
-| Simple Voice Chat | 1.20.1-2.6.20 |
-| Skeleton Horse Spawn | 4.1 |
+| Simple Voice Chat | 1.20.1-2.6.22 |
+| Skeleton Horse Spawn | 4.5 |
 | Smarter Farmers | 1.20-2.1.2 |
-| Sodium Dynamic Lights | 1.0.9 |
-| Sodium Extras | 1.0.6 |
-| Sodium Options API | 1.0.10 |
-| Sodium Options Mod Compat | 1.0.0 |
+| Sodium Dynamic Lights | 2.0.0+1.20.1-forge |
+| Sodium Extras | 2.0.0+1.20.1-forge |
+| Sodium Options API | 2.0.0+1.20.1-forge |
+| Sodium Options Mod Compat | 2.0.0+1.20.1-forge |
 | Sound Physics Remastered | 1.20.1-1.5.1 |
 | Spartan Weaponry | 3.2.1 |
 | Spawn Animations | 1.11.2+mod |
 | Steve's Realistic Sleep | 1.11.2+mc1.20-1.20.1 |
 | Structurize | 1.20.1-1.0.816 |
-| Subtle Effects | 1.14.3 |
+| Subtle Effects | 1.20.1-1.15.3.jar |
 | Sunrise & Sunset Audio | 0.7 |
 | Tectonic | 3.0.17 |
-| TerraBlender | 3.0.1.10 |
+| TerraBlender | 1.20.1-3.0.1.10.jar |
 | This Rocks! (Forge) | 1.5.1 |
 | Towns and Towers | 1.10.2 |
 | TownTalk | 1.1.0 |
 | True Ending: Ender Dragon Overhaul | 1-v1.1.0c |
-| TxniLib | 1.0.24 |
+| TxniLib | 2.0.0+1.20.1-forge |
 | UI Library Mod | 1.20.1-1.0.194-snapshot |
 | UniLib | 1.2.1 |
 | Vanadium | 0.1.675 |
-| Villager Names | 8.5 |
+| Villager Names | 9.0 |
 | Visual Workbench | 8.0.1 |
 | Warrior Rage | 1.0.5 |
 | WaterMedia | 3.0.0.16 |
-| WaterMedia: Binaries | 3.0.0-rc.1 |
-| Watut-forge | 1.20.1-1.2.3 |
-| WaveyCapes | 1.10.2 |
+| WaterMedia: Binaries | 3.0.0-rc.1.jar |
+| WaveyCapes | 1.11.3 |
 | What Are They Up To | 1.20.1-1.2.3 |
 | WI Zoom | 1.5-MC1.20.1-Forge |
 | Wither Spawn Fix | 1.0.0 |
 | YDM's Weapon Master | 4.2.3 |
 | Yeetus Experimentus | 2.3.0-build.4+mc1.20.1 |
-| You Died | 3.0.0.17 |
-| YUNG's API | 1.20-Forge-4.0.6 |
-| YUNG's Better End Island | 1.20-Forge-2.0.6 |
-| YUNG's Better Jungle Temples | 1.20-Forge-2.0.5 |
-| YUNG's Better Nether Fortresses | 1.20-Forge-2.0.6 |
-| YUNG's Better Strongholds | 1.20-Forge-4.0.3 |
-| YUNG's Better Witch Huts | 1.20-Forge-3.0.3 |
-| YUNG's Bridges | 1.20-Forge-4.0.3 |
-| YUNG's Extras | 1.20-Forge-4.0.3 |
+| You Died | 1.20-3.0.0.17 |
+| YUNG's API | 4.0.6 |
+| YUNG's Better End Island | 2.0.6 |
+| YUNG's Better Jungle Temples | 2.0.5 |
+| YUNG's Better Nether Fortresses | 2.0.6 |
+| YUNG's Better Strongholds | 4.0.3 |
+| YUNG's Better Witch Huts | 3.0.3 |
+| YUNG's Bridges | 4.0.3 |
+| YUNG's Extras | 4.0.3 |
 | Zigy's Player Animator API | 2.1.7 |
 | Zombie Awareness | 1.20.1-1.13.1 |
-| Zombie Horse Spawn | 5.2 |
+| Zombie Horse Spawn | 5.6 |
 
-If I missed any mod my apologies, +250 Mods isn't easy to manage 😅
+*Full list — all 275 mods shipped in the pack, generated directly from the shipped `mods` folder.*
 
 </details>
 
@@ -348,7 +347,7 @@ If I missed any mod my apologies, +250 Mods isn't easy to manage 😅
 ## 🎭 Resource Packs
 
 | Name | Author Name | Version |
-| :--- | :---------- | :------ |
+| --- | --- | --- |
 | Aetas Ferrea - Extras Integration | BleckWolf25 | 1.0.0 |
 | Aetas Ferrea - Farmer's Delight Integration | BleckWolf25 | 1.0.0 |
 | Aetas Ferrea - MineColonies Integration | BleckWolf25 | 1.0.0 |
@@ -366,11 +365,9 @@ If I missed any mod my apologies, +250 Mods isn't easy to manage 😅
 | Patrix_1.20_32x_basic | patrixcraft | 1.20 |
 | Patrix_1.20_32x_bonus | patrixcraft | 1.20 |
 | Patrix_1.20_models | patrixcraft | 1.20 |
-| Patrix_32x_addon_WoolFix | patrixcraft | 1.20 |
-| Patrix_32x_basic_WoolFix | patrixcraft | 1.20 |
 | Roman Numerals for Enchant Icons | MrFastZombie | 2B |
 | True Ending: Ender Dragon Music | limesplatus | 1.0 |
-| Vocal Villagers | Owehttamy | 1.4 |
+| Vocal Villagers | Owehttamy | 1.5 |
 
 </details>
 
@@ -382,11 +379,11 @@ If I missed any mod my apologies, +250 Mods isn't easy to manage 😅
 ## 🕯️ Shaderpacks
 
 | Name | Author Name | Version |
-| :--- | :---------- | :------ |
-| **Complementary Unbound** | EminGT | r5.8.1 |
+| --- | --- | --- |
+| **Complementary Unbound** | EminGT | r5.10.1 |
 | **Kappa** | RRe36 | 5.3 |
-| **MakeUp-UltraFast** | KDXavier | 9.5c |
-| **Photon** | sixthsurge | v1.3b |
+| **MakeUp-UltraFast** | KDXavier | 9.6b |
+| **Photon** | sixthsurge | v1.4 |
 
 </details>
 
@@ -567,17 +564,12 @@ To specific mechanics integration, and resolve upstream locale errors, this comp
 
 ### ⚙️ Patched Binaries Directory
 
-* **Shield Overhaul** *(Author: ElocinDev)*
-  * **Patch Applied:** Fixed an exploitative velocity-stacking calculation bug within the shield bashing physics loop that allowed players to achieve permanent aerial flight states. (This wasn't possible to do with KubeJS)
-
-* **Legendary Survival Overhaul** *(Author: Legendary_Workshop)*
-  * **Patch Applied:** Written and injected a custom Java API compatibility bridge allowing internal mod elements to securely receive and send data manipulation requests directly through KubeJS scripts.
+* **Legendary Survival Overhaul** *(Author: Sfiomn; maintained on Modrinth by Alex_Hashtag — GPL-3.0)*
+  * **Patch Applied:** Datapack balance changes only (no Java code): diamond armor no longer grants body-damage resistance (`*_resistance` 0.1 → 0.0) and no longer grants heat resistance (`heat_resistance` 0.5/1.0/1.5 → 0.0).
+  * **License compliance:** Distributed under GPL-3.0 with the full license text (`LICENSE.txt`) and a modification notice (`README.txt`) inside the jar. The complete corresponding source code is published at [`local_patches/legendary-survival-overhaul/`](local_patches/legendary-survival-overhaul/) (see its `CHANGES.md`).
 
 * **Medieval Paintings** *(Author: TheGreatZin)*
-  * **Patch Applied:** Resolved a critical JSON formatting syntax error inside the `assets/medieval_paintings/lang/en_us.json` localization manifest that caused all paintings to render as raw unreadable system keys (`paint.etc`) rather than localized medieval titles.
-
-* **Combat Roll** *(Author: ZsoltMolnarrr)*
-  * **Patch Applied:** Written and injected a custom Java API compatibility bridge, allowing other mods and kubejs manipulation.
+  * **Patch Applied:** Resolved a JSON formatting syntax error inside the `assets/medieval_paintings/lang/en_us.json` localization file that caused paintings to render as raw system keys (`paint.etc`) instead of localized titles.
 
 > ### 🛑 Legal Disclaimer & Support Notice
 > 
