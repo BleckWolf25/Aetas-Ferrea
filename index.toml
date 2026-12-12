@@ -115109,14 +115109,6 @@ file = "global_packs/required_resources/Patrix_1.20_models.zip"
 hash = "2dc68796553516af65df46b4c8a0d419aa0c85917b98bad2d855cb7065da1638"
 
 [[files]]
-file = "global_packs/required_resources/Patrix_32x_addon_WoolFix.zip"
-hash = "3b93c7c7f8c425163c2917d0c360ca345e11150ef65f12082d379ab2f727d4bf"
-
-[[files]]
-file = "global_packs/required_resources/Patrix_32x_basic_WoolFix.zip"
-hash = "48d3875ddb3bafa81cce577350fd681de04caf4ba0f68bad25bf6d9f16377b56"
-
-[[files]]
 file = "index_jars.txt"
 hash = "810efb853b5b2d19d84ab0064c96667292379b9aab06d24eec49bac3955a949f"
 
@@ -116686,15 +116678,11 @@ hash = "0f6cc3332b46621e21aacd98e7a8361a842c98b6e85d3e7ca8afdee658280cc9"
 
 [[files]]
 file = "local_patches/legendarysurvivaloverhaul-1.20.1-2.4.2.jar"
-hash = "96e98f19ad4341d4b5dcc24caf249d9a93a2f6ee585d1bd4c0bcff56201b2fd1"
+hash = "4c9794cdeaa06092140c629322c445076bdcefac8e95307c512f18de08fc217c"
 
 [[files]]
 file = "local_patches/medieval_paintings-1.20-7.0.jar"
 hash = "db1ebb5c3434a0e9ddba392341be3253807b4f8c58120d5edef974b4f18cde70"
-
-[[files]]
-file = "local_patches/shield_overhaul-2.0.2-FORGE.jar"
-hash = "b7685ca4aebaf959e0cc593e12ca1005c648ea65cc9618ef7676a0731c8f4755"
 
 [[files]]
 file = "modpack.md"
@@ -117521,7 +117509,7 @@ hash = "ef77df896fccd464a6919e9fa73ed3d40bc791fcc8ca2e2462db63068533b789"
 
 [[files]]
 file = "mods/legendarysurvivaloverhaul-1.20.1-2.4.2.jar"
-hash = "96e98f19ad4341d4b5dcc24caf249d9a93a2f6ee585d1bd4c0bcff56201b2fd1"
+hash = "4c9794cdeaa06092140c629322c445076bdcefac8e95307c512f18de08fc217c"
 
 [[files]]
 file = "mods/lithostitched-forge-1.20.1-1.4.11.jar"
@@ -117691,10 +117679,6 @@ hash = "2031c8edce4b124f29a33c9ba892b9049d19fcff4c711e2aa276d051cf0d5d31"
 [[files]]
 file = "mods/servercore-forge-1.5.2+1.20.1.jar"
 hash = "d9ad4f456b6c36bac17a71cd12935fdccae69ca1e1fcd33857210758cb58e586"
-
-[[files]]
-file = "mods/shield_overhaul-2.0.2-FORGE.jar"
-hash = "b7685ca4aebaf959e0cc593e12ca1005c648ea65cc9618ef7676a0731c8f4755"
 
 [[files]]
 file = "mods/ships-3.0.3.jar"
@@ -118135,14 +118119,6 @@ hash = "e0cdadc86ed4d55262e417e03e06803d48921f04645b272c4422a1e1eaa34f00"
 [[files]]
 file = "resourcepacks/Patrix_1.20_models.zip"
 hash = "2dc68796553516af65df46b4c8a0d419aa0c85917b98bad2d855cb7065da1638"
-
-[[files]]
-file = "resourcepacks/Patrix_32x_addon_WoolFix.zip"
-hash = "3b93c7c7f8c425163c2917d0c360ca345e11150ef65f12082d379ab2f727d4bf"
-
-[[files]]
-file = "resourcepacks/Patrix_32x_basic_WoolFix.zip"
-hash = "48d3875ddb3bafa81cce577350fd681de04caf4ba0f68bad25bf6d9f16377b56"
 
 [[files]]
 file = "resourcepacks/Roman Numerals for Enchant Icons (gray).zip"

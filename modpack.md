@@ -541,11 +541,9 @@ To specific mechanics integration, and resolve upstream locale errors, this comp
 
 ### ⚙️ Patched Binaries Directory
 
-* **Shield Overhaul** *(Author: ElocinDev)*
-  * **Patch Applied:** Fixed an exploitative velocity-stacking calculation bug within the shield bashing physics loop that allowed players to achieve permanent aerial flight states. (This wasn't possible to do with KubeJS)
-
-* **Legendary Survival Overhaul** *(Author: Legendary_Workshop)*
-  * **Patch Applied:** Written and injected a custom Java API compatibility bridge allowing internal mod elements to securely receive and send data manipulation requests directly through KubeJS scripts.
+* **Legendary Survival Overhaul** *(Author: Sfiomn; maintained on Modrinth by Alex_Hashtag — GPL-3.0)*
+  * **Patch Applied:** Datapack balance changes only (no Java code): diamond armor no longer grants body-damage resistance (`*_resistance` 0.1 → 0.0) and no longer grants heat resistance (`heat_resistance` 0.5/1.0/1.5 → 0.0) in `data/minecraft/legendarysurvivaloverhaul/{body_damage,temperature}/items/diamond_*.json`.
+  * **License compliance:** Distributed under GPL-3.0 with the full license text and a modification notice inside the jar. The complete modified source code is published at [`local_patches/legendary-survival-overhaul/`](local_patches/legendary-survival-overhaul/) (see its `CHANGES.md`).
 
 * **Medieval Paintings** *(Author: TheGreatZin)*
   * **Patch Applied:** Resolved a critical JSON formatting syntax error inside the `assets/medieval_paintings/lang/en_us.json` localization manifest that caused all paintings to render as raw unreadable system keys (`paint.etc`) rather than localized medieval titles.

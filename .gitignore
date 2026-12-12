@@ -52,6 +52,8 @@ Thumbs.db
 
 # Local patches
 !/local_patches/
+# License and documentation files inside local_patches MUST be tracked (GPL-3.0 compliance)
+!local_patches/**/*.txt
 
 # Other
 /example_resourcepack
