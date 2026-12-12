@@ -1,8 +1,7 @@
-
 [sodiumdynamiclights]
 	#Lighting mode
 	#Allowed Values: OFF, SLOW, FAST, REALTIME
-	mode = "REALTIME"
+	mode = "FAST"
 	#Enable entities light source.
 	entities = false
 	#Enable first-person player light source.
@@ -17,4 +16,3 @@
 	#Creeper lighting mode. May be off, simple or fancy.
 	#Allowed Values: OFF, SIMPLE, FANCY
 	creeper = "OFF"
-

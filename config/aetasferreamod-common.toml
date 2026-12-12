@@ -1,6 +1,6 @@
 #Radius in chunks (e.g., 3 means 3x3) around world spawn where hostile mobs cannot spawn naturally.
 #Range: 0 ~ 100
-safeZoneChunkRadius = 3
+safeZoneChunkRadius = 2
 
 ["Realism Mechanics"]
 	#Whether golden equipment degrades its stats as durability drops.

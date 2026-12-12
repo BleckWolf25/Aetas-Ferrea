@@ -1,0 +1,15 @@
+{
+	"//": "These settings are easier to change in-game! Mod List -> Advancement Screenshot -> Config",
+	"Enable Advancement Screenshot": {
+		"//": "Whether Advancement Screenshot is enabled. When disabled, none of its features run and its other settings are hidden. Takes effect after a restart.",
+		"value": true
+	},
+	"showScreenshotTakenMessage": {
+		"//": "If enabled, shows the normal screenshot taken (same as F2) message when a screenshot is taken after an advancement.",
+		"value": true
+	},
+	"takeScreenshotTickDelay": {
+		"//": "How many ticks the mod should wait until it takes a screenshot. By default 1 second. 20 ticks = 1 second min: 0, max: 100",
+		"value": 20
+	}
+}

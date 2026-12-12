@@ -67,7 +67,8 @@
     "immersive_paintings.client.gui.ImmersivePaintingScreen": true,
     "immersive_melodies.client.gui.ImmersiveMelodiesScreen": true,
     "immersive_melodies.client.gui.ImmersiveMelodiesFreePlayingScreen": true,
-    "ru.magistu.siegemachines.client.gui.workbench.SiegeWorkbenchScreen": true
+    "ru.magistu.siegemachines.client.gui.workbench.SiegeWorkbenchScreen": true,
+    "net.blay09.mods.hardcorerevival.client.KnockoutScreen": true
   },
   "hideBackground": {
     "com.illusivesoulworks.diet.client.screen.DietScreen": true,

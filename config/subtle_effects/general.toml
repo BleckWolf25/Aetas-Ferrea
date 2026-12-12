@@ -1,8 +1,13 @@
 # Don't change this! Version used to track needed updates.
-version = 0
+version = 1
 enableParticleCulling = true
 particleRenderDistance = 2
-particleCullingBlocklist = [  ]
+particleCullingBlocklist = [
+    "minecraft:portal",
+    "minecraft:reverse_portal",
+    "minecraft:enchant",
+    "minecraft:nautilus"
+]
 cullParticlesInUnloadedChunks = true
 allowUsingBlendedRenderType = true
 spellParticlesUseBlendedRenderType = true
@@ -13,12 +18,13 @@ dropLandInFluidRipples = true
 dropLandSoundVolume = 1.0
 lavaSparkSmoke = true
 sparksScale = 1.0
+growingHearts = true
 poppingHearts = true
 poppingBubbles = true
 poppingBubblesVolume = 0.2
-glowingEnchantmentParticles = true
-translucentEnchantmentParticles = true
-disableRandomizedShading = true
+glowingEnchantmentGlyphParticles = true
+translucentEnchantmentGlyphParticles = true
+disableRandomizedEnchantmentGlyphShading = true
 potionParticleAlpha = 0.797549
 potionParticleAlphaNearPlayer = 0.2
 leavesLandOnGround = true
@@ -28,6 +34,7 @@ leavesLandingOnWaterKeepMomentum = true
 fallenLeavesLifeTime = 40
 rainIncreasesLeavesMovementSpeed = true
 staticFlameBrightness = true
+disableShriekRotation = false
 fireOverlayHeight = -0.15
 fireOverlayAlpha = 0.9
 fireOverlayAlphaWithFireResistance = 0.4

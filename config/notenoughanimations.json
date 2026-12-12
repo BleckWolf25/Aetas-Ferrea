@@ -1,5 +1,5 @@
 {
-  "configVersion": 11,
+  "configVersion": 12,
   "animationSmoothingSpeed": 0.2,
   "holdingItems": [
     "quad-mstv-mtv:pale_oak_torch",
@@ -90,10 +90,6 @@
   "clampCrossbowAnimations": false,
   "burningAnimation": true,
   "hideItemsForTheseBows": [],
-  "mapHolding": [
-    "minecraft:filled_map",
-    "antiqueatlas:antique_atlas"
-  ],
   "animateLanterns": true,
   "lanternItems": [
     "minecraft:waxed_copper_lantern",
@@ -108,5 +104,6 @@
     "minecraft:copper_lantern"
   ],
   "maxBlockingAngle": 15.0,
-  "maxNormalAngle": 50.0
+  "maxNormalAngle": 50.0,
+  "holdupLockToFP": false
 }
